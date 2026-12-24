@@ -293,7 +293,7 @@ This replaces the per-version maps of D-031. The owner asked for one mask list p
 - **Right:** while a trigger fired, a screen it belongs to was up at least 98.2% / 98.2% of the time in every game.
 - **Masks:** 521 / 312 in all, 64 / 25 in the longest list. 521 / 312 of them serve every version that has their screens.
 
-Nothing was tried in an editor, on a PIN2DMD board or on a real machine.
+Nothing was tried in an editor, on a PIN2DMD board or on a real machine. *Note 2026-12-25:* the lists have since been checked in both editors, not on a board or a real machine: [results](../maps/RESULTS.md#checked-against-the-real-programs).
 
 How the lead carried this out:
 

@@ -1269,7 +1269,7 @@ def make_map(found, conf, names, about, pics, tested, frames, searched=None):
     # screens that only the test recordings show
     summary["missing"] = sorted(set(results) - set(found["played"]))
     return dict(format=FORMAT, **about, basis=dict(
-        method="found and tested automatically on emulated games; not tried in an editor or on a real display",
+        method="found and tested automatically on emulated games; not tried on a real display",
         recordings=len(pics.runs), pictures=len(pics.pics)), summary=summary, masks=masks, screens=screens)
 
 

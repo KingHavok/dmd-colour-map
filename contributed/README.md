@@ -2,7 +2,7 @@
 
 ## What people report
 
-[`tried.json`](tried.json) holds what happened when someone used the masks for real. It feeds the last column of the table on the [web page](https://kinghavok.github.io/dmd-colour-map/#games). **It is empty so far: nobody has reported anything yet.** The [short form](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml) is enough, we fill in the file. A report where nothing worked counts as much as any other. If the sender gave no name, write `no name given` in `by`. With the first report, also correct the sentences that say nobody has tried a list: search for `obody has`, `No map has been tried`, `Not tried yet`, `empty so far`, `No code from our lists`, `not tried in an editor`, `nothing was tested`, `not yet on a real machine` and `We know of no` in `README.md`, `contributed/`, `docs/`, `maps/`, `site/` and `src/wpcmask/mapping.py`. Then delete this sentence.
+[`tried.json`](tried.json) holds what happened when someone used the masks for real. It feeds the last column of the table on the [web page](https://kinghavok.github.io/dmd-colour-map/#games). **It is empty so far: nobody has reported anything yet.** The [short form](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml) is enough, we fill in the file. A report where nothing worked counts as much as any other. If the sender gave no name, write `no name given` in `by`. Then run the tests: they name the sentences that the report makes untrue, such as those saying that nobody has done this yet. Correct these too.
 
 One report, made up:
 

@@ -18,6 +18,26 @@ from wpcmask import contributed, project  # noqa: E402
 # Where people get the masks or read what they may do: each must show the line.
 SHOWN = ("README.md", "LICENSING.md", "contributed/README.md", "site/index.html", "site/llms.txt", "docs/use-with-serum.md", "docs/use-with-pin2dmd.md")
 PAGES = ("index.html", "masks.html", "start.html", "names.html")
+# Sentences that a report in contributed/tried.json makes untrue: the words, the file (None: any), and for which tool and place.
+UNTRUE = (
+    ("be the first", None, lambda tool, where: True),
+    ("empty so far", None, lambda tool, where: True),
+    ("So far it is one person", None, lambda tool, where: True),
+    ("obody has done this by hand", None, lambda tool, where: True),
+    ("Not tried by a person yet", "docs/use-with-serum.md", lambda tool, where: tool == "serum"),
+    ("obody has gone through", "docs/use-with-serum.md", lambda tool, where: tool == "serum"),
+    ("Not tried by a person or on a display board", "docs/use-with-pin2dmd.md", lambda tool, where: tool == "pin2dmd"),
+    ("obody has gone through", "docs/use-with-pin2dmd.md", lambda tool, where: tool == "pin2dmd"),
+    ("obody has coloured a screen with them", None, lambda tool, where: tool == "serum" or where != "editor"),    # with Serum the first test includes a colour
+    ("obody has done this with our masks", None, lambda tool, where: where != "editor"),
+    ("obody has tried", None, lambda tool, where: where != "editor"),
+    ("We know of no colourisation", None, lambda tool, where: where != "editor"),
+    ("No code from our lists", None, lambda tool, where: where in ("board", "machine")),
+    ("not tried on a real display", None, lambda tool, where: where in ("board", "machine")),
+    ("n a real machine nothing was tested", None, lambda tool, where: where == "machine"),
+    ("not yet on a real machine", None, lambda tool, where: where == "machine"),
+    ("emulated games so far", None, lambda tool, where: where == "machine"),
+)
 
 
 def headings(path):
@@ -112,12 +132,18 @@ class Project(unittest.TestCase):
             with open(os.path.join(ROOT, path), encoding="utf-8") as f:
                 self.assertRegex(f.read().lower(), r"tested on emulated games|on emulated games only", path)
 
+    def untrue(self, reports):
+        """Where the texts say what is no longer true after these reports. llms.txt says "except as listed here", so it stays true."""
+        return [(path, row) for path, text in texts(ROOT) if path not in ("docs/decision-log.md", "site/llms.txt", "site/llms.template.txt")
+                for row in UNTRUE if row[1] in (None, path) and row[0] in text and any(row[2](r["tool"], r["where"]) for r in reports)]
+
     def test_nothing_says_untried_once_someone_has_tried(self):
         with open(os.path.join(ROOT, "contributed", "tried.json"), encoding="utf-8") as f:
             reports = json.load(f)["reports"]
-        still = [p for p, text in texts(ROOT) if p.startswith(("README", "contributed/", "docs/", "maps/", "site/")) and p != "docs/decision-log.md"
-                 and re.search(r"obody has (tried a list|done this|gone through)|No map has been tried|Not tried yet|empty so far|No code from our lists", text)]
-        self.assertEqual(still if reports else [], [], "someone has: say so there")
+        self.assertEqual([(path, row[0]) for path, row in self.untrue(reports)], [], "someone has: say so there")
+        if not reports:         # nobody has reworded a sentence without the words above
+            found = [row for _, row in self.untrue([{"tool": tool, "where": "machine"} for tool in ("serum", "pin2dmd")])]
+            self.assertEqual([row[:2] for row in UNTRUE if row not in found], [], "reworded: change UNTRUE too")
 
     def test_the_file_for_assistants_is_short(self):
         self.assertLess(os.path.getsize(os.path.join(ROOT, "site", "llms.txt")), 9000)

@@ -26,7 +26,7 @@ Each game has one mask here that was right every time its screen came up in the 
 
 1. [Make a dump](read-your-dump.md#make-a-dump) in which the screen comes up, and load it.
 2. Draw the box as a D-Mask: [how to](use-with-pin2dmd.md#try-one-mask-first). The D-Mask marks the dots to compare. M01 is mask 0 in the editor.
-3. Go to a frame of that screen that is fully up, not one of its first few, with `D-Mask` ticked. In the first ones the picture before is often still mixed in. Does the editor show the code in the table?
+3. Go to a frame of that screen that is fully up, not one of its first few, with `D-Mask` ticked. In the first ones the picture before is often still mixed in. Does the editor show the code in the table? The box can cut off the last digit: then seven that agree are enough.
 
 ## In a Serum editor
 
@@ -36,7 +36,7 @@ The editor shows no codes, so the test goes another way:
 2. Make a comparison mask, give it to a frame of that screen that is shown for 100 ms or more (the time stands under the frame, but the editor writes 30 ms if a picture stood still for more than 4 seconds), draw the box and invert it: [how to](use-with-serum.md#try-one-screen-first). In shorter frames the picture before is often still mixed in. A Serum mask marks the dots to ignore. Its number does not matter for this test, so M03 can be mask 0 too.
 3. Press `Mask` again to switch it off, and put any colour on that frame.
 4. Clear away the copies: with that frame open, press `Delete Same As Current...`. Otherwise an uncoloured frame of the same screen can come up instead of yours.
-5. Load the second dump in the frame tester. Look up the number of your frame first, because step 4 may have changed it. Does your frame come up on that screen, and on no other? As the screen appears, your frame can come up to a tenth of a second late, in Hurricane a quarter: the picture before is still mixed in. Until then you see another frame or none. If it takes longer, the mask missed a picture: tell us.
+5. Load the second dump in the frame tester. Look up the number of your frame first, because step 4 may have changed it. The tester names a frame only at the moment it comes up. After that, look at the picture in the top row. Does your frame come up on that screen, and on no other? As the screen appears, your frame can come up to a tenth of a second late, in Hurricane a quarter: the picture before is still mixed in. Until then you see another frame or none. If it takes longer, the mask missed a picture: tell us.
 
 ## Tell us, either way
 

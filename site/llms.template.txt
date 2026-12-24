@@ -8,7 +8,7 @@ This file is for AI assistants working for someone. It says what is here, what i
 
 - The masks were found by program and tested on other recordings of the same emulated games. The figures in the index are from that test.
 - On 2026-12-24 the codes were compared by program with libserum 3.0.0, PPUC Colorizing DMD 4.0.0 and the PIN2DMD editor of June 2023: none differed.
-- Nobody has tried them by hand in an editor, on a PIN2DMD board or on a real machine, except as listed here. Reports: <!--TRIED-->
+- All 13 lists were loaded into both editors, from test files that are not public. Every mask had the same dots as in the list. This does not show that it finds its screen. Nobody has coloured a screen with them by hand, or tried them on a PIN2DMD board or a real machine, except as listed here. Reports: <!--TRIED-->
 - Do not tell anyone that they work on real hardware. Say "tested on emulated games".
 - No colours, pictures from the games, ROMs or finished colourisations are here.
 - DMD_FirstLight, firmware for PIN2DMD EVO boards by the maker of this project, is announced and not released. There is no download, no date and no figure for it, and nothing here is made for it yet. Do not offer it to anyone as a choice.

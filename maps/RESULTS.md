@@ -1,6 +1,6 @@
 # Test results
 
-How the masks did in games that were not used to find them. **Tested on emulated games only.** The codes also agree with [the real programs](#checked-against-the-real-programs). Nobody has tried a list by hand in an editor, on a PIN2DMD board or on a real machine yet. What people report from editors, boards and real machines is in [`contributed/tried.json`](../contributed/README.md#what-people-report), and on the [web page](https://kinghavok.github.io/dmd-colour-map/#games).
+How the masks did in games that were not used to find them. **Tested on emulated games only.** The codes also agree with [the real programs](#checked-against-the-real-programs). All 13 lists were also loaded into both editors, and every mask came through exactly as listed. Nobody has coloured a screen with them by hand yet, or tried them on a PIN2DMD board or a real machine. What people report from editors, boards and real machines is in [`contributed/tried.json`](../contributed/README.md#what-people-report), and on the [web page](https://kinghavok.github.io/dmd-colour-map/#games).
 
 ## What goes wrong
 
@@ -20,7 +20,7 @@ What to do about a score that stays without colours: [make one more trigger](../
 
 ## Checked against the real programs
 
-On 2026-12-24 we put the lists into the programs themselves. This was done by program, on the pictures of the test recordings, and the windows of the editors were not used. No code was different.
+On 2026-12-24 we put the lists into the programs themselves. The checks in this table were done by program, on the pictures of the test recordings, without the windows of the editors. No code was different.
 
 | Program | What was compared | Result |
 |---|---|---|
@@ -29,7 +29,24 @@ On 2026-12-24 we put the lists into the programs themselves. This was done by pr
 | **PIN2DMD editor** of June 2023 (3.0.0.0): its own code | every PIN2DMD mask on both bit planes of 92,913 pictures | 4.7 million codes, all the same. That includes 729 triggers whose two bit planes have different codes |
 | **[Our dump reader](../docs/read-your-dump.md):** its frame numbers | two dumps of each game, in both editors | all of them fit |
 
-**What this does not show:** whether the steps are easy to follow in the window, how a coloured screen looks, and what a display board or a real machine does. One of the 521 Serum masks and some of the triggers never came up in the test recordings, so they were not compared.
+**All the masks, in the windows of the editors.** Later that day the whole list of each game was opened in both editors on a Mac, saved from there and compared with ours dot by dot: 521 masks for Serum and 312 for PIN2DMD, none wrong and none missing. The masks came from test files of our own, which are not public yet. An AI assistant did the clicking, apart from one import done by a person.
+
+**Do the triggers find their screens in another game?** On 2026-12-24 and 25 we made triggers from one test recording and tried them on another one with other scores (for Twilight Zone, two runs in which a screen was also called up on purpose). We used only triggers whose code comes up in both, so one that fails completely in the other game does not show here. Of the 141 Serum triggers that could have been made for screens in both recordings of the four games below, 9 were of that kind.
+
+- **PIN2DMD editor, in its window (Fish Tales L-5).** An AI assistant made six keyframes, and all six codes were the ones in our list. Then it pressed `Check Keyframe` on 12 chosen frames of the other recording. The right keyframe came up for 7, and none for 4 where none belonged. One was missed, a picture of the final scores for which our list has a trigger of its own.
+- **Serum editor, four games.** The Fish Tales project was made and saved in the window, by the assistant, the other three by program. The editor's own code then went through the whole second recording, run by program and not in the window. Counted for each trigger is how often its screens came up. Right means that the trigger came up at least once while the screen was there. For Fish Tales a person also played the second recording once in the editor's frame tester, and the assistant read the window at 41 places: 7 of the 10 triggers were seen, each on its right screen. The other three are up for less than a second at a time and were not seen.
+
+| Game | Triggers | Right | Wrong | Missed |
+|---|---|---|---|---|
+| Fish Tales L-5 | 10 | 33 | 0 | 5 |
+| The Getaway L-5 | 12 | 51 | 4 | 0 |
+| The Addams Family Gold LX-3 | 12 | 40 | 3 | 15 |
+| Twilight Zone 9.4H | 12 | 23 | 8 | 3 |
+
+The 15 wrong ones lasted 12 seconds together, the right ones more than 9 minutes. In 11 of them another screen was just coming in over the old one, in 4 the game showed the same kind of picture under another name. Of the 23 missed, 17 looked different and have another trigger in our list. In 5 of these cases we had made that one too, and it came up. In the remaining 6 of the 23, another frame of the project came up. Not counted are 52 changes of screen of up to a quarter of a second (3 seconds together), and 11 times when the game reported no screen (8 seconds).
+
+**What all this does not show:** whether the steps are easy for a person to follow, how a coloured screen looks, and what a display board or a real machine does. Not tried in the windows: drawing a mask in the Serum editor, loading by menu in the PIN2DMD editor, colouring, and both exports. One of the 521 Serum masks and some of the triggers never came up in the test recordings, so their codes were not compared.
+
 ## The figures
 
 <!-- tables: written by tools/build_site.py -->

@@ -156,6 +156,18 @@ class Project(unittest.TestCase):
         self.assertTrue(project.chosen(project.NAME) and project.chosen(project.LINK), "run tools/set_project.py first")
 
 
+class MaskPage(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("node"), "node runs the script of the page")
+    def test_every_address_shows_a_list(self):
+        r = subprocess.run(["node", os.path.join(ROOT, "tests", "repo", "page_addresses.js"), os.path.join(ROOT, "site", "masks.html")], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+        self.assertEqual(r.returncode, 0, r.stderr[-2000:])
+        got = json.loads(r.stdout)
+        with open(os.path.join(ROOT, "maps", "settings.json"), encoding="utf-8") as f:
+            games = json.load(f)["games"].values()
+        self.assertEqual(got["bad"], [])
+        self.assertGreater(got["tried"], sum(2 * (len(g["versions"]) + 1) + 1 for g in games))      # each game, tool and version, and the odd ones
+
+
 class Licences(unittest.TestCase):
     def test_the_texts_are_there(self):
         for path, first in (("LICENSE", "Attribution 4.0 International\n"), ("LICENSE-CODE", "MIT License\n")):

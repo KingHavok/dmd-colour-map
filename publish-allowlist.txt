@@ -36,6 +36,7 @@ targets/**/*.md
 targets/**/*.json
 tests/*.py
 tests/**/*.py
+tests/**/*.js
 tests/**/*.json
 tests/**/*.txt
 tests/**/*.jsonl

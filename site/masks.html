@@ -396,13 +396,15 @@ function show() {
 /* The address names what is shown, so that it can be sent to someone. */
 function keep() { history.replaceState(null, "", "#" + [map.game, PACKS[tool]].concat(version == null ? [] : [encodeURIComponent(map.versions[version])]).join("/")); }
 function choose() {
-  const [game, ...rest] = decodeURIComponent(location.hash.slice(1)).split("/"), named = MAPS.find(m => m.game === game);
+  let address = location.hash.slice(1);
+  try { address = decodeURIComponent(address); } catch (e) { /* a stray % : take it as it stands */ }
+  const [game, ...rest] = address.split("/"), named = MAPS.find(m => m.game === game);
   map = named || MAPS[0];
   only = null; version = null; $("find").value = "";
   for (const word of rest) {
     if (PACKS.includes(word.toLowerCase())) tool = PACKS.indexOf(word.toLowerCase());
     const v = map.versions.findIndex(v => v.toLowerCase() === word.toLowerCase());
-    if (v >= 0) version = v;
+    if (v >= 0 && map.versions.length > 1) version = v;      // a game with one version has no figures by version
   }
   map.own = {"bram-stokers-dracula": ", except those from 100 up: the game shows all of these under one number", hurricane: ", except 100: the game shows that page under several numbers", "the-party-zone": ", except 100 to 102: the game shows those pages under other numbers"}[map.game];
   $("version").replaceChildren(el("option", {value: "", textContent: "All versions"}), ...map.versions.map((v, i) => el("option", {value: i, textContent: v})));

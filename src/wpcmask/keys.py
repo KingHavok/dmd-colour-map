@@ -9,8 +9,9 @@ Both are standard CRC-32 values. What goes in differs:
   plane, eight dots to a byte with the leftmost dot in the lowest bit; hidden dots are zero. Plane 0
   is the low bit of the level and plane 1 the high bit. Its masks mark the dots to **keep**.
 
-Read from libserum 37e43f13 and dmd-extensions ee10a3e5 (v3.0.0) on 2026-12-22. libserum 3.0.0 (244096ec) does the same. The values have not been
-compared with a finished colourisation file or a real display. A picture that comes out blank on a plane
+Read from libserum 37e43f13 and dmd-extensions ee10a3e5 (v3.0.0) on 2026-12-22. libserum 3.0.0 (244096ec) does the same. On 2026-12-24 the values
+were compared with the released libserum 3.0.0 and with the PIN2DMD editor of June 2023, and none differed. They have not been compared
+with a real display. A picture that comes out blank on a plane
 (:data:`BLANK_PLANE`) must never be used as a trigger there.
 """
 import zlib

@@ -1,6 +1,6 @@
 # Test results
 
-How the masks did in games that were not used to find them. **Tested on emulated games only.** Nobody has tried a list in an editor, on a PIN2DMD board or on a real machine yet. What people report from editors, boards and real machines is in [`contributed/tried.json`](../contributed/README.md#what-people-report), and on the [web page](https://kinghavok.github.io/dmd-colour-map/#games).
+How the masks did in games that were not used to find them. **Tested on emulated games only.** The codes also agree with [the real programs](#checked-against-the-real-programs). Nobody has tried a list by hand in an editor, on a PIN2DMD board or on a real machine yet. What people report from editors, boards and real machines is in [`contributed/tried.json`](../contributed/README.md#what-people-report), and on the [web page](https://kinghavok.github.io/dmd-colour-map/#games).
 
 ## What goes wrong
 
@@ -18,6 +18,18 @@ The averages below look good. These are the main things they hide:
 
 What to do about a score that stays without colours: [make one more trigger](../docs/choose-triggers.md#if-the-score-stays-without-your-colours) from a frame of your own. Why these gaps are there: [Limits](METHOD.md#limits).
 
+## Checked against the real programs
+
+On 2026-12-24 we put the lists into the programs themselves. This was done by program, on the pictures of the test recordings, and the windows of the editors were not used. No code was different.
+
+| Program | What was compared | Result |
+|---|---|---|
+| **Serum player:** libserum 3.0.0 as released, on a Mac | each game's whole Serum list, picture by picture, on the test recordings of all 49 versions | 49.9 million pictures. The player always came up with a trigger that we also find for that picture, or with none where we find none |
+| **Serum editor:** the code of PPUC Colorizing DMD 4.0.0 | the steps of [Try one mask](../docs/try-one-mask.md) for the volume screen of each game, up to the finished file (`.cROMc`), which the player then loaded | 13 of 13 codes the same. The coloured frame came up on the screen every time, at the start up to a tenth of a second late (in Hurricane a quarter) |
+| **PIN2DMD editor** of June 2023 (3.0.0.0): its own code | every PIN2DMD mask on both bit planes of 92,913 pictures | 4.7 million codes, all the same. That includes 729 triggers whose two bit planes have different codes |
+| **[Our dump reader](../docs/read-your-dump.md):** its frame numbers | two dumps of each game, in both editors | all of them fit |
+
+**What this does not show:** whether the steps are easy to follow in the window, how a coloured screen looks, and what a display board or a real machine does. One of the 521 Serum masks and some of the triggers never came up in the test recordings, so they were not compared.
 ## The figures
 
 <!-- tables: written by tools/build_site.py -->

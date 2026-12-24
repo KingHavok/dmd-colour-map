@@ -13,7 +13,7 @@
 
 Before your colours can come up, the software has to know which screen the game is showing. So everyone hunts for the small part that stays the same, by hand, game after game, often for one ROM version only. Here a program has done that search. You draw the boxes, make the triggers and bring the colours.
 
-**Tested on emulated games only.** Nobody has tried a list in an editor, on a PIN2DMD board or on a real machine yet. You could be the first: [try one mask](docs/try-one-mask.md).
+**Tested on emulated games only.** The codes also agree with [the Serum player and both editors](maps/RESULTS.md#checked-against-the-real-programs), which we checked by program. Nobody has tried a list by hand in an editor, on a PIN2DMD board or on a real machine yet. You could be the first: [try one mask](docs/try-one-mask.md).
 
 ## Start here
 

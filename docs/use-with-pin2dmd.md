@@ -1,6 +1,6 @@
 # Use the masks with PIN2DMD
 
-**Not tried yet.** These steps follow the source code and handbook of the editor. Nobody has gone through them with our masks, in the editor or on a display board. If you are the first, [tell us how it went](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml). If a step is wrong or a mask fails, tell us, not the makers of the editor.
+**Not tried yet in the editor's window or on a display board.** These steps follow the source code and handbook of the editor. [A program compared the codes](../maps/RESULTS.md#checked-against-the-real-programs) with the editor's own code, and none was different. But nobody has gone through the steps by hand. If you are the first, [tell us how it went](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml). If a step is wrong or a mask fails, tell us, not the makers of the editor.
 
 The editor and its handbook are at https://pin2dmd.com/editor/ (it needs 64-bit Java), and the firmware for the board is at https://github.com/lucky01/PIN2DMD. The editor calls a trigger a **keyframe** and a mask a **D-Mask**.
 
@@ -20,7 +20,7 @@ A bit plane is one of the two on/off pictures that make up the four brightness l
 
 ## A whole project
 
-1. **Draw the masks in the order listed.** The editor holds 25, a board may take only 10 (see above): `first_ten` in the `summary` of a list says how many screens have a trigger with those. Finish a mask before its first keyframe, which locks it. If you also want frame masks, read [Mind the limit](choose-triggers.md#mind-the-limit) first: in most games our list fills all 25 places, so you have to leave some of these masks out.
+1. **Draw the masks in the order listed.** The editor holds 25, a board may take only 10 (see above): `first_ten` in the `summary` of a list says how many screens have a trigger with those. Finish a mask before its first keyframe, which locks it. Load a recording before you save: the editor of June 2023 cannot open a project again that has none. If you also want frame masks, read [Mind the limit](choose-triggers.md#mind-the-limit) first: in most games our list fills all 25 places, so you have to leave some of these masks out.
 2. **Make the keyframes,** those that came up most often in the tests first. [Which ones to make, and which to leave out](choose-triggers.md).
    - First cut a scene from the frame: `Mark Start`, `Mark End`, `Cut`. Then choose the recording and the frame again, and set the mask number and `D-Mask` again, because the editor resets them.
    - Keep `D-Mask` ticked with the right mask number, tick the box of the bit plane, choose the scene at `Scene:` and press `Color Scene`. To switch only the palette, press `Palette`.

@@ -49,7 +49,7 @@ python -m wpcmask map read maps/the-addams-family.json my_dump.txt --triggers
 
 Add `--tool pin2dmd` for the PIN2DMD list. With `--triggers` there is a line per code that matched: when it first did and for how long in all, in seconds, how many different frames it matched, the first of them and the one shown longest, then the mask, the code, and the screen's number and name. A code listed for two screens has a line for each. The first frame may show another screen, mostly one that the line names after `also matches`, so look at it before you use it.
 
-**Frame numbers** start at 0, as in the editors. That is from their source code and not tried yet. Go by the numbers and not by the seconds: if you began the dump with F6 during a game, the seconds are higher than in the editor.
+**Frame numbers** start at 0, as in the editors. We compared them with the code of both editors, on two dumps of each game, and they fit. Go by the numbers and not by the seconds: if you began the dump with F6 during a game, the seconds are higher than in the editor.
 
 In Serum the editor leaves out repeated pictures, and so do our numbers. They fit if you follow these rules:
 

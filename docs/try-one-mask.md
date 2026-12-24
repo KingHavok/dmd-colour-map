@@ -1,6 +1,6 @@
 # Try one mask
 
-The smallest test there is: one box, one screen, one code. **Nobody has done this yet,** neither in an editor nor on a real machine. Whatever happens, it tells everyone something new.
+The smallest test there is: one box, one screen, one code. The codes below agree with [the Serum player and both editors](../maps/RESULTS.md#checked-against-the-real-programs): a program went through these steps with the editors' own code, without their windows. **Nobody has done this by hand yet,** neither in an editor nor on a real machine. Whatever happens, it tells everyone something new.
 
 Each game has one mask here that was right every time its screen came up in the emulated test. The screen is easy to call up: it is the volume display. It comes up when you press one of the two volume buttons inside the coin door. In an emulator two keys stand for them, 8 (quieter) and 9 (louder), unless you changed the keys. If the game asks you to open the coin door, press the End key first. The volume control of your computer does not bring the screen up.
 
@@ -33,10 +33,10 @@ Each game has one mask here that was right every time its screen came up in the 
 The editor shows no codes, so the test goes another way:
 
 1. [Make two dumps](read-your-dump.md#make-a-dump), both with the screen in them. Start a project from the first.
-2. Make a comparison mask, give it to a frame of that screen that is shown for 100 ms or more (the time stands under the frame), draw the box and invert it: [how to](use-with-serum.md#try-one-screen-first). In shorter frames the picture before is often still mixed in. A Serum mask marks the dots to ignore. Its number does not matter for this test, so M03 can be mask 0 too.
+2. Make a comparison mask, give it to a frame of that screen that is shown for 100 ms or more (the time stands under the frame, but the editor writes 30 ms if a picture stood still for more than 4 seconds), draw the box and invert it: [how to](use-with-serum.md#try-one-screen-first). In shorter frames the picture before is often still mixed in. A Serum mask marks the dots to ignore. Its number does not matter for this test, so M03 can be mask 0 too.
 3. Press `Mask` again to switch it off, and put any colour on that frame.
 4. Clear away the copies: with that frame open, press `Delete Same As Current...`. Otherwise an uncoloured frame of the same screen can come up instead of yours.
-5. Load the second dump in the frame tester. Look up the number of your frame first, because step 4 may have changed it. Does your frame come up on that screen, and on no other? If another frame of the same screen comes up for a few hundredths of a second as the screen appears, that is normal: the picture before is still mixed in. If it stays longer, the mask missed a picture: tell us.
+5. Load the second dump in the frame tester. Look up the number of your frame first, because step 4 may have changed it. Does your frame come up on that screen, and on no other? As the screen appears, your frame can come up to a tenth of a second late, in Hurricane a quarter: the picture before is still mixed in. Until then you see another frame or none. If it takes longer, the mask missed a picture: tell us.
 
 ## Tell us, either way
 

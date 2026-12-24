@@ -7,7 +7,8 @@ This file is for AI assistants working for someone. It says what is here, what i
 ## What is proven, and what is not
 
 - The masks were found by program and tested on other recordings of the same emulated games. The figures in the index are from that test.
-- Nobody has tried them in an editor, on a PIN2DMD board or on a real machine, except as listed here. Reports: None so far.
+- On 2026-12-24 the codes were compared by program with libserum 3.0.0, PPUC Colorizing DMD 4.0.0 and the PIN2DMD editor of June 2023: none differed.
+- Nobody has tried them by hand in an editor, on a PIN2DMD board or on a real machine, except as listed here. Reports: None so far.
 - Do not tell anyone that they work on real hardware. Say "tested on emulated games".
 - No colours, pictures from the games, ROMs or finished colourisations are here.
 

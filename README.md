@@ -1,18 +1,52 @@
 # DMD Colour Map
 
-**Colouring the dot matrix display of a pinball machine with Serum or PIN2DMD? Start here.** For each game below, this project lists the masks to draw in your editor. In tests on emulated games they told nearly all of its screens apart, whatever the score said. One list serves all production versions of a game, and it says where a version differs. The colours are yours to choose.
+**Colouring the dot matrix display of a pinball machine? Here are masks for 13 Williams and Bally games.** For Serum and PIN2DMD, one list per game for all the ROM versions it names. Free, also in colourisations you sell.
 
-**Games, with the number of versions:** The Addams Family (11), Black Rose (3), Bram Stoker's Dracula (1), Creature from the Black Lagoon (3), Doctor Who (2), Fish Tales (3), The Getaway: High Speed II (4), Hurricane (1), League Champ (1), The Party Zone (4), Strike Master Shuffle Alley (1), Twilight Zone (9) and White Water (6). That makes 49 versions of 13 games, all of them WPC games by Williams and Bally. **Masks for other games are welcome, whoever made them:** see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+![Four pictures of a pinball display, numbered 1 to 4 and explained below](site/demo.svg)
 
-1. **[Browse the maps](https://kinghavok.github.io/dmd-colour-map/)** online. Choose your game, your tool and your version. The page shows the masks in the order to draw them, and for every screen which mask catches it, how often it worked in the tests, and what to hide when you colour it frame by frame.
-2. **Get the project,** to read a dump of your own game or to have the page offline. Download all of it, not single files: press the green button `Code` at the top of the [project](https://github.com/KingHavok/dmd-colour-map), then `Download ZIP`, and unpack the file. The page is `index.html` in the folder `site`.
-3. **Follow the steps.** [`maps/README.md`](maps/README.md#use-a-map) goes through making the triggers, step by step, and [reads a dump of your own game](maps/README.md#read-your-own-dump) to tell you which frames to use. It also has the test results of every game and the file format.
+1. The game only sends orange dots, and the score keeps changing. So the same screen never looks quite the same.
+2. So compare only a part that stays the same. That box is a mask.
+3. Now the software knows the screen, and your colours come up: with any score, and in any ROM version that draws this part the same way.
+4. This box is too small. Two screens look the same in it, so one of them comes up in the colours of the other.
 
-You draw the masks and make the triggers in your own editor, from your own frames. The project has no coloured frames, no ready-made project files, no ROMs and no pictures from the games.
+*"Night Ferry" is an invented game, drawn by program. No part of the drawing comes from a real one.*
 
-**Status: in development.** The masks were found and tested automatically on emulated games. None has been tried in an editor, on a PIN2DMD board or on a real machine. If you try one, please say what happened: under [Issues](https://github.com/KingHavok/dmd-colour-map/issues), press `New issue` and choose `Blank issue`.
+Before your colours can come up, the software has to know which screen the game is showing. So everyone hunts for the small part that stays the same, by hand, game after game, often for one ROM version only. Here a program has done that search. You draw the boxes, make the triggers and bring the colours.
 
-**Independent project.** The makers of the games, the owners of their names and the makers of Serum, PIN2DMD and PinMAME do not endorse it. The names only say what the masks are for.
+**Tested on emulated games only.** Nobody has tried a list in an editor, on a PIN2DMD board or on a real machine yet. You could be the first: [try one mask](docs/try-one-mask.md).
+
+## Start here
+
+| You | Go to |
+|---|---|
+| make colourisations | **[The masks, game by game](https://kinghavok.github.io/dmd-colour-map/masks.html)**, then the steps for [Serum](docs/use-with-serum.md) or [PIN2DMD](docs/use-with-pin2dmd.md) |
+| have never done this | [New to this?](https://kinghavok.github.io/dmd-colour-map/start.html) |
+| only play, but know a game by heart | [Check our names for its screens](https://kinghavok.github.io/dmd-colour-map/names.html) |
+| want to draw something new, not colour the old | [Draw something entirely new](https://kinghavok.github.io/dmd-colour-map/start.html#new-art) |
+| own a machine or a cabinet | Nothing to install here, but [you can help](CONTRIBUTING.md) |
+| write an editor, a player or firmware | [Format, and an example to check your codes](maps/FORMAT.md) |
+| want to know how it was done | [How the masks were found and tested](maps/METHOD.md), [results and what goes wrong](maps/RESULTS.md) |
+| have an AI assistant | Give it [`llms.txt`](https://kinghavok.github.io/dmd-colour-map/llms.txt). To change this project: [`AGENTS.md`](AGENTS.md) |
+
+## The games
+
+The Addams Family (11 versions), Black Rose (3), Bram Stoker's Dracula (1), Creature from the Black Lagoon (3), Doctor Who (2), Fish Tales (3), The Getaway: High Speed II (4), Hurricane (1), League Champ (1), The Party Zone (4), Strike Master Shuffle Alley (1), Twilight Zone (9) and White Water (6): 49 versions, [named here](maps/README.md#the-games).
+
+**Data East, Sega, Stern, Gottlieb, Capcom?** No lists yet: the program that finds masks reads only WPC games by Williams and Bally so far. Masks you made yourself are welcome for any maker's game. [Ask for a game](https://github.com/KingHavok/dmd-colour-map/issues/new?template=wanted.yml).
+
+## What you get, and what is left to do
+
+**You get** the masks in the order to draw them, the screens each one recognises, the codes to expect, and a name for every screen.
+
+**You still** draw the masks in your editor, make the triggers from a recording of your own game, and choose all the colours. There is no file to load into an editor.
+
+**Not in here:** ROMs, recordings, pictures from the games, coloured frames, project files, or anything from someone else's colourisation. A program worked the masks out from the original orange pictures of the emulated games. If you think something here is yours, [say so](https://github.com/KingHavok/dmd-colour-map/issues), and it comes down while we look.
+
+## Help out
+
+This is meant to become a community project. So far it is one person, so you would be the second. The best help is small: [try one mask and say what happened](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml), or [correct the name of a screen](https://github.com/KingHavok/dmd-colour-map/issues/new?template=name.yml). [All the ways to help](CONTRIBUTING.md), with jobs for programmers. If you came here from a forum, a reply in that thread is just as good.
+
+An AI coding assistant wrote most of the programs, named the screens and helped with the texts. The masks come from calculation and tests.
 
 ## Use it freely, give credit
 
@@ -22,29 +56,23 @@ Use the masks in any colourisation, free or paid. Yours stays yours. Put this li
 
 The masks and texts are under [CC BY 4.0](LICENSE), with an extra permission: colourisation packs that name the project may be locked and have terms of their own. The programs are under [MIT](LICENSE-CODE). [`LICENSING.md`](LICENSING.md) says it all in one page.
 
-## Layout
+**Independent project.** The makers of the games, the owners of their names and the makers of Serum, PIN2DMD and PinMAME do not endorse it. The names only say what the masks are for.
+
+## Get it
+
+To look things up you need only the [web page](https://kinghavok.github.io/dmd-colour-map/). To read a recording of your own game, or to have the page offline, download all of it: press the green button `Code` at the top of the [project](https://github.com/KingHavok/dmd-colour-map), then `Download ZIP`, and unpack the file. The page is `index.html` in the folder `site`. The programs need Python 3.8 or newer and nothing else.
 
 ```text
-maps/             the mask maps, one per game, with screen names and settings
-contributed/      masks that people sent in, for any game, not tested yet
-site/             the browsable page made from the maps
-docs/             decision log: what was decided and why
-src/wpcmask/      mask finder and map tools, inventory, capture adapters, labelling, matching and metrics
-tools/            makes the page and the tables, prepares a release
-tests/            synthetic tests and repository hygiene checks
-catalogue/        games, revisions, ROM sets, aliases, sources and exceptions
+maps/             the mask lists, one per game, with screen names, results and format
+docs/             step by step: Serum, PIN2DMD, recordings, choosing triggers. Also the decision log
+site/             the web pages made from the maps
+contributed/      what people report and send in
+src/wpcmask/      the programs: mask finder, map tools
+tools/            makes the pages and the tables, prepares a release
+tests/            tests on invented games. Run them all with: sh scripts/check.sh
+catalogue/        games, ROM versions and their names
 guides/, recipes/, reports/, schemas/, targets/
-                  a separate line of work: hand-checked detection records, begun with Twilight Zone. None is finished
+                  a separate, unfinished line of work: detection records checked by hand. Not needed for the maps
 ```
 
-## Checks
-
-The checks need Python 3.8 or newer, nothing else and no private inputs. They take several minutes, longer without a C compiler.
-
-```sh
-sh scripts/check.sh
-```
-
-## What is not here
-
-ROMs, NVRAM, captures, emulator state, third-party artwork and colourisation projects never enter this repository. How a release is checked for them is in the [reports index §3](reports/README.md#3-redaction-rules).
+How a release is checked for things that must not be in it is in the [reports index §3](reports/README.md#3-redaction-rules).

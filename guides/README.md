@@ -1,5 +1,7 @@
 # Guides
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../maps/README.md).
+
 Status: **draft, 2026-12-21; source keys updated 2026-12-22 (Capture report).** Nothing here is finished. No compatibility with any editor or device is claimed ([decision log](../docs/decision-log.md) D-007).
 
 **To colour a game you need none of these guides: use the [mask maps](../maps/README.md).** The maps were found and tested by program (DL D-031, D-033). These guides are about separate work, detection records checked by hand.

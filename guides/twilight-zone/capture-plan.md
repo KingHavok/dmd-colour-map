@@ -1,5 +1,7 @@
 # Twilight Zone capture plan
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../../maps/README.md).
+
 Status: **draft 3, 2026-12-22. The first batch is recorded: the 83 planned runs and 1 supplementary exploratory run (Capture report).** This plan covers 9.2 and 9.4H (Brief §3). Source keys are explained in the [guides index](../README.md#source-keys).
 
 Related: [scene definitions](scene-definitions.md) · [labelling checklist](labelling-checklist.md) · [split plan](split-plan.md) · [missing inputs](missing-inputs.md)

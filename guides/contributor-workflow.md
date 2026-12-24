@@ -1,5 +1,7 @@
 # Contributor workflow
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../maps/README.md).
+
 Status: **draft 1, 2026-12-21.** **To send in masks, see [`CONTRIBUTING.md`](../CONTRIBUTING.md) instead.** This guide is about detection records checked by hand, and no channel for contributing to those is open yet. The owner decides what the project itself publishes (Brief §8). What is already published may be shared under its [licence](../LICENSING.md). Source keys are explained in the [guides index](README.md#source-keys).
 
 Related: [methodology](methodology.md) · [reports](../reports/README.md) · [recipe lifecycle](../recipes/README.md)

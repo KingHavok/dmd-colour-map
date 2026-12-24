@@ -1,5 +1,7 @@
 # Interoperability experiment
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../maps/README.md).
+
 Status: **plan, draft 2, 2026-12-21. Every result is untested.** No editor build, device firmware or hardware has been named for testing yet (DL Q-006). Source keys are explained in the [guides index](README.md#source-keys).
 
 Purpose (Brief §6): establish, on named builds, how an author's tools treat orientation, mask polarity, planes, packing, ignored dots and key display, before any recommendation offers keys or files for those tools. The PIN2DMD pages are workflow references only; exact behaviour must be determined on a named editor build and an identified firmware version (Brief §6).

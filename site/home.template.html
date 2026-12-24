@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DMD Colour Map</title>
+<meta name="description" content="Free masks for colouring (colorizing) pinball dot matrix displays with Serum or PIN2DMD. 13 Williams and Bally games, one list per game for all the ROM versions it names. Tested on emulated games, not yet on a real machine.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DMD Colour Map: masks for 13 pinball games">
+<meta property="og:description" content="Free masks for colouring pinball displays with Serum or PIN2DMD. 13 games, one list per game for all the ROM versions it names. Tested on emulated games. You bring the colours.">
+<meta property="og:url" content="https://kinghavok.github.io/dmd-colour-map/">
+<meta property="og:image" content="https://kinghavok.github.io/dmd-colour-map/preview.png">
+<meta property="og:image:alt" content="The same invented pinball screen twice: in orange dots, and in colour">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/markdown" href="https://kinghavok.github.io/dmd-colour-map/llms.txt" title="For AI assistants">
+<link rel="stylesheet" href="style.css">
+<script>/* Links to a game used to lead to this page. */
+(() => {
+  const games = /*GAMES*/[], go = () => { if (games.includes(location.hash.slice(1))) location.replace("masks.html" + location.hash); };
+  go(); addEventListener("hashchange", go);
+})();</script>
+</head>
+<body>
+<header class="top"><div class="wide">
+<nav class="bar" aria-label="Main"><b><a href="index.html">DMD Colour Map</a></b><a href="masks.html">Masks</a><a href="start.html">New to this?</a><a href="#help">Help out</a><a href="https://github.com/KingHavok/dmd-colour-map">GitHub</a></nav>
+<div class="head"><div>
+<h1>Colouring a pinball display? Here are masks for 13 games.</h1>
+<p class="sub">For people who make colourisations, or want to start. You get lists: which boxes to draw in your editor, and which screens each one recognises. There are no finished colours here, and no file to load.</p>
+</div>
+<div class="status"><p><b>Tested on emulated games only.</b> Nobody has tried a list in an editor, on a PIN2DMD board or on a real machine yet. You could be the first: <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/docs/try-one-mask.md">try one mask</a>.</p></div></div>
+<div class="dmd"><div id="screen"><!--STILL 2--></div></div>
+<div class="play" id="play" hidden>
+<div class="pick" role="group" aria-label="Mask"><button type="button" id="without" aria-pressed="false">No mask</button><button type="button" id="with" aria-pressed="true">With a mask</button><button type="button" id="bad" aria-pressed="false">Bad mask</button></div>
+<p id="say"></p>
+<button type="button" class="plain" id="pause">Pause</button>
+</div>
+<p class="made">“Night Ferry” is an invented game, drawn by program for this page. No picture here comes from a real game. Do you draw? <a href="#help" style="color:inherit">We would love a better one.</a></p>
+<div class="lead">
+<p>Before your colours can come up, the software has to know which screen the game is showing. But the score keeps changing. So everyone hunts for the small part that stays the same: <b>the mask</b>. By hand, game after game, often for one ROM version only.</p>
+<p><b>Here a program has done that search, for 13 Williams and Bally games.</b> One list per game, made to fit all the ROM versions listed below (<!--VERSIONS--> in all), for Serum and PIN2DMD. Free, also in colourisations you sell.</p>
+</div>
+<div class="go"><a class="button" href="masks.html">Show me the masks</a><a class="button second" href="start.html">I’m new to this</a></div>
+</div></header>
+
+<main class="wide">
+<section id="how">
+<h2>What a mask does</h2>
+<ol class="four"><!--STILLS--></ol>
+<p>Now do that for the <!--ADDAMS--> screens we found in The Addams Family, on 11 ROM versions. That is what a list on this site is: which boxes to draw, in which order, and which screens each one recognises.</p>
+</section>
+
+<section id="you">
+<h2>What’s in it for you</h2>
+<div class="doors">
+<div id="colourisers"><h3>You already colourise</h3>
+<p>Choose your game and your tool, and draw the masks in the order shown. You make the triggers from a recording of your own game, and there are many more of them than masks: a full Serum list has about 340 in Fish Tales and more than 620 in Twilight Zone. The lists keep to what the editors hold, 64 masks for Serum and 25 for PIN2DMD. If your PIN2DMD board takes only 10, use the first 10: in the emulated tests, these and the triggers that need no mask caught 82.7% to 99.5% of the screens that came up, depending on the game.<br><a href="masks.html">Masks</a> · <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/docs/use-with-serum.md">Steps for Serum</a> · <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/docs/use-with-pin2dmd.md">Steps for PIN2DMD</a></p></div>
+<div id="beginners"><h3>You have never done this</h3>
+<p>Start with the page for beginners. It says what the programs are, what you need for a computer or for a real machine, and how to colour one screen first to see if you like it.</p>
+<p><a href="start.html">Start here</a></p></div>
+<div id="artists"><h3>You want to draw something new</h3>
+<p>A mask tells you “this is the extra ball screen”. What appears then is up to you: the old drawing in colour, or a new one of your own. Each game’s list names the screens we have seen.</p>
+<p>Serum or PIN2DMD has to show your picture. Nobody has tried that with these lists yet.<br><a href="start.html#new-art">What you can draw, and for what</a></p></div>
+<div id="owners"><h3>You own a machine or a cabinet</h3>
+<p>There is nothing to install for you here yet: this is for the people who make the colours.</p>
+<p>But you know the games, and some of our names for their screens will be wrong or odd. <a href="names.html">Look through the names of a game you know</a></p></div>
+<div id="developers"><h3>You write the tools</h3>
+<p>The lists are plain JSON with a version number. One page gives the format, how each code is computed for Serum and for each PIN2DMD bit plane, and an example you can check against your own program.</p>
+<p><a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/maps/FORMAT.md">Format and worked example</a> · <a href="games.json">All games as JSON</a> · <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/maps/METHOD.md">How it was captured and tested</a></p></div>
+<div id="assistants"><h3>An AI assistant works for you</h3>
+<p>Give it this address. It says what it may do by itself, and what it must leave to you:</p>
+<p><a href="https://kinghavok.github.io/dmd-colour-map/llms.txt">https://kinghavok.github.io/dmd-colour-map/llms.txt</a></p></div>
+</div>
+</section>
+
+<section id="games">
+<h2>The games so far</h2>
+<p>Choose a game to see its masks. In tests on emulated games that were not used to find them, the full lists caught at least <!--LEAST--> of every 100 screens that came up, in each of these games, all its versions together. That is an average: in most games the final scores are missed more often. It says nothing yet about real machines. <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/maps/RESULTS.md#what-goes-wrong">What goes wrong</a></p>
+<table class="games">
+<thead><tr><th scope="col">Game</th><th scope="col">ROM versions</th><th scope="col" class="n">Screens</th><th scope="col" class="n">Masks for Serum / PIN2DMD</th><th scope="col">Tried for real</th></tr></thead>
+<tbody>
+<!--ROWS-->
+</tbody>
+</table>
+<p class="small">“Tried for real” means in an editor, on a display board or on a machine, by a person who tells us how it went. Failures are listed too.</p>
+<h3 id="other-makers">Data East, Sega, Stern, Gottlieb, Capcom?</h3>
+<p>No lists yet. The program that finds masks reads only Williams and Bally WPC games so far. Masks you found by hand are welcome for any game with a dot matrix display, even just five of them. <a href="https://github.com/KingHavok/dmd-colour-map/issues/new?template=wanted.yml">Ask for a game</a>, or <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/CONTRIBUTING.md">send in masks</a>.</p>
+</section>
+
+<section id="help">
+<h2>Small jobs that would help a lot</h2>
+<p>This is meant to become a community project. So far it is one person, so you would be the second. No GitHub account? If you came here from a forum, reply in that thread, in your own words and your own language. We ask you first, then put it in for you, with your name if you like.</p>
+<ul class="jobs">
+<li><b>Try one mask</b><p><!--TRY--> Does it? Yes or no, both help. <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/docs/try-one-mask.md">One mask for each game, and how to do it in Serum</a> · <a href="https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml">Tell us how it went</a></p></li>
+<li><b>Be our real machine</b><p>We know of no colourisation made with these masks yet, so there is nothing to play today. When one appears, play it on your machine or cabinet and tell us which screen came up wrong, and on which ROM version. <a href="https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml">Report a wrong screen</a></p></li>
+<li><b>Correct a name</b><p>An AI assistant named the screens. If you know a game by heart, you will find names that are wrong or odd. <a href="names.html">All the names, game by game</a></p></li>
+<li><b>Share your masks</b><p>For any maker’s game, as you have them. Send masks you made yourself, or masks whose author agreed to our terms. They are listed under your name and marked as untested until someone has checked them. <a href="https://github.com/KingHavok/dmd-colour-map/issues/new?template=masks.yml">Send in masks</a></p></li>
+<li><b>Draw for this page</b><p>Wanted: a short dot animation, 128 × 32, for the top of this page. An invented game, nothing from a real one. A GIF or single pictures will do. Your name goes under it. Show it <a href="https://github.com/KingHavok/dmd-colour-map/issues/new">on GitHub</a>, or in the forum if you came here from one.</p></li>
+<li><b>Write code</b><p>The programs are Python, with nothing to install, and you need no ROMs to run the tests. <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/CONTRIBUTING.md#code">Jobs for programmers</a></p></li>
+</ul>
+</section>
+
+<section id="answers">
+<h2>Straight answers</h2>
+<dl>
+<dt>Were anyone’s colourisations used to make this?</dt>
+<dd>No. A program compared the original orange pictures of the games, running in emulation, and worked the masks out from those. No Serum or PIN2DMD file by anyone went into it. Masks from someone else’s work are accepted only if their author agreed to <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/CONTRIBUTING.md#what-you-agree-to">our terms</a>. If you think something here is yours, <a href="https://github.com/KingHavok/dmd-colour-map/issues">say so</a>, and it comes down while we look.</dd>
+<dt>Who is behind it, and was AI used?</dt>
+<dd>I’m KingHavok. I wanted one mask list per game for all its versions, so that a colourisation made for one ROM can also serve the others. In emulation the masks do that. Nobody has tried it with a finished colourisation yet. An AI coding assistant wrote most of the programs, named the screens and helped with these pages. The masks themselves come from calculation: a program played the emulated games thousands of times, compared the pictures, and then tested the lists on other recordings. <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/maps/METHOD.md">How it was captured and tested</a></dd>
+<dt>May I sell what I make with it?</dt>
+<dd>As far as our masks go, yes. You may also lock it and set your own terms, as long as you put our one line in the build notes. The makers of PIN2DMD have terms of their own for what their editor exports, so ask them first. <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/LICENSING.md">The licence, in plain words</a></dd>
+<dt>Will the lists change under me?</dt>
+<dd>A list that has been published keeps its mask numbers. If one has to change, it is written in the <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/maps/CHANGES.md">list of changes</a>, with the date and the masks concerned.</dd>
+<dt>Is it official?</dt>
+<dd>No. The makers of the games, of Serum, PIN2DMD and PinMAME have nothing to do with it and do not endorse it. Please do not ask them for help with these masks: ask here.</dd>
+<dt>Are there ROMs or pictures from the games in it?</dt>
+<dd>No, and please do not send any.</dd>
+</dl>
+</section>
+
+<section id="credit">
+<h2>If you use it</h2>
+<p class="line">Put this line in the notes of your colourisation: <q id="line"><!--CREDIT--></q> <button type="button" id="copy" hidden>Copy</button></p>
+</section>
+
+<footer>
+<p>The masks and texts are under CC BY 4.0, with an extra permission for colourisation packs, and the programs under MIT. The games, their artwork, names and trademarks belong to their owners. The names here only say what the masks are for.</p>
+<p><a href="https://github.com/KingHavok/dmd-colour-map">The project on GitHub</a> · <a href="https://github.com/KingHavok/dmd-colour-map/blob/HEAD/LICENSING.md">Licences</a> · To use this page without a network, download the project and open <code>site/index.html</code>.</p>
+</footer>
+</main>
+<script>
+const FILM = /*FILM*/null;
+(() => {
+  const $ = id => document.getElementById(id), copy = $("copy"), line = $("line");
+  copy.hidden = false;
+  copy.addEventListener("click", () => {
+    const say = t => { copy.textContent = t; setTimeout(() => copy.textContent = "Copy", 1500); };
+    const mark = () => { getSelection().selectAllChildren(line); say("Marked: copy it now"); };
+    navigator.clipboard ? navigator.clipboard.writeText(line.textContent).then(() => say("Copied"), mark) : mark();
+  });
+  /* The display. Each frame carries the code of the whole picture and of the part in the box. The author coloured one frame of each screen:
+     its colours come up when the code compared is the one of that frame. */
+  const S = 8, canvas = document.createElement("canvas"), g = canvas.getContext("2d"), home = {};
+  canvas.width = 128 * S; canvas.height = 32 * S; canvas.setAttribute("role", "img");
+  const frames = FILM.frames.map(([name, version, packed, whole, inside, bad]) => {
+    const inks = packed.replace(/(\d+)(\D)/g, (_, n, c) => c.repeat(+n)), f = {name, version, inks, whole, inside, bad};
+    home[name] = home[name] || f;
+    return f;
+  });
+  let mode = "with", at = 0, timer = null;
+  function draw() {
+    const f = frames[at], part = {without: "whole", with: "inside", bad: "bad"}[mode], known = Object.keys(home).find(n => home[n][part] === f[part]), mixed = known && known !== f.name;
+    g.fillStyle = "#120d0b"; g.fillRect(0, 0, canvas.width, canvas.height);
+    for (let i = 0; i < 4096; i++) {
+      const [level, colour] = FILM.inks[f.inks[i]];
+      g.fillStyle = !known || !level ? FILM.amber[level] : mixed ? FILM.wrong[f.inks[i]] || colour : colour;
+      g.fillRect(i % 128 * S, (i >> 7) * S, S - 1.4, S - 1.4);
+    }
+    if (mode !== "without") {
+      const box = mode === "bad" ? FILM.bad : FILM.box;
+      g.strokeStyle = "#5fe0ff"; g.lineWidth = 3;
+      g.strokeRect(box[0] * S - 4, box[1] * S - 4, (box[2] - box[0]) * S + 6, (box[3] - box[1]) * S + 6);
+    }
+    const names = {ferry: "score screen", storm: "storm screen"}, what = names[f.name], say = $("say");
+    say.replaceChildren(`ROM version ${f.version}. `, {with: "Compare only the box. Its code: ", without: "Compare the whole picture. Its code: ", bad: "This box is too small. Its code: "}[mode],
+      Object.assign(document.createElement("code"), {textContent: f[part]}), " ",
+      Object.assign(document.createElement("span"), {className: known && !mixed ? "yes" : "no", textContent: mixed ? `Taken for the ${names[known]}: wrong colours.` : known ? `That is the ${what}.` : "Never seen before: no colours."}));
+    canvas.setAttribute("aria-label", `A made-up pinball screen, ${known ? "in colour" : "in orange dots"}: the ${what}`);
+  }
+  const step = () => { at = (at + 1) % frames.length; draw(); };
+  function run(on) { clearInterval(timer); timer = on ? setInterval(step, 330) : null; $("pause").textContent = on ? "Pause" : "Play"; }
+  for (const id of ["without", "with", "bad"]) $(id).addEventListener("click", () => { mode = id; for (const x of ["without", "with", "bad"]) $(x).setAttribute("aria-pressed", String(x === id)); draw(); });
+  $("pause").addEventListener("click", () => run(!timer));
+  $("screen").replaceChildren(canvas); $("play").hidden = false;
+  at = 4; draw();
+  run(!matchMedia("(prefers-reduced-motion: reduce)").matches);
+})();
+</script>
+</body>
+</html>

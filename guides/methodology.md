@@ -1,5 +1,7 @@
 # Methodology
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../maps/README.md).
+
 Status: **draft 3, 2026-12-22 (Latency row, evidence status, KD-3 and new KD-12 updated after the first capture batch; KD-12 then partly resolved by a least-squares fit that rejects chance matches, with over-rejection still open; KD-12 evidence from eight more titles added the same day).** Measures, counting rules, proposed pilot gates, the discovery workflow, the transfer rule, evidence levels and known differences from the reference pipeline. Gates are **working criteria to review before the final test set is collected** (Brief §7). Source keys are explained in the [guides index](README.md#source-keys).
 
 Related: [split plan](twilight-zone/split-plan.md) · [labelling checklist](twilight-zone/labelling-checklist.md) · [recipe lifecycle](../recipes/README.md) · [reports](../reports/README.md)

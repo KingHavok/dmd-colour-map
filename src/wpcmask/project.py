@@ -2,6 +2,8 @@
 
 ``tools/set_project.py`` changes the name and the addresses here and everywhere else they are written.
 """
+import re
+
 NAME = "DMD Colour Map"
 LINK = "https://github.com/KingHavok/dmd-colour-map"
 PAGE = "https://kinghavok.github.io/dmd-colour-map/"
@@ -13,6 +15,11 @@ def credit(name, link):
 
 
 CREDIT = credit(NAME, LINK)
+
+
+def files(link):
+    """Where the plain files are, for programs: GitHub has a separate address for that."""
+    return re.sub(r"^https://github\.com/", "https://raw.githubusercontent.com/", link) + "/HEAD"
 
 
 def chosen(value):

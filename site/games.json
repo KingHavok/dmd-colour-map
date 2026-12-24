@@ -1,0 +1,522 @@
+{
+ "format": "dmd-colour-map-index/1",
+ "project": "https://github.com/KingHavok/dmd-colour-map",
+ "guide_for_assistants": "https://kinghavok.github.io/dmd-colour-map/llms.txt",
+ "map_format": "https://github.com/KingHavok/dmd-colour-map/blob/HEAD/maps/FORMAT.md",
+ "tested": "On emulated games only. What people report from editors, boards and real machines is in tried_for_real.",
+ "license": {
+  "id": "CC-BY-4.0",
+  "credit": "Uses detection masks from DMD Colour Map (https://github.com/KingHavok/dmd-colour-map). The masks are under CC BY 4.0.",
+  "more": "You may sell what you make with these masks. Colourisation packs may also be locked and have terms of their own, if they name the project in their build notes or where people get them. See LICENSING.md in the project."
+ },
+ "games": [
+  {
+   "game": "the-addams-family",
+   "title": "The Addams Family",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/the-addams-family.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#the-addams-family",
+   "versions": [
+    {
+     "name": "L-1",
+     "rom_set": "taf_l1"
+    },
+    {
+     "name": "L-2",
+     "rom_set": "taf_l2"
+    },
+    {
+     "name": "L-3",
+     "rom_set": "taf_l3"
+    },
+    {
+     "name": "L-4",
+     "rom_set": "taf_l4"
+    },
+    {
+     "name": "L-5",
+     "rom_set": "taf_l5"
+    },
+    {
+     "name": "L-6",
+     "rom_set": "taf_l6"
+    },
+    {
+     "name": "H-4",
+     "rom_set": "taf_h4"
+    },
+    {
+     "name": "Gold H-3",
+     "rom_set": "tafg_h3"
+    },
+    {
+     "name": "Gold LA-2",
+     "rom_set": "tafg_la2"
+    },
+    {
+     "name": "Gold LA-3",
+     "rom_set": "tafg_la3"
+    },
+    {
+     "name": "Gold LX-3",
+     "rom_set": "tafg_lx3"
+    }
+   ],
+   "screens": 96,
+   "tools": {
+    "serum": {
+     "masks": 55,
+     "screens_with_trigger": 96,
+     "emulated_test_caught_percent": 99.6,
+     "emulated_test_right_screen_percent": 99.7
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 96,
+     "emulated_test_caught_percent": 99.2,
+     "emulated_test_right_screen_percent": 99.7
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "black-rose",
+   "title": "Black Rose",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/black-rose.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#black-rose",
+   "versions": [
+    {
+     "name": "L-1",
+     "rom_set": "br_l1"
+    },
+    {
+     "name": "L-3",
+     "rom_set": "br_l3"
+    },
+    {
+     "name": "L-4",
+     "rom_set": "br_l4"
+    }
+   ],
+   "screens": 85,
+   "tools": {
+    "serum": {
+     "masks": 33,
+     "screens_with_trigger": 85,
+     "emulated_test_caught_percent": 99.4,
+     "emulated_test_right_screen_percent": 98.2
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 85,
+     "emulated_test_caught_percent": 99.4,
+     "emulated_test_right_screen_percent": 98.2
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "bram-stokers-dracula",
+   "title": "Bram Stoker's Dracula",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/bram-stokers-dracula.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#bram-stokers-dracula",
+   "versions": [
+    {
+     "name": "L-1",
+     "rom_set": "drac_l1"
+    }
+   ],
+   "screens": 73,
+   "tools": {
+    "serum": {
+     "masks": 40,
+     "screens_with_trigger": 73,
+     "emulated_test_caught_percent": 100.0,
+     "emulated_test_right_screen_percent": 99.7
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 73,
+     "emulated_test_caught_percent": 100.0,
+     "emulated_test_right_screen_percent": 99.6
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "creature-from-the-black-lagoon",
+   "title": "Creature from the Black Lagoon",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/creature-from-the-black-lagoon.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#creature-from-the-black-lagoon",
+   "versions": [
+    {
+     "name": "L-2",
+     "rom_set": "cftbl_l2"
+    },
+    {
+     "name": "L-3",
+     "rom_set": "cftbl_l3"
+    },
+    {
+     "name": "L-4",
+     "rom_set": "cftbl_l4"
+    }
+   ],
+   "screens": 105,
+   "tools": {
+    "serum": {
+     "masks": 43,
+     "screens_with_trigger": 105,
+     "emulated_test_caught_percent": 99.5,
+     "emulated_test_right_screen_percent": 100.0
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 105,
+     "emulated_test_caught_percent": 99.4,
+     "emulated_test_right_screen_percent": 100.0
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "doctor-who",
+   "title": "Doctor Who",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/doctor-who.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#doctor-who",
+   "versions": [
+    {
+     "name": "L-1",
+     "rom_set": "dw_l1"
+    },
+    {
+     "name": "L-2",
+     "rom_set": "dw_l2"
+    }
+   ],
+   "screens": 34,
+   "tools": {
+    "serum": {
+     "masks": 26,
+     "screens_with_trigger": 34,
+     "emulated_test_caught_percent": 99.6,
+     "emulated_test_right_screen_percent": 99.9
+    },
+    "pin2dmd": {
+     "masks": 24,
+     "screens_with_trigger": 34,
+     "emulated_test_caught_percent": 99.5,
+     "emulated_test_right_screen_percent": 99.9
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "fish-tales",
+   "title": "Fish Tales",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/fish-tales.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#fish-tales",
+   "versions": [
+    {
+     "name": "L-3",
+     "rom_set": "ft_l3"
+    },
+    {
+     "name": "L-4",
+     "rom_set": "ft_l4"
+    },
+    {
+     "name": "L-5",
+     "rom_set": "ft_l5"
+    }
+   ],
+   "screens": 67,
+   "tools": {
+    "serum": {
+     "masks": 42,
+     "screens_with_trigger": 67,
+     "emulated_test_caught_percent": 99.4,
+     "emulated_test_right_screen_percent": 100.0
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 67,
+     "emulated_test_caught_percent": 99.4,
+     "emulated_test_right_screen_percent": 99.7
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "the-getaway-high-speed-ii",
+   "title": "The Getaway: High Speed II",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/the-getaway-high-speed-ii.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#the-getaway-high-speed-ii",
+   "versions": [
+    {
+     "name": "L-1",
+     "rom_set": "gw_l1"
+    },
+    {
+     "name": "L-2",
+     "rom_set": "gw_l2"
+    },
+    {
+     "name": "L-3",
+     "rom_set": "gw_l3"
+    },
+    {
+     "name": "L-5",
+     "rom_set": "gw_l5"
+    }
+   ],
+   "screens": 92,
+   "tools": {
+    "serum": {
+     "masks": 46,
+     "screens_with_trigger": 92,
+     "emulated_test_caught_percent": 99.3,
+     "emulated_test_right_screen_percent": 99.6
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 92,
+     "emulated_test_caught_percent": 98.9,
+     "emulated_test_right_screen_percent": 99.7
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "hurricane",
+   "title": "Hurricane",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/hurricane.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#hurricane",
+   "versions": [
+    {
+     "name": "L-2",
+     "rom_set": "hurr_l2"
+    }
+   ],
+   "screens": 65,
+   "tools": {
+    "serum": {
+     "masks": 47,
+     "screens_with_trigger": 65,
+     "emulated_test_caught_percent": 98.6,
+     "emulated_test_right_screen_percent": 100.0
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 65,
+     "emulated_test_caught_percent": 98.5,
+     "emulated_test_right_screen_percent": 100.0
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "league-champ",
+   "title": "League Champ",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/league-champ.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#league-champ",
+   "versions": [
+    {
+     "name": "1.1",
+     "rom_set": "lc_11"
+    }
+   ],
+   "screens": 42,
+   "tools": {
+    "serum": {
+     "masks": 25,
+     "screens_with_trigger": 42,
+     "emulated_test_caught_percent": 99.8,
+     "emulated_test_right_screen_percent": 99.8
+    },
+    "pin2dmd": {
+     "masks": 21,
+     "screens_with_trigger": 42,
+     "emulated_test_caught_percent": 99.8,
+     "emulated_test_right_screen_percent": 99.8
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "the-party-zone",
+   "title": "The Party Zone",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/the-party-zone.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#the-party-zone",
+   "versions": [
+    {
+     "name": "F-4",
+     "rom_set": "pz_f4"
+    },
+    {
+     "name": "L-1",
+     "rom_set": "pz_l1"
+    },
+    {
+     "name": "L-2",
+     "rom_set": "pz_l2"
+    },
+    {
+     "name": "L-3",
+     "rom_set": "pz_l3"
+    }
+   ],
+   "screens": 74,
+   "tools": {
+    "serum": {
+     "masks": 32,
+     "screens_with_trigger": 74,
+     "emulated_test_caught_percent": 99.8,
+     "emulated_test_right_screen_percent": 100.0
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 74,
+     "emulated_test_caught_percent": 99.8,
+     "emulated_test_right_screen_percent": 100.0
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "strike-master",
+   "title": "Strike Master Shuffle Alley",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/strike-master.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#strike-master",
+   "versions": [
+    {
+     "name": "L-4",
+     "rom_set": "strik_l4"
+    }
+   ],
+   "screens": 39,
+   "tools": {
+    "serum": {
+     "masks": 20,
+     "screens_with_trigger": 38,
+     "emulated_test_caught_percent": 99.6,
+     "emulated_test_right_screen_percent": 100.0
+    },
+    "pin2dmd": {
+     "masks": 17,
+     "screens_with_trigger": 38,
+     "emulated_test_caught_percent": 99.6,
+     "emulated_test_right_screen_percent": 100.0
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "twilight-zone",
+   "title": "Twilight Zone",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/twilight-zone.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#twilight-zone",
+   "versions": [
+    {
+     "name": "L-1",
+     "rom_set": "tz_l1"
+    },
+    {
+     "name": "L-2",
+     "rom_set": "tz_l2"
+    },
+    {
+     "name": "L-3",
+     "rom_set": "tz_l3"
+    },
+    {
+     "name": "L-4",
+     "rom_set": "tz_l4"
+    },
+    {
+     "name": "L-5",
+     "rom_set": "tz_l5"
+    },
+    {
+     "name": "H-7",
+     "rom_set": "tz_h7"
+    },
+    {
+     "name": "H-8",
+     "rom_set": "tz_h8"
+    },
+    {
+     "name": "9.2",
+     "rom_set": "tz_92"
+    },
+    {
+     "name": "9.4H",
+     "rom_set": "tz_94h"
+    }
+   ],
+   "screens": 128,
+   "tools": {
+    "serum": {
+     "masks": 64,
+     "screens_with_trigger": 128,
+     "emulated_test_caught_percent": 99.7,
+     "emulated_test_right_screen_percent": 99.1
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 128,
+     "emulated_test_caught_percent": 99.5,
+     "emulated_test_right_screen_percent": 99.3
+    }
+   },
+   "tried_for_real": []
+  },
+  {
+   "game": "white-water",
+   "title": "White Water",
+   "map": "https://kinghavok.github.io/dmd-colour-map/maps/white-water.json",
+   "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#white-water",
+   "versions": [
+    {
+     "name": "L-2",
+     "rom_set": "ww_l2"
+    },
+    {
+     "name": "L-3",
+     "rom_set": "ww_l3"
+    },
+    {
+     "name": "L-4",
+     "rom_set": "ww_l4"
+    },
+    {
+     "name": "L-5",
+     "rom_set": "ww_l5"
+    },
+    {
+     "name": "LH-5",
+     "rom_set": "ww_lh5"
+    },
+    {
+     "name": "LH-6",
+     "rom_set": "ww_lh6"
+    }
+   ],
+   "screens": 80,
+   "tools": {
+    "serum": {
+     "masks": 48,
+     "screens_with_trigger": 80,
+     "emulated_test_caught_percent": 98.2,
+     "emulated_test_right_screen_percent": 99.9
+    },
+    "pin2dmd": {
+     "masks": 25,
+     "screens_with_trigger": 80,
+     "emulated_test_caught_percent": 98.2,
+     "emulated_test_right_screen_percent": 99.9
+    }
+   },
+   "tried_for_real": []
+  }
+ ]
+}

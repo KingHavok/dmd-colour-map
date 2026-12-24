@@ -1,9 +1,9 @@
-# Puts the browsable page online with GitHub Pages: only site/index.html, whenever it changes on main.
+# Puts the pages and the maps online with GitHub Pages, whenever they change on main.
 name: page
 on:
   push:
     branches: [main]
-    paths: [site/index.html, .github/workflows/page.yml]
+    paths: ["site/**", "maps/*.json", contributed/tried.json, tools/build_site.py, tools/demo.py, .github/workflows/page.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-      - run: mkdir _page && cp site/index.html _page/
+      - run: python3 tools/build_site.py --check && python3 tools/build_site.py --publish _page
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _page

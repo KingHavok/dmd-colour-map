@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check our names: DMD Colour Map</title>
+<meta name="description" content="The names of the screens in 13 pinball games, by number. If you know one of these games, tell us which names are wrong.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wide">
+<nav class="bar" aria-label="Main"><b><a href="index.html">DMD Colour Map</a></b><a href="masks.html">Masks</a><a href="start.html">New to this?</a><a href="index.html#help">Help out</a><a href="https://github.com/KingHavok/dmd-colour-map">GitHub</a></nav>
+<h1>Do you know one of these games? Check our names.</h1>
+<div class="head lead"><div>
+<p>An AI assistant named these screens from recordings of emulated games. Someone who has played a game for years knows better.</p>
+<p>You need to install nothing for this. Choose a game, read through it, and look for names that are wrong or odd.</p>
+</div><div class="status">
+<p><b>Then tell us the game, the number and the better name.</b> One is enough. <a href="https://github.com/KingHavok/dmd-colour-map/issues/new?template=name.yml">Short form on GitHub</a> (needs a free account), or write it in the forum if you came here from one.</p>
+</div></div>
+</div></header>
+
+<main class="wide">
+<p class="small">The numbers are mostly those that the game itself uses, so some are missing. L-4, H-4 or 9.2 are versions of the game’s program. “Called up on purpose” means that we made the program show the screen, without playing to it. Skip what a note says about triggers or masks: that is for the people who make the colours.</p>
+<section class="names">
+<!--GAMES-->
+</section>
+<footer><p><a href="index.html">DMD Colour Map</a> is free and independent. The games, their names and trademarks belong to their owners.</p></footer>
+</main>
+<script>
+(() => {
+  const open = () => { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } };
+  addEventListener("hashchange", open);
+  open();
+})();
+</script>
+</body>
+</html>

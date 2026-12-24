@@ -1,5 +1,6 @@
 """Use a finished mask map: name the screens in a recording of any version of the game, with the codes for Serum or PIN2DMD.
 
+    python3 -m wpcmask map list MAP [--version L-5] [--tool pin2dmd] [--json]
     python3 -m wpcmask map read MAP DUMP [--tool pin2dmd] [--triggers]
     python3 -m wpcmask map check FILE...        (a file of masks that someone sent in)
 
@@ -209,6 +210,52 @@ def matches(reader, records):
     return out
 
 
+# Screens that need their often wrong triggers, by the test recordings: see docs/choose-triggers.md. The same list is in site/template.html.
+NEEDED = {"black-rose": [47, 79], "the-addams-family": [12, 23, 62], "the-getaway-high-speed-ii": [1], "twilight-zone": [132]}
+
+
+def often_wrong(data, screen, trigger):
+    """Whether the page warns about a trigger: right for less than 90% of its time, unless only screens drawn over this one take the rest."""
+    rights = [trigger[k] for k in ("right", "search_right") if trigger.get(k) is not None]
+    if not rights or min(rights) >= 90:
+        return False
+    under = {s["number"]: s.get("also_shows", []) for s in data["screens"]}
+    others = {int(n) for k in ("elsewhere", "search_elsewhere") for n, sec in trigger.get(k, {}).items() if sec >= 1}
+    return not (others and all(screen["number"] in under.get(n, ()) for n in others))
+
+
+def worklist(data, tool="serum", version=None, others=False):
+    """What to make in the editor, for one version or for all: the masks in the order to draw them, then the triggers of each, those that fired
+    in the most test appearances first. ``version`` is a name such as L-5 or a ROM set. Raises ValueError if the map does not have it. With
+    ``others``, what the map lists for other versions only and is not in this one's list anyway: a setting such as coins or free play can bring those
+    pictures up in this one too."""
+    names = {v["revision"].lower(): v["set"] for v in data["versions"]}
+    names.update({v["set"].lower(): v["set"] for v in data["versions"]})
+    if version is not None and version.lower() not in names:
+        raise ValueError("%s has no version %s, only %s" % (data["title"], version, ", ".join(v["revision"] for v in data["versions"])))
+    rom = None if version is None else names[version.lower()]
+    rows = collections.OrderedDict((m["id"], []) for m in data["masks"] if tool in m["for"])
+    rows[None] = []
+
+    def here(s, t):
+        return rom is None or (rom in t.get("only_in", [rom]) and rom in s.get("shown_in", [rom]))
+
+    def codes(t):
+        return {k: v for k, v in t["codes"].items() if k.startswith("plane" if tool == "pin2dmd" else "serum")}
+    have = [(t["mask"], codes(t)) for s in data["screens"] for t in s["triggers"] if tool in t["for"] and here(s, t)] if others else []
+    for s in data["screens"]:
+        for t in s["triggers"]:
+            if tool in t["for"] and here(s, t) != others and (t["mask"], codes(t)) not in have:
+                wrong = often_wrong(data, s, t)
+                rows[t["mask"]].append(collections.OrderedDict([
+                    ("screen", s["number"]), ("name", s["name"]), ("codes", codes(t)),
+                    ("fired", t.get("fired", 0)), ("often_wrong", wrong), ("advice", "make it, in colours that also suit the other screens" if wrong and s["number"] in NEEDED.get(data["game"], ())
+                                                                             else "leave out at first" if wrong else "make it if your own recording shows it" if others else "make it")]))
+    boxes = {m["id"]: [collections.OrderedDict([("left", a), ("top", b), ("width", c - a), ("height", d - b)]) for a, b, c, d in m["keep"]] for m in data["masks"]}
+    return [collections.OrderedDict([("mask", m), ("number_in_editor", None if m is None else int(m[1:]) - 1), ("compare", boxes.get(m, "the whole picture")),
+                                     ("triggers", sorted(ts, key=lambda t: (t["often_wrong"], -t["fired"], t["screen"])))]) for m, ts in rows.items() if ts]
+
+
 def _jobs(text):
     n = int(text)
     if n < 1:
@@ -232,6 +279,11 @@ def main(argv):
     p.add_argument("--maps", default="maps", help="folder with settings.json and names/")
     p.add_argument("--earlier", nargs="+", default=[], metavar="MAP", help="finished maps of this game: their masks are tried too, so that those people use already can stay")
     p.add_argument("--jobs", type=_jobs, default=4)
+    p = sub.add_parser("list", help="list what to make in the editor: masks in order, then their triggers")
+    p.add_argument("map")
+    p.add_argument("--version", help="only what one version needs, such as L-5 or its ROM set")
+    p.add_argument("--tool", choices=mapping.PACKS, default="serum", help="whose masks and codes to list")
+    p.add_argument("--json", action="store_true", help="for other programs")
     p = sub.add_parser("read", help="list the screens shown in a recording")
     p.add_argument("map")
     p.add_argument("dump")
@@ -255,6 +307,29 @@ def main(argv):
     if data.get("format") != mapping.FORMAT:
         print("%s: not a %s file" % (a.map, mapping.FORMAT))
         return 1
+    if a.command == "list":
+        try:
+            work, others = worklist(data, a.tool, a.version), worklist(data, a.tool, a.version, others=True)
+        except ValueError as e:
+            print(e)
+            return 1
+        if a.json:
+            print(json.dumps(collections.OrderedDict([("game", data["title"]), ("version", a.version or "all"), ("tool", a.tool), ("credit", project.CREDIT), ("masks", work),
+                                                       ("listed_for_other_versions_only", others)]), indent=1, ensure_ascii=False))
+            return 0
+        print("%s, %s, %s: %d masks. Boxes are left, top, width x height, in dots.%s\nFired: in how many test appearances, all versions together, of this screen or of others that look the same there." % (
+            data["title"], a.version or "all versions", {"serum": "Serum", "pin2dmd": "PIN2DMD"}[a.tool], sum(w["mask"] is not None for w in work),
+            " In Serum, draw them and invert the mask." if a.tool == "serum" else ""))
+        for j, w in enumerate(work + others):
+            if j == len(work):
+                print("\n\nListed for other versions only. Make one of these too if your own recording shows it (`map read` tells): a setting such as\n"
+                      "coins or free play can bring it up in yours.")
+            print("\n%s  compare %s" % ("no mask" if w["mask"] is None else "%s (mask %d in the editor)" % (w["mask"], w["number_in_editor"]),
+                                       w["compare"] if w["mask"] is None else "; ".join("%d, %d, %d x %d" % tuple(b.values()) for b in w["compare"])))
+            for t in w["triggers"]:
+                codes = [t["codes"]["serum"]] if a.tool == "serum" else ["%s %s" % ({"plane0": "low", "plane1": "high"}[k], v) for k, v in sorted(t["codes"].items())]
+                print("    %-27s  %3d  %s, fired %d times%s" % (" / ".join(codes), t["screen"], t["name"], t["fired"], "" if not t["often_wrong"] else "  (often wrong: %s)" % t["advice"]))
+        return 0
     reader = Reader(data, a.tool)
     if a.triggers:
         found = matches(reader, read(a.dump))

@@ -1,5 +1,7 @@
 # Recipes
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../maps/README.md).
+
 Status: **draft 2, 2026-12-21. No recipe exists.** This page describes how detection records will be kept once any reach the candidate stage. The record format is `wpc-detection/0.1` (Brief §5), validated by [`records.py`](../src/wpcmask/records.py) and documented in [`schemas/detection-record.schema.json`](../schemas/detection-record.schema.json). Details marked Proposal need agreement with the schema owner. Source keys are explained in the [guides index](../guides/README.md#source-keys).
 
 The [mask maps](../maps/README.md) are no recipes: they were found and tested by program and are there to use now (DL D-031, D-033).

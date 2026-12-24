@@ -1,5 +1,7 @@
 # Twilight Zone scene definitions
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../../maps/README.md).
+
 Status: **draft 2, 2026-12-21; §1, §5.3, §5.4 and §5.7 updated 2026-12-22 after the first capture batch. Written before any capture was labelled or any mask fitted.** No scene below has labelled evidence in this project yet. Source keys are explained in the [guides index](../README.md#source-keys).
 
 Related: [labelling checklist](labelling-checklist.md) · [capture plan](capture-plan.md) · [split plan](split-plan.md) · [draft author sheet](author-sheet-score-live-DRAFT.md) · [methodology](../methodology.md)

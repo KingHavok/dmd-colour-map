@@ -1,5 +1,7 @@
 # Twilight Zone split plan
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../../maps/README.md).
+
 Status: **draft 3, 2026-12-22. Split manifest version 2 is frozen privately: 35 families, 34 for the 84 runs of the first capture batch, main and supplementary (27 sealed, 6 validation, 1 development), and 1 for the 120 imported runs (Capture report §5). The owner accepted the seeded generators as the independent schedule writer of the generated validation and sealed sets on 2026-12-22; two rules their independence also rests on are applied by the lead (DL D-026).** Splits are made by independent session families **before fitting** (Brief §3.5). Source keys are explained in the [guides index](../README.md#source-keys).
 
 Related: [capture plan](capture-plan.md) · [labelling checklist](labelling-checklist.md) · [methodology](../methodology.md)

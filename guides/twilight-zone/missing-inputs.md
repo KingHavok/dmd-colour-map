@@ -1,5 +1,7 @@
 # Twilight Zone pilot: missing inputs
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../../maps/README.md).
+
 Status: **2026-12-22, revised after the first capture batch (Capture report); MI-07 answered and MI-28 added the same day (DL D-026, D-027); MI-28 recorded later that day (DL D-029, D-030).** Earlier revision: 2026-12-21, after milestone 1 and the corpus inventory (Corpus report). What milestones 2 (Twilight Zone) and 3 (author use) still need, why, and who can supply it (Brief §9, first work session, step 4). Source keys are explained in the [guides index](../README.md#source-keys).
 
 Related: [capture plan](capture-plan.md) · [split plan](split-plan.md) · [interoperability experiment](../interoperability-experiment.md) · [decision log](../../docs/decision-log.md)

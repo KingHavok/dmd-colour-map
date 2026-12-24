@@ -1,0 +1,21 @@
+name: Correct a screen name
+description: You know the game, and a name in our list is wrong or odd
+title: "Name: "
+labels: ["name"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game
+    validations:
+      required: true
+  - type: textarea
+    id: names
+    attributes:
+      label: Number and better name
+      description: The number stands beside each screen in the list. Several are fine.
+      placeholder: |
+        41: Boulder Garden award
+        56: Disaster Drop
+    validations:
+      required: true

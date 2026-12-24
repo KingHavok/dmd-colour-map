@@ -1,22 +1,39 @@
-"""Write the browsable page ``site/index.html`` and the tables in ``maps/README.md`` from the maps in ``maps/``.
+"""Write everything that is made from the maps in ``maps/``: the web pages, the index for programs, the file for AI assistants and the tables.
 
-    python3 tools/build_site.py [--check] [--out FILE --pictures FILE]
+    python3 tools/build_site.py [--check] [--out FILE --pictures FILE] [--publish FOLDER]
+
+========================  ====================================================================================
+``site/index.html``       the front page, from ``site/home.template.html``
+``site/masks.html``       the mask browser, from ``site/template.html``: one file with all maps in it
+``site/names.html``       the names of all screens for people who play, from ``site/names.template.html``
+``site/games.json``       the index for programs: games, versions, figures, addresses
+``site/llms.txt``         for AI assistants, from ``site/llms.template.txt``
+``site/demo.svg``         the picture in the README, drawn by ``tools/demo.py``
+``maps/RESULTS.md``       the tables in it, the short one in ``maps/README.md`` and the one in ``docs/try-one-mask.md``
+========================  ====================================================================================
 
 Screen names come from ``maps/names/`` and the credit line from ``src/wpcmask/project.py``: they are copied into the
-maps first, so a corrected name needs no new recordings. The page is made from ``site/template.html`` and is one file that works without a network. ``--check``
-only reports whether it is up to date. ``--pictures`` adds game pictures from a private file for working copies; the
-result must stay outside the repository.
+maps first, so a corrected name needs no new recordings. What people report comes from ``contributed/tried.json``. All pages work
+without a network. ``--check`` only reports whether everything is up to date. ``--pictures`` adds game pictures from a private file to the mask
+browser for working copies; the result must stay outside the repository. ``--publish`` puts what goes online into a new folder.
 """
 import argparse
 import collections
+import datetime
 import glob
 import json
 import os
+import re
+import shutil
+import struct
 import sys
+import zlib
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import demo  # noqa: E402
 from wpcmask import mapping, project  # noqa: E402
 
 
@@ -49,7 +66,7 @@ def short(data):
         f = s["frame_mask"]
         row = dict(n=s["number"], name=s["name"], kind=s["kind"], f=dict(h=f["hide"], test=f["test"], test0=f["test_without"], r=f["right"], a=f["also_on"], **({"rp": f["right_pin2dmd"], "ap": f["also_on_pin2dmd"]} if "right_pin2dmd" in f else {}), **({"pl": f["plane"], "rl": f["right_wrong_plane"]} if "plane" in f else {})), t=[
             dict(m=t["mask"], p=[int(name in t["for"]) for name in PACKS], c=[t["codes"].get(k) for k in ("serum", "serum_shape", "plane0", "plane1")], a=t["also_on"], **({"ai": {n: [at[v] for v in some] for n, some in t["also_in"].items()}} if t.get("also_in") else {}),
-                 r=t["right"], w=t["elsewhere"], **some(t, ("o", "only_in")), **({"d": t["fired"]} if t["right"] is None and t["fired"] else {}),
+                 r=t["right"], w=t["elsewhere"], **some(t, ("o", "only_in")), **({"q": t["fired"]} if t["fired"] else {}),
                  **{short: t[key] for short, key in (("rs", "right_shape"), ("ws", "elsewhere_shape"), ("sw", "same_on"), ("fs", "search_same_on"), ("fr", "search_right"), ("fw", "search_elsewhere"), ("cs", "could_share"), ("u", "uncaught"), ("y", "why"), ("fl", "fills")) if key in t})
             for t in s["triggers"]], **some(s, ("o", "shown_in")))
         if s["seen"] == "forced":
@@ -147,12 +164,190 @@ def table(maps):
     return "\n".join(rows)
 
 
-def readme(maps, root=ROOT):
-    with open(os.path.join(root, "maps", "README.md"), encoding="utf-8") as f:
+def list_of(maps):
+    """The short table in ``maps/README.md``."""
+    rows = ["| Game | File | Versions | Screens | Masks for Serum / PIN2DMD |", "|---|---|---|---|---|"]
+    for m in maps:
+        s = m["summary"]
+        rows.append("| %s | [`%s.json`](%s.json) | %s | %d | %d / %d |" % (m["title"], m["game"], m["game"], ", ".join(v["revision"] for v in m["versions"]), s["screens"], s["serum"]["masks"], s["pin2dmd"]["masks"]))
+    return "\n".join(rows)
+
+
+def tables(path, content, root=ROOT):
+    """A text with the made part in it renewed."""
+    with open(os.path.join(root, path), encoding="utf-8") as f:
         text = f.read()
     start, end = "<!-- tables: written by tools/build_site.py -->\n", "<!-- end of tables -->"
     a, b = text.index(start) + len(start), text.index(end)
-    return text[:a] + table(maps) + "\n" + text[b:]
+    return text[:a] + content + "\n" + text[b:]
+
+
+PLACES = {"editor": "editor", "board": "display board", "machine": "real machine", "cabinet": "virtual cabinet"}
+
+
+def reports(maps, root=ROOT):
+    """What people report from editors, boards and machines (``contributed/tried.json``), per game."""
+    with open(os.path.join(root, "contributed", "tried.json"), encoding="utf-8") as f:
+        rows = json.load(f)["reports"]
+    games = {m["game"]: {v["revision"] for v in m["versions"]} for m in maps}
+    out = {}
+    for r in rows:
+        if r.get("game") not in games or r.get("version") not in games[r["game"]] or r.get("tool") not in PACKS or r.get("where") not in PLACES or not r.get("by"):
+            raise ValueError("contributed/tried.json: not a report on a listed game and version: %r" % r)
+        datetime.datetime.strptime(r["date"], "%Y-%m-%d")
+        if not (isinstance(r.get("right"), int) and isinstance(r.get("wrong"), int) and r["right"] + r["wrong"] > 0):
+            raise ValueError("contributed/tried.json: needs the number of masks that were right and wrong: %r" % r)
+        out.setdefault(r["game"], []).append(r)
+    return out
+
+
+def tried(rows):
+    """The last column on the front page, for one game."""
+    if not rows:
+        return '<span class="not">not yet</span>'
+    return "<br>".join("%s, %s, %s: %d right, %d wrong (%s, %s)" % (escape(r["version"]), {"serum": "Serum", "pin2dmd": "PIN2DMD"}[r["tool"]], PLACES[r["where"]], r["right"], r["wrong"], escape(r["by"]), r["date"]) for r in rows)
+
+
+def first_try(m):
+    """One mask to begin with: a single box, right whenever its screen came up in the test, in both tools and all versions, and no other screen
+    like it. The volume display (22 in every WPC game) comes first, because anyone can call it up, then game over, then what was met most often."""
+    boxes, best = {k["id"]: k["keep"] for k in m["masks"]}, None
+    for s in m["screens"]:
+        n = s.get("test", {}).get("appearances", 0)
+        sure = [t for t in s["triggers"] if t["mask"] and len(boxes[t["mask"]]) == 1 and n and t["fired"] >= .98 * n and t["right"] == 100
+                and not (t["also_on"] or t["elsewhere"] or t.get("only_in") or t.get("same_on") or t.get("search_right") or s.get("shown_in")) and s["seen"] == "played"]
+        for x in sure:
+            for y in sure:       # one row for both tools, or a row for each with the same mask
+                c, d = x["codes"], y["codes"]
+                if x["mask"] == y["mask"] and "serum" in x["for"] and "pin2dmd" in y["for"] and d.get("plane0") and d.get("plane0") == d.get("plane1"):
+                    fired = min(x["fired"], y["fired"])
+                    rank = (s["number"] == 22, s["name"].startswith("Game over"), s["kind"] not in ("score", "mixed", "attract"), fired)
+                    if best is None or rank > best[0]:
+                        best = rank, s, x["mask"], c["serum"], d["plane0"], fired, n
+    if best is None:
+        raise ValueError("%s: no mask to begin with" % m["game"])
+    _, s, k, se, pi, fired, n = best
+    a, b, c, d = boxes[k][0]
+    return dict(title=m["title"], number=s["number"], screen=s["name"], mask=k, place="left %d, top %d, %d × %d" % (a, b, c - a, d - b), serum=se, pin2dmd=pi, fired=fired, n=n)
+
+
+def tries(maps):
+    rows = ["| Game | Screen | Mask | Box to compare, in dots | PIN2DMD code, either plane | Serum code | Right in the emulated test |", "|---|---|---|---|---|---|---|"]
+    for t in map(first_try, maps):
+        rows.append("| %(title)s | %(screen)s (%(number)d) | %(mask)s | %(place)s | `%(pin2dmd)s` | `%(serum)s` | %(fired)d of %(n)d |" % t)
+    return "\n".join(rows)
+
+
+def fill(text, values):
+    for name, value in values.items():
+        slot = "<!--%s-->" % name
+        if slot not in text:
+            raise ValueError("template needs %s" % slot)
+        text = text.replace(slot, value)
+    left = re.search(r"<!--[A-Z][A-Z 0-9]*-->", text)
+    if left:
+        raise ValueError("nothing for %s" % left.group())
+    return text
+
+
+def home(maps, root=ROOT):
+    """The front page. The table of games is plain HTML, for readers that run no script."""
+    with open(os.path.join(root, "site", "home.template.html"), encoding="utf-8") as f:
+        html = f.read()
+    known, rows = reports(maps, root), []
+    for m in maps:
+        s = m["summary"]
+        rows.append('<tr id="game-%s"><th scope="row"><a href="masks.html#%s">%s</a></th><td data-is="ROM versions:">%s</td><td class="n" data-is="Screens:">%d</td><td class="n" data-is="Masks, Serum / PIN2DMD:">%d / %d</td><td data-is="Tried for real:">%s</td></tr>' % (
+            m["game"], m["game"], escape(m["title"]), ", ".join(escape(v["revision"]) for v in m["versions"]), s["screens"], s["serum"]["masks"], s["pin2dmd"]["masks"], tried(known.get(m["game"]))))
+    one = first_try([m for m in maps if m["game"] == "fish-tales"][0])
+    html = fill(html, {"TRY": "In %(title)s, draw %(mask)s (%(place)s) and go to a frame of the screen “%(screen)s” that is fully up. The PIN2DMD editor should show the code <code>%(pin2dmd)s</code>." % one,
+                       "ROWS": "\n".join(rows), "VERSIONS": str(sum(len(m["versions"]) for m in maps)), "ADDAMS": str([m for m in maps if m["game"] == "the-addams-family"][0]["summary"]["screens"]),
+                       "CREDIT": escape(project.CREDIT), "LEAST": str(int(min(m["summary"][name]["caught"] for m in maps for name in PACKS))), "STILL 2": demo.still(2), "STILLS": "".join("<li>%s<p>%s</p></li>" % (demo.still(n), escape(text)) for n, (_, _, _, text) in enumerate(demo.STILLS))})
+    for slot, value in (("/*GAMES*/[]", [m["game"] for m in maps]), ("/*FILM*/null", demo.film())):
+        if html.count(slot) != 1:
+            raise ValueError("template needs exactly one %s" % slot)
+        html = html.replace(slot, json.dumps(value, separators=(",", ":")).replace("</", "<\\/"))
+    return html
+
+
+def names(maps, root=ROOT):
+    """Every screen by number and name, with when it comes up: for people who know the games and need no masks."""
+    with open(os.path.join(root, "site", "names.template.html"), encoding="utf-8") as f:
+        html = f.read()
+    rows = []
+    for m in maps:
+        rows.append('<details id="%s"><summary>%s <span>%d names</span></summary><ul>' % (m["game"], escape(m["title"]), len(m["screens"])))
+        for s in m["screens"]:
+            note = "; ".join(filter(None, [s.get("note", ""), "we are not sure of this one" if s.get("unsure") else ""]))
+            rows.append('<li><i>%d</i><p><b>%s</b>%s</p></li>' % (s["number"], escape(s["name"]), "<br>%s." % escape(note) if note else ""))
+        rows.append("</ul></details>")
+    return fill(html, {"GAMES": "\n".join(rows)})
+
+
+def index(maps, root=ROOT):
+    """All games for programs, in few words and with full addresses."""
+    known = reports(maps, root)
+    games = []
+    for m in maps:
+        s = m["summary"]
+        games.append(collections.OrderedDict([
+            ("game", m["game"]), ("title", m["title"]), ("map", project.PAGE + "maps/%s.json" % m["game"]), ("page", project.PAGE + "masks.html#" + m["game"]),
+            ("versions", [collections.OrderedDict([("name", v["revision"]), ("rom_set", v["set"])]) for v in m["versions"]]), ("screens", s["screens"]),
+            ("tools", collections.OrderedDict((name, collections.OrderedDict([("masks", s[name]["masks"]), ("screens_with_trigger", s[name]["with_trigger"]), ("emulated_test_caught_percent", s[name]["caught"]),
+                                                                              ("emulated_test_right_screen_percent", s[name]["right"])])) for name in PACKS)),
+            ("tried_for_real", known.get(m["game"], []))]))
+    return json.dumps(collections.OrderedDict([
+        ("format", "dmd-colour-map-index/1"), ("project", project.LINK), ("guide_for_assistants", project.PAGE + "llms.txt"), ("map_format", project.LINK + "/blob/HEAD/maps/FORMAT.md"),
+        ("tested", "On emulated games only. What people report from editors, boards and real machines is in tried_for_real."), ("license", project.notice()), ("games", games)]), indent=1, ensure_ascii=False) + "\n"
+
+
+def assistants(maps, root=ROOT):
+    """``llms.txt``: what an assistant that was only given the address needs."""
+    with open(os.path.join(root, "site", "llms.template.txt"), encoding="utf-8") as f:
+        text = f.read()
+    rows = ["- [%s](%smaps/%s.json): %s. %d screens; %d masks for Serum, %d for PIN2DMD" % (m["title"], project.PAGE, m["game"], ", ".join("%s (`%s`)" % (v["revision"], v["set"]) for v in m["versions"]),
+            m["summary"]["screens"], m["summary"]["serum"]["masks"], m["summary"]["pin2dmd"]["masks"]) for m in maps]
+    n = sum(len(r) for r in reports(maps, root).values())
+    return fill(text, {"GAMES": "\n".join(rows), "TRIED": "None so far." if not n else "%d so far, in `tried_for_real` of the index." % n, "CREDIT": project.CREDIT,
+                       "FILES": project.files(project.LINK), "FOLDER": project.LINK.rstrip("/").rsplit("/", 1)[-1]})
+
+
+def png(width, height, dot):
+    """A picture file, dot by dot, without a library."""
+    raw = b"".join(b"\0" + b"".join(bytes(dot(x, y)) for x in range(width)) for y in range(height))
+
+    def chunk(kind, data):
+        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data) & 0xFFFFFFFF)
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b"")
+
+
+def preview():
+    """What forums and chats show beside a link: the invented screen in orange and, below it, in colour. Made when the page is published."""
+    s, left, tops = 9, 24, (18, 324)
+    rows = demo.score(7890120, 6)
+
+    def rgb(colour):
+        return tuple(int(colour[i:i + 2], 16) for i in (1, 3, 5))
+    ink = {k: (rgb(demo.AMBER[level]), rgb(colour) if level else rgb(demo.AMBER[0])) for k, (level, colour) in demo.INK.items()}
+
+    def dot(px, py):
+        for which, top in enumerate(tops):
+            x, y = px - left, py - top
+            if 0 <= x < 128 * s and 0 <= y < 32 * s:
+                return ink[rows[y // s][x // s]][which] if x % s < s - 1 and y % s < s - 1 else (18, 13, 11)
+        return (22, 20, 42)
+    return png(1200, 630, dot)
+
+
+def publish(folder, maps):
+    """What goes online: the pages, the index, the file for assistants, the preview picture and the maps themselves."""
+    os.makedirs(os.path.join(folder, "maps"))
+    for name in ("index.html", "masks.html", "start.html", "names.html", "style.css", "games.json", "llms.txt", "demo.svg"):
+        shutil.copyfile(os.path.join(ROOT, "site", name), os.path.join(folder, name))
+    for path, _ in maps:
+        shutil.copyfile(path, os.path.join(folder, "maps", os.path.basename(path)))
+    with open(os.path.join(folder, "preview.png"), "wb") as f:
+        f.write(preview())
 
 
 def page(maps, root=ROOT, pictures=None):
@@ -167,8 +362,10 @@ def page(maps, root=ROOT, pictures=None):
     html = put("DATA", [short(m) for m in maps], "[]")
     html = put("PROJECT", dict(name=project.NAME if project.chosen(project.NAME) else None, credit=project.CREDIT, link=project.LINK if project.chosen(project.LINK) else None), "{}")
     if project.chosen(project.NAME):        # for link previews and search engines, which run no script
-        for tag in ("<title>%s</title>", '<h1 id="project">%s</h1>'):
-            html = html.replace(tag % "Mask map", tag % escape(project.NAME))
+        html = html.replace("<title>Masks</title>", "<title>Masks: %s</title>" % escape(project.NAME))
+    if html.count("<!--PRIVATE-->") != 1:
+        raise ValueError("template needs exactly one <!--PRIVATE-->")
+    html = html.replace("<!--PRIVATE-->", "" if pictures is None else "<p><b>Private copy with game pictures. Do not share.</b></p>")
     return put("PICTURES", pictures, "null") if pictures is not None else html
 
 
@@ -200,8 +397,9 @@ def main(argv):
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--out")
     parser.add_argument("--pictures")
+    parser.add_argument("--publish")
     a = parser.parse_args(argv)
-    out = os.path.abspath(a.out or os.path.join(ROOT, "site", "index.html"))
+    out = os.path.abspath(a.out or os.path.join(ROOT, "site", "masks.html"))
     pictures = None
     if a.pictures:
         if not a.out or inside(out) or inside(a.pictures):
@@ -216,15 +414,23 @@ def main(argv):
             print("%s: no picture for %d triggers and %d screens; make the pictures anew from this map" % (game, lost[0], lost[1]), file=sys.stderr)
     files = {out: page(maps, pictures=pictures)}
     if not a.out:
-        files[os.path.join(ROOT, "maps", "README.md")] = readme(maps)
+        for path, text in (("maps/README.md", tables("maps/README.md", list_of(maps))), ("maps/RESULTS.md", tables("maps/RESULTS.md", table(maps))), ("docs/try-one-mask.md", tables("docs/try-one-mask.md", tries(maps))), ("site/index.html", home(maps)), ("site/names.html", names(maps)),
+                           ("site/games.json", index(maps)), ("site/llms.txt", assistants(maps)), ("site/demo.svg", demo.picture())):
+            files[os.path.join(ROOT, *path.split("/"))] = text
         files.update((path, mapping.text(data)) for path, data in named)
     if a.check:
         same = True
         for path, text in files.items():
+            if not os.path.exists(path):
+                same = False
+                continue
             with open(path, encoding="utf-8") as f:
                 same = same and f.read() == text
         print("up to date" if same else "out of date: run python3 tools/build_site.py")
         return 0 if same else 1
+    if a.publish and os.path.exists(a.publish):
+        print("%s is there already" % a.publish, file=sys.stderr)
+        return 2
     for path, text in files.items():
         same = False
         if os.path.exists(path):
@@ -234,6 +440,8 @@ def main(argv):
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text)
         print("%s: %d KB%s" % (os.path.basename(path), len(text.encode("utf-8")) // 1024, "" if same else ", changed"))
+    if a.publish:
+        publish(a.publish, named)
     return 0
 
 

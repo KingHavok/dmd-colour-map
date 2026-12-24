@@ -1,0 +1,57 @@
+name: I tried it
+description: How a mask did in your editor, on your board, machine or cabinet. In any language
+title: "Tried: "
+labels: ["tried"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! This is what the project needs most. "It did not work" is as useful as "it worked". Write in any language. Please do not attach ROMs, dumps, recordings, pack files or pictures of the game's display.
+  - type: input
+    id: game
+    attributes:
+      label: Game and ROM version
+      placeholder: White Water, L-5
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: With
+      options:
+        - Serum
+        - PIN2DMD
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - In the editor
+        - On a PIN2DMD display board
+        - On a real pinball machine
+        - On a virtual cabinet or a computer
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What worked, and what did not?
+      description: Mask or screen numbers help. If the editor shows another code than our list, write both.
+      placeholder: |
+        M01, M03: right, same code as in the list
+        M02: the list says 1A2B3C4D, my editor shows 5E6F7081
+        Screen 41 comes up in the colours of screen 12
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the editor, or of the firmware
+      description: If you know it.
+  - type: input
+    id: by
+    attributes:
+      label: Name or nickname to show with the result
+      description: It goes on the web page and into the project. Leave it empty to stay out of it.

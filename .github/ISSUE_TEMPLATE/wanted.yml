@@ -1,0 +1,30 @@
+name: Ask for a game
+description: Which game should get a list next?
+title: "Wanted: "
+labels: ["wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look first whether someone has asked for the game already, and add a thumbs-up there. Williams and Bally WPC games can be done with the programs we have. Other makers' games need new ones first, or masks found by hand.
+  - type: input
+    id: game
+    attributes:
+      label: Game and maker
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Would you use the list?
+      options:
+        - I want to colourise this game
+        - I would play it if someone else did
+        - I have masks for it and can send some
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: For example which ROM version you have. Please do not attach ROMs or links to them.

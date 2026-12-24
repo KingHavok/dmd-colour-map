@@ -16,7 +16,14 @@ import stage_public  # noqa: E402
 from wpcmask import contributed, project  # noqa: E402
 
 # Where people get the masks or read what they may do: each must show the line.
-SHOWN = ("README.md", "LICENSING.md", "contributed/README.md", "maps/README.md", "site/index.html")
+SHOWN = ("README.md", "LICENSING.md", "contributed/README.md", "site/index.html", "site/llms.txt", "docs/use-with-serum.md", "docs/use-with-pin2dmd.md")
+PAGES = ("index.html", "masks.html", "start.html", "names.html")
+
+
+def headings(path):
+    """The addresses of the headings in a text, as GitHub makes them."""
+    with open(path, encoding="utf-8") as f:
+        return [re.sub(r"[^\w -]", "", line.lstrip("#").strip().lower()).replace(" ", "-") for line in f if line.startswith("#")]
 
 
 def texts(root):
@@ -24,7 +31,7 @@ def texts(root):
     for path in stage_public.classify(root)[0]:
         if not path.startswith(("tests/", "src/", "tools/")):
             with open(os.path.join(root, path), encoding="utf-8") as f:
-                yield path, f.read()
+                yield path, html.unescape(f.read()) if path.endswith(".html") else f.read()
 
 
 class Project(unittest.TestCase):
@@ -49,6 +56,9 @@ class Project(unittest.TestCase):
                 self.assertIn("](%s)" % page, f.read(), path)
         with open(os.path.join(root, "site", "index.html"), encoding="utf-8") as f:
             self.assertIn("<title>%s</title>" % html.escape(name), f.read(5000))
+        for path in PAGES:
+            with open(os.path.join(root, "site", path), encoding="utf-8") as f:
+                self.assertIn(html.escape(name), f.read(5000), path)
 
     def test_the_credit_line_is_the_same_everywhere(self):
         self.check_credit(ROOT, project.NAME, project.LINK)
@@ -56,14 +66,61 @@ class Project(unittest.TestCase):
 
     def test_the_page_leads_to_files_that_are_there(self):
         with open(os.path.join(ROOT, "site", "template.html"), encoding="utf-8") as f:
-            places = re.findall(r'<a data-at="([^"]*)">', f.read())
+            places = re.findall(r'<a (?:id="steps" )?data-at="([^"]*)">', f.read())
         files = [p[len("/blob/HEAD/"):] for p in places if p != "/issues"]
         self.assertGreaterEqual(len(files), 3)
         for place in files:
             path, _, heading = place.partition("#")
+            there = headings(os.path.join(ROOT, path))
+            self.assertTrue(not heading or heading in there, place)
+
+    def test_every_link_between_the_pages_and_into_the_project_leads_somewhere(self):
+        """GitHub shows the files, so the pages link to them by their address there. A link that is wrong would only be noticed online."""
+        ids, made = {}, ("preview.png",)      # made when the pages are published
+        for path in PAGES:
+            with open(os.path.join(ROOT, "site", path), encoding="utf-8") as f:
+                ids[path] = set(re.findall(r'\bid="([^"$]+)"', f.read()))
+        with open(os.path.join(ROOT, "maps", "settings.json"), encoding="utf-8") as f:
+            ids["masks.html"] |= set(json.load(f)["games"])
+        blob, raw, form, seen = project.LINK + "/blob/HEAD/", project.files(project.LINK) + "/", project.LINK + "/issues/new?template=", 0
+        sources = [os.path.join("site", p) for p in PAGES + ("llms.txt", "games.json")] + [p for p, _ in texts(ROOT) if p.endswith((".md", ".yml")) and not p.startswith("docs/decision-log")]
+        for path in sources:
             with open(os.path.join(ROOT, path), encoding="utf-8") as f:
-                headings = [re.sub(r"[^\w -]", "", line.lstrip("#").strip().lower()).replace(" ", "-") for line in f if line.startswith("#")]
-            self.assertTrue(not heading or heading in headings, place)
+                text = html.unescape(f.read())
+            links = re.findall(r'(?:href|src|content)="([^"$]+)"', text) if path.endswith(".html") else [x.rstrip(".,;:") for x in re.findall(r"https://[^\s)`\"'<>]+", text)]
+            for link in links:
+                with self.subTest(path=path, link=link):
+                    place, _, at = link.replace("/GAME.json", "/white-water.json").partition("#")
+                    if link.startswith((blob, raw)):
+                        place = place[len(blob if link.startswith(blob) else raw):]
+                        self.assertTrue(os.path.isfile(os.path.join(ROOT, place)), "no such file")
+                        self.assertTrue(not at or at in headings(os.path.join(ROOT, place)), "no such heading")
+                    elif link.startswith(form):
+                        self.assertTrue(os.path.isfile(os.path.join(ROOT, ".github", "ISSUE_TEMPLATE", link[len(form):])), "no such form")
+                    elif link.startswith(project.PAGE) or path.endswith(".html") and re.match(r"[\w./-]*\.(html|css|svg|txt|json)\b", link) or path.endswith(".html") and link.startswith("#"):
+                        place = place[len(project.PAGE):] if link.startswith(project.PAGE) else place
+                        place = place or ("index.html" if link.startswith(project.PAGE) else os.path.basename(path))
+                        self.assertTrue(place in made or os.path.isfile(os.path.join(ROOT, "site", place)) or place.startswith("maps/") and os.path.isfile(os.path.join(ROOT, place)), "no such page")
+                        self.assertTrue(not at or at.split("/")[0] in ids[place], "no such place on the page")
+                    else:
+                        continue
+                    seen += 1
+        self.assertGreater(seen, 80)
+
+    def test_the_status_is_said_the_same_way_wherever_figures_are(self):
+        for path in ("README.md", "site/index.html", "site/masks.html", "maps/RESULTS.md", "site/llms.txt"):
+            with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+                self.assertRegex(f.read().lower(), r"tested on emulated games|on emulated games only", path)
+
+    def test_nothing_says_untried_once_someone_has_tried(self):
+        with open(os.path.join(ROOT, "contributed", "tried.json"), encoding="utf-8") as f:
+            reports = json.load(f)["reports"]
+        still = [p for p, text in texts(ROOT) if p.startswith(("README", "contributed/", "docs/", "maps/", "site/")) and p != "docs/decision-log.md"
+                 and re.search(r"obody has (tried a list|done this|gone through)|No map has been tried|Not tried yet|empty so far|No code from our lists", text)]
+        self.assertEqual(still if reports else [], [], "someone has: say so there")
+
+    def test_the_file_for_assistants_is_short(self):
+        self.assertLess(os.path.getsize(os.path.join(ROOT, "site", "llms.txt")), 9000)
 
     def test_a_new_name_and_address_reach_every_place(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -122,13 +179,13 @@ class SentIn(unittest.TestCase):
     def test_every_file_is_complete(self):
         folder = os.path.join(ROOT, "contributed")
         for name in sorted(os.listdir(folder)):
-            if name not in ("README.md", ".DS_Store"):
+            if name not in ("README.md", "tried.json", ".DS_Store"):       # tried.json: what people report, checked by tools/build_site.py
                 self.assertEqual(contributed.check_file(os.path.join(folder, name)), [], name)
 
     def test_the_example_in_the_readme_is_complete(self):
         with open(os.path.join(ROOT, "contributed", "README.md"), encoding="utf-8") as f:
-            example = json.loads(f.read().split("```json\n")[1].split("```")[0])
-        self.assertEqual(contributed.check(example), [])
+            examples = [json.loads(x.split("```")[0]) for x in f.read().split("```json\n")[1:]]
+        self.assertEqual([contributed.check(x) for x in examples if "masks" in x], [[]])
 
 
 if __name__ == "__main__":

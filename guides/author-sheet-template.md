@@ -1,5 +1,7 @@
 # Author sheet template
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../maps/README.md).
+
 Status: **template, draft 1, 2026-12-21.** One sheet per recommendation (one detection record version). The sections follow the author sheet in Brief §6. Source keys are explained in the [guides index](README.md#source-keys).
 
 Copy this file, replace every `<...>`, and keep every "pending evidence" or "untested" marker until a linked report removes it. An empty cell means **unknown**, never "works". The sheet gives manual instructions first; native files and automatic integration come only after editor and device behaviour are proven (Brief, "Decisions to carry forward").

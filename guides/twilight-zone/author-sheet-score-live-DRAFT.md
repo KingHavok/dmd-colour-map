@@ -1,5 +1,7 @@
 # DRAFT author sheet: Twilight Zone live score
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../../maps/README.md).
+
 Status: **DRAFT 2, 2026-12-21. Not a recommendation.** No detection record exists for this scene. No geometry, key or tool result has been established. Everything marked "pending evidence" waits for the pilot (milestones 2 and 3); everything marked "untested" waits for a named build or device. Do not use this sheet to colour anything.
 
 Built from the [author sheet template](../author-sheet-template.md). Source keys are explained in the [guides index](../README.md#source-keys).

@@ -5,6 +5,7 @@ LICENSE
 LICENSE-CODE
 LICENSING.md
 CONTRIBUTING.md
+AGENTS.md
 publish-allowlist.txt
 .gitignore
 .gitattributes
@@ -22,6 +23,10 @@ maps/*.md
 maps/*.json
 maps/**/*.json
 site/*.html
+site/*.css
+site/*.svg
+site/*.txt
+site/*.json
 src/wpcmask/*.py
 src/wpcmask/*.c
 src/wpcmask/**/*.py

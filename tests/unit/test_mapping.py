@@ -25,6 +25,7 @@ from wpcmask import cli, find as F, keys, mapping, mapuse, project
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import build_site  # noqa: E402
+import demo  # noqa: E402
 
 
 class Dots(unittest.TestCase):
@@ -3055,6 +3056,51 @@ def check_map(case, data):
             case.assertLessEqual(found, also[key], key)
 
 
+class Demo(unittest.TestCase):
+    """The invented game on the front page must show what it says."""
+    def test_the_mask_knows_the_screen_and_the_bad_one_mixes_two_up(self):
+        film = demo.film()
+        codes = {}
+        for name, version, _, whole, inside, bad in film["frames"]:
+            for key, value in (("whole", whole), ("inside", inside), ("bad", bad), ("version", version)):
+                codes.setdefault((name, key), set()).add(value)
+        self.assertEqual((len(codes["ferry", "inside"]), len(codes["storm", "inside"])), (1, 1))       # one code each, whatever the score
+        self.assertNotEqual(codes["ferry", "inside"], codes["storm", "inside"])
+        self.assertEqual(codes["ferry", "version"], {"A", "B"})                                       # in both versions of the game
+        self.assertEqual((len(codes["ferry", "bad"]), codes["ferry", "bad"]), (1, codes["storm", "bad"]))
+        self.assertGreater(len(codes["ferry", "whole"]), 15)                                          # without a mask nearly every picture is new
+
+    def test_the_readme_has_the_words_to_the_pictures(self):
+        with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as f:
+            text = f.read()
+        for n, still in enumerate(demo.STILLS, 1):
+            self.assertIn("\n%d. %s\n" % (n, still[3]), text)
+
+    def test_the_codes_are_those_a_serum_editor_would_make(self):
+        rows = demo.score(1250000, 0)
+        a, b, c, d = demo.BOX
+        dots = sum(1 << 2 * (y * 128 + x) for y in range(b, d) for x in range(a, c))
+        pic = sum(demo.INK[ch][0] << 2 * i for i, ch in enumerate("".join(rows)))
+        self.assertEqual(demo.codes(rows, demo.BOX)[1], "%08X" % keys.serum(pic, dots))
+
+
+class FormatGuide(unittest.TestCase):
+    def test_the_worked_example(self):
+        """``maps/FORMAT.md`` gives a picture, a box and four codes for others to check their programs against."""
+        with open(os.path.join(ROOT, "maps", "FORMAT.md"), encoding="utf-8") as f:
+            text = f.read()
+        pic = sum((x // 4 + y) % 4 << 2 * (y * 128 + x) for y in range(32) for x in range(128))
+        dots = sum(1 << 2 * (y * 128 + x) for y in range(12, 23) for x in range(3, 27))
+        self.assertIn("box = (3, 12, 27, 23)", text)
+        for code in (keys.serum(pic, dots), keys.serum(pic, dots, True), keys.plane(pic, dots, 0), keys.plane(pic, dots, 1)):
+            self.assertIn("%08X" % code, text)
+        program = text.split("```python\n")[1].split("```")[0]
+        out = io.StringIO()
+        with redirect_stdout(out):
+            exec(compile(program, "FORMAT.md", "exec"), {})
+        self.assertIn(out.getvalue().strip(), text.replace("\r", ""))
+
+
 class PublishedMaps(unittest.TestCase):
     def test_maps(self):
         with open(os.path.join(ROOT, "maps", "settings.json"), encoding="utf-8") as f:
@@ -3086,7 +3132,7 @@ class PublishedMaps(unittest.TestCase):
         folder = os.path.join(ROOT, "maps")
         with open(os.path.join(folder, "settings.json"), encoding="utf-8") as f:
             games = json.load(f)["games"]
-        known = {"README.md", "settings.json"} | {g + ".json" for g in games} | {os.path.join("names", g + ".json") for g in games}
+        known = {"README.md", "FORMAT.md", "METHOD.md", "RESULTS.md", "CHANGES.md", "settings.json"} | {g + ".json" for g in games} | {os.path.join("names", g + ".json") for g in games}
         there = {os.path.relpath(os.path.join(base, name), folder) for base, _, names in os.walk(folder) for name in names if name != ".DS_Store"}
         self.assertEqual(sorted(there - known), [])
 
@@ -3124,11 +3170,94 @@ class PublishedMaps(unittest.TestCase):
         """The page tells to leave out triggers that are often wrong, but for these screens: each must still have one."""
         with open(os.path.join(ROOT, "site", "template.html"), encoding="utf-8") as f:
             needed = json.loads(re.search(r"const NEEDED = (\{.*\});", f.read()).group(1))
+        self.assertEqual(needed, {k: list(v) for k, v in mapuse.NEEDED.items()})       # ``map list`` goes by the same screens
         screens = {(m["game"], x["number"]): x for _, m in build_site.load() for x in m["screens"]}
         for game, numbers in needed.items():
             for n in numbers:
                 shares = [t[k] for t in screens[game, n]["triggers"] for k in ("right", "search_right") if t.get(k) is not None]
                 self.assertLess(min(shares), 90, (game, n))
+
+    def test_the_list_for_one_version_has_only_screens_seen_in_it(self):
+        for path, m in build_site.load():
+            for tool in ("serum", "pin2dmd"):
+                for v in m["versions"]:
+                    shown = {s["number"] for s in m["screens"] if v["set"] in s.get("shown_in", [v["set"]])}
+                    main = [(w["mask"], t) for w in mapuse.worklist(m, tool, v["set"]) for t in w["triggers"]]
+                    rest = [(w["mask"], t) for w in mapuse.worklist(m, tool, v["set"], others=True) for t in w["triggers"]]
+                    self.assertEqual({t["screen"] for _, t in main} - shown, set(), (m["game"], tool, v["set"]))
+                    made = {(mask, json.dumps(t["codes"])) for mask, t in main}
+                    self.assertEqual([t for mask, t in rest if (mask, json.dumps(t["codes"])) in made], [])      # nothing twice
+
+    def test_the_list_for_one_version_and_tool(self):
+        path = os.path.join(ROOT, "maps", "white-water.json")
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        def run(*args):
+            out, err = io.StringIO(), io.StringIO()
+            with redirect_stdout(out), redirect_stderr(err):
+                code = cli.main(["map", "list", path] + list(args))
+            return code, out.getvalue(), err.getvalue()
+        code, text, _ = run("--version", "L-5", "--tool", "pin2dmd", "--json")
+        self.assertEqual(code, 0)
+        got = json.loads(text)
+        by_set = json.loads(run("--version", "ww_l5", "--tool", "pin2dmd", "--json")[1])
+        self.assertEqual(dict(by_set, version="L-5"), got)       # the ROM set names the same version
+        boxes = {k["id"]: k["keep"] for k in data["masks"] if "pin2dmd" in k["for"]}
+        self.assertEqual({k["mask"] for k in got["masks"] if k["mask"]}, set(boxes))
+        other = {t["codes"].get("plane0") for s in data["screens"] for t in s["triggers"] if "ww_l5" not in t.get("only_in", ["ww_l5"])}
+        shared = {t["codes"].get("plane0") for s in data["screens"] for t in s["triggers"] if "ww_l5" in t.get("only_in", ["ww_l5"])}
+        listed, apart = json.dumps(got["masks"]), json.dumps(got["listed_for_other_versions_only"])
+        self.assertTrue(other - shared - {None})
+        for code_ in filter(None, other - shared):
+            self.assertNotIn(code_, listed)
+            self.assertIn(code_, apart)             # a code of another version only: named, but apart
+        self.assertIn("Listed for other versions only", run("--version", "L-5")[1])
+        self.assertNotIn("Listed for other versions only", run()[1])          # all versions at once: nothing is left out
+        self.assertIn("M01", run("--tool", "serum")[1])
+        code, *said = run("--version", "L-9")
+        self.assertEqual((code, "L-9" in "".join(said)), (1, True))
+
+    def test_what_people_report_reaches_the_front_page(self):
+        maps = [data for _, data in build_site.load()]
+        row = dict(game="fish-tales", version="L-5", tool="pin2dmd", where="editor", right=2, wrong=1, by="A <b> person", date="2027-01-02")
+        with tempfile.TemporaryDirectory() as tmp:
+            self.copy(tmp)
+            os.mkdir(os.path.join(tmp, "contributed"))
+            def put(*rows):
+                with open(os.path.join(tmp, "contributed", "tried.json"), "w", encoding="utf-8") as f:
+                    json.dump(dict(format="dmd-colour-map-tried/1", reports=rows), f)
+            put(row)
+            page = build_site.home(maps, tmp)
+            self.assertIn("2 right, 1 wrong (A &lt;b&gt; person, 2027-01-02)", page)
+            self.assertEqual(page.count('<span class="not">not yet</span>'), len(maps) - 1)
+            self.assertEqual([g["tried_for_real"] for g in json.loads(build_site.index(maps, tmp))["games"] if g["tried_for_real"]], [[row]])
+            self.assertIn("1 so far", build_site.assistants(maps, tmp))
+            for wrong in (dict(game="x"), dict(version="L-9"), dict(tool="other"), dict(where="moon"), dict(by=""), dict(date="yesterday"), dict(right=0, wrong=0), dict(right="2")):
+                put(dict(row, **wrong))
+                with self.assertRaises(ValueError, msg=wrong):
+                    build_site.home(maps, tmp)
+
+    def test_the_mask_to_begin_with_is_a_plain_one(self):
+        """People try this one first, so nothing about it may be special: one box, one code for both planes, no other screen like it."""
+        for _, m in build_site.load():
+            with self.subTest(m["game"]):
+                t = build_site.first_try(m)
+                s = [x for x in m["screens"] if x["number"] == t["number"]][0]
+                same = [(x["number"], y["mask"]) for x in m["screens"] for y in x["triggers"] if t["pin2dmd"] in (y["codes"].get("plane0"), y["codes"].get("plane1")) and y["mask"] == t["mask"]]
+                self.assertEqual({n for n, _ in same}, {s["number"]})
+                self.assertGreaterEqual(t["fired"], .98 * t["n"])
+
+    def test_what_goes_online_is_whole(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = os.path.join(tmp, "page")
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(build_site.main(["--publish", out]), 0)
+            there = {os.path.relpath(os.path.join(b, n), out).replace(os.sep, "/") for b, _, names in os.walk(out) for n in names}
+            with open(os.path.join(ROOT, "maps", "settings.json"), encoding="utf-8") as f:
+                games = json.load(f)["games"]
+            self.assertEqual(there, {"index.html", "masks.html", "start.html", "names.html", "style.css", "games.json", "llms.txt", "demo.svg", "preview.png"} | {"maps/%s.json" % g for g in games})
+            with open(os.path.join(out, "preview.png"), "rb") as f:
+                self.assertEqual(f.read(24)[-8:], struct.pack(">II", 1200, 630))
 
     def test_pictures_never_go_into_the_repository(self):
         with redirect_stderr(io.StringIO()):
@@ -3141,7 +3270,9 @@ class PublishedMaps(unittest.TestCase):
         for name in os.listdir(os.path.join(ROOT, "site")):        # publish-allowlist.txt takes every page in there
             if name.endswith(".html"):
                 with open(os.path.join(ROOT, "site", name), encoding="utf-8") as f:
-                    self.assertIn("const PICTURES = /*PICTURES*/null;", f.read(), name)
+                    text = f.read()
+                self.assertEqual(text.count("const PICTURES = /*PICTURES*/null;"), int(name in ("masks.html", "template.html")), name)
+                self.assertNotRegex(text, r"(?i)do not share|private copy", name)
 
     def test_every_row_finds_its_own_picture(self):
         """One code can stand on several rows: other screens, or a row with one bit plane in common."""

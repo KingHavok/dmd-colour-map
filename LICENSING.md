@@ -10,8 +10,8 @@ That one line is all the credit a colourisation needs, even if you changed the m
 
 | What | Licence |
 |---|---|
-| The masks and everything written: `maps/`, `contributed/`, `catalogue/`, `docs/`, `guides/`, `recipes/`, `reports/`, `targets/`, the texts in this folder, and the text and lists on the page in `site/` | [CC BY 4.0](LICENSE), with the extra permission below. Copyright (c) 2026 The DMD Colour Map contributors |
-| The programs: `src/`, `tools/`, `scripts/`, `tests/`, `schemas/`, `.github/`, and the rest of the page: its script, style and layout | [MIT](LICENSE-CODE) |
+| The masks and everything written: `maps/`, `contributed/`, `catalogue/`, `docs/`, `guides/`, `recipes/`, `reports/`, `targets/`, the texts in this folder, the text and lists on the pages in `site/`, and the drawings people send in for them | [CC BY 4.0](LICENSE), with the extra permission below. Copyright (c) 2026 The DMD Colour Map contributors |
+| The programs: `src/`, `tools/`, `scripts/`, `tests/`, `schemas/`, `.github/`, the example program in `maps/FORMAT.md`, and the rest of the page: its script, style and layout | [MIT](LICENSE-CODE) |
 
 Neither gives any warranty.
 
@@ -29,6 +29,10 @@ For such packs we waive section 2(a)(5)(B) of CC BY 4.0, which would forbid lock
 **The condition is credit.** Name the project in the pack's build or release notes, with the line above or a similar one. If the pack has no notes, put the line where people get the pack: the download page, the readme or the message you send it with. For such packs that line meets section 3(a) of CC BY 4.0 in full. If you forgot it, add it within 30 days of noticing, and this permission goes on.
 
 This permission is worldwide, free and permanent, and cannot be taken back. It also covers anyone who passes the pack on with the credit. It takes nothing away from CC BY 4.0. A pack's terms or locks never limit what others may do with the same masks taken from this project.
+
+## If you ship the lists in a program
+
+An editor, a player or another tool may bring the lists with it, whether its own code is open or closed. Plain CC BY 4.0 applies to them: keep the `license` text that stands in each file, show the credit line where your users can see it, and say so if you changed a list. Your own code keeps its own licence. The extra permission above is for colourisation packs only, so do not lock the lists themselves.
 
 ## About the credit
 

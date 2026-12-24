@@ -1,5 +1,7 @@
 # Twilight Zone labelling checklist
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../../maps/README.md).
+
 Status: **draft 2, 2026-12-21; §1 split item updated 2026-12-22 (DL D-026).** Applies to the label format `wpc-labels/0.1`. Scene meanings and boundaries are in [scene-definitions.md](scene-definitions.md). Source keys are explained in the [guides index](../README.md#source-keys).
 
 Labels are defined before masks are found and are made independently of any detector (Brief §3.4). They live in the private evidence root (`WPC_PRIVATE_ROOT/labels/`), never in this repository.

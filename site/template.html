@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Masks to tell the screens of a pinball game apart, for colourising its dot matrix display with Serum or PIN2DMD. One list per game for all its production versions.">
-<title>Mask map</title>
+<meta name="description" content="Masks to tell the screens of a pinball game apart, for colourising its dot matrix display with Serum or PIN2DMD. One list per game for all the versions it names.">
+<title>Masks</title>
 <style>
 :root {
   color-scheme: light dark;
@@ -18,16 +18,22 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
 main, header > div { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-header { background: var(--glass); color: #f3e9df; padding: 28px 0 0; }
+header { background: #16142a; color: #f3e9df; padding: 28px 0 0; }
 h1 { font-size: 30px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -.01em; }
+header .home { display: flex; flex-wrap: wrap; gap: 4px 20px; max-width: none; margin: -10px 0 18px; font-size: 16px; }
+header .home a { color: #e6d9cc; }
+header .home a[aria-current] { color: #fff; text-decoration: none; }
+#toscreens { font: inherit; font-size: 15px; border: 1px solid var(--rule); border-radius: 6px; background: var(--sheet); color: inherit; padding: 6px 14px; cursor: pointer; }
+header .home b { color: #fff; }
 header p { margin: 0 0 20px; max-width: 62ch; color: #cdbfb1; }
 header p a { color: var(--amber); }
-nav { display: flex; flex-wrap: wrap; gap: 8px; border-top: 1px solid #3a2c22; padding: 14px 0 16px; }
-nav a { color: #f3e9df; text-decoration: none; padding: 4px 10px; border-radius: 4px; border: 1px solid #5b4636; font-size: 15px; }
-nav a:hover { border-color: var(--amber); }
+main a { color: var(--blue); }
+#nav { display: flex; flex-wrap: wrap; gap: 8px; border-top: 1px solid #3b3659; padding: 14px 0 16px; }
+#nav a { color: #f3e9df; text-decoration: none; padding: 4px 10px; border-radius: 4px; border: 1px solid #5a5478; font-size: 15px; }
+#nav a:hover { border-color: var(--amber); }
 header a:focus-visible { outline-color: #f3e9df; }
 ::placeholder { color: var(--soft); opacity: 1; }
-nav a[aria-current] { background: var(--amber); border-color: var(--amber); color: #1a0f05; font-weight: 600; }
+#nav a[aria-current] { background: var(--amber); border-color: var(--amber); color: #1a0f05; font-weight: 600; }
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 h2 { font-size: 22px; margin: 0; letter-spacing: -.005em; }
 section { margin: 34px 0; }
@@ -59,6 +65,8 @@ input[type=search] { width: 230px; }
 details + details { border-top: 1px solid var(--rule); }
 summary { display: grid; grid-template-columns: 38px minmax(0, 1fr) 270px 128px; gap: 14px; align-items: center; padding: 9px 14px; cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
+#list .name::before { content: "\25B8\00A0"; color: var(--soft); }
+#list details[open] .name::before { content: "\25BE\00A0"; }
 summary:hover { background: color-mix(in srgb, var(--amber) 9%, transparent); }
 .no { font-variant-numeric: tabular-nums; color: var(--soft); text-align: right; }
 .name { font-weight: 550; }
@@ -89,6 +97,9 @@ summary:hover { background: color-mix(in srgb, var(--amber) 9%, transparent); }
 .empty { padding: 22px; color: var(--soft); }
 ol.steps { padding-left: 22px; max-width: 74ch; }
 ol.steps li { margin: 0 0 10px; }
+.status { border-left: 4px solid var(--amber); padding-left: 14px; margin: 16px 0; max-width: 72ch; }
+details.about summary { display: block; padding: 0; color: var(--blue); text-decoration: underline; font-size: 15px; width: max-content; }
+details.about + details { border: 0; }
 footer { color: var(--soft); font-size: 14px; padding: 6px 0 40px; max-width: 74ch; }
 .small { display: none; }
 @media (max-width: 860px) {
@@ -102,23 +113,35 @@ footer { color: var(--soft); font-size: 14px; padding: 6px 0 40px; max-width: 74
 </head>
 <body>
 <header><div>
-<h1 id="project">Mask map</h1>
-<p id="private" hidden><b>Private copy with game pictures. Do not share.</b></p>
-<p>Which part of the display to look at to recognise each screen. There is one list of masks per game, made to work on all its versions. Use it to colourise the dot matrix display of a pinball machine with Serum or PIN2DMD, in colours of your own. So far it covers WPC games by Williams and Bally. Masks for any other game are welcome: <a data-at="/blob/HEAD/CONTRIBUTING.md">how to send them in</a>. <a href="#how" id="tohow">How to use a map</a></p>
-<noscript><p><b>The masks on this page show only with JavaScript switched on.</b></p></noscript>
+<nav class="home" aria-label="Main"><a href="index.html"><b>DMD Colour Map</b></a> <a href="masks.html" aria-current="page">Masks</a> <a href="start.html">New to this?</a> <a href="index.html#help">Help out</a> <a href="https://github.com/KingHavok/dmd-colour-map">GitHub</a></nav>
+<h1 id="project">Masks</h1>
+<!--PRIVATE-->
+<p>For people who colourise pinball displays: which part to compare to recognise each screen. One list per game, for all the versions named. A trigger is one picture of the game with its mask: when the same dots come up, your colours do. <a href="start.html#words">More words explained</a>. Choose your game, then your tool.</p>
+<noscript><p><b>This page needs JavaScript. The same lists are in the files <a href="https://github.com/KingHavok/dmd-colour-map/tree/HEAD/maps">in the project</a>, and the program there prints them.</b></p></noscript>
 <nav id="nav" aria-label="Game"></nav>
 </div></header>
 <main>
 <div class="set">
 <div><span id="toolname">Made for</span><div class="pick" id="tool" role="group" aria-labelledby="toolname"></div></div>
 <label id="versionpick">Version <select id="version"></select></label>
+<button type="button" id="toscreens">Look up a screen</button>
 </div>
 <p class="lead" id="lead"></p>
-<p class="note" id="basis"></p>
-<section id="differences" hidden>
-<h2>Differences between versions</h2>
-<p class="note" id="sharing"></p>
-<div class="list" id="apart"></div>
+<p class="status"><b>Tested on emulated games only.</b> Nobody has tried a list in an editor, on a PIN2DMD board or on a real machine yet. <a data-at="/blob/HEAD/docs/try-one-mask.md">Try one mask</a> and be the first.</p>
+<details class="about"><summary>What these figures rest on</summary><p class="note" id="basis"></p><p class="note"><a data-at="/blob/HEAD/maps/RESULTS.md#what-goes-wrong">What goes wrong</a></p></details>
+<section id="how" tabindex="-1">
+<h2>How to use them</h2>
+<ol class="steps" id="steps0">
+<li><b>Draw the masks in your Serum editor,</b> in the order shown. There a mask marks the dots to <b>ignore</b>: draw the lit area, then invert the mask. M01 is mask 0.</li>
+<li><b>Make the triggers:</b> for each code, find a frame of your own recording that gives it, and use it with the mask listed. <a data-at="/blob/HEAD/docs/read-your-dump.md">A small program finds the frames for you.</a> Leave shape mode off.</li>
+<li><b>Colour them,</b> and mark as dynamic what can change outside the compared dots. Then test with a recording of another game.</li>
+</ol>
+<ol class="steps" id="steps1" hidden>
+<li><b>Draw the masks in the PIN2DMD editor,</b> in the order shown. There the D-Mask marks the dots to <b>compare</b>: clear it, then draw the lit area. M01 is mask 0. A display board may take only the first 10.</li>
+<li><b>Make the keyframes:</b> for each code, find a frame of your own recording that gives it, and tick the bit plane that shows the code. <a data-at="/blob/HEAD/docs/read-your-dump.md">A small program finds the frames for you.</a> Never use a plane that is empty inside the mask (code B2AA7578).</li>
+<li><b>Colour them.</b> ColorMask keeps the live picture on screens that change. Then test with a recording of another game.</li>
+</ol>
+<p><b><a id="steps" data-at="/blob/HEAD/docs/use-with-serum.md">All the steps, with what can go wrong</a></b> · <a data-at="/blob/HEAD/docs/choose-triggers.md">Which triggers to make, and which to leave out</a> · <a data-at="/blob/HEAD/docs/try-one-mask.md">Try one mask first</a></p>
 </section>
 <section>
 <h2>Masks, in the order to add them</h2>
@@ -133,17 +156,10 @@ footer { color: var(--soft); font-size: 14px; padding: 6px 0 40px; max-width: 74
 <p class="note"><button type="button" id="all" hidden>Show all screens</button> <span id="listnote"></span></p>
 <div class="list" id="list"></div>
 </section>
-<section id="how" tabindex="-1">
-<h2>How to use a map</h2>
-<ol class="steps">
-<li><b>Start a project from a dump of your game, choose your tool above and draw its masks in the order shown.</b> If you also want frame masks, read step 4 first: you may have to leave out some of these. A dump is a text recording of the display. <a data-at="/blob/HEAD/maps/README.md#read-your-own-dump">The guide</a> (<code>maps/README.md</code> in the project) tells how to make one. The PIN2DMD editor loads it only as <code>.txt.gz</code>. Lit dots are the ones to compare. The editors count masks from 0, so M01 is mask 0. A Serum mask marks the dots to ignore: draw the lit area, then invert the mask. The PIN2DMD editor's D-Mask marks the dots to compare: remove everything with the first colour, then draw the lit area with the second. Finish a mask before its first trigger, which locks it.</li>
-<li><b>Make the triggers: for each code, find a frame that gives it and use it with the mask listed.</b> The PIN2DMD editor calls a trigger a keyframe. The project’s own program lists the number of the first such frame in your dump: <code>wpcmask map read --triggers</code> (add <code>--tool pin2dmd</code> for PIN2DMD). That frame may show another screen, so look at it before you use it. <a data-at="/blob/HEAD/maps/README.md#read-your-own-dump">The guide</a> tells how to get and run the program, and when the numbers hold. In Serum, leave shape mode off: “Serum shape mode” is the code with it on. A Serum frame has one mask only: if two codes first match in the same frame, take another frame for one of them. If your dump has no other frame for either, make just one of the two: it is enough for that picture. In PIN2DMD, tick the bit plane that shows the listed code, even if this page names the other one. Two different codes need a trigger each. Never use a plane that is empty inside the mask (code B2AA7578). Leave out the triggers marked as often wrong, unless it says that the screen needs them. Screens that list the same mask and code share one trigger: make it once. If a code is not in your dump, play more or add a dump of the version it names.</li>
-<li><b>Colour them.</b> In Serum a trigger is a whole coloured frame, shown for every picture its mask matches. Mark everything outside the compared dots that can change as dynamic, or an old score stays on screen. When all triggers are made, and before you colour other frames, select the trigger frames, tick “Keep selected” and delete the frames that are the same as the selected ones, or uncoloured copies come up instead. When nothing matches, the last coloured frame stays up. In PIN2DMD, use ColorMask for screens that change: it keeps the live picture. A scene of one frame keeps its colours until the next trigger or until its Delay runs out, so enter a Delay longer than the screen is up. A palette switch lasts until the next trigger, unless you give it a duration. You can also show artwork of your own from a trigger: it says which screen is up. That was not tried here.</li>
-<li><b>When you colour a screen frame by frame, use its frame mask.</b> It hides what changes from game to game, such as scores and timers, so that one coloured frame serves every game. Frame masks share one list with the masks above: 64 in the Serum editors, 25 in the PIN2DMD editor. Draw only the ones you need. If the trigger masks already fill the list, leave out one from its end, with its triggers, for each: the last five add little (those before them can add more), but in The Getaway keep M22, which alone catches 5% of the screen appearances. In PIN2DMD there is another way: a scene in <code>ColorMask Layered</code> mode has masks of its own, which take no place in this list. It still needs a trigger from the list to start it.</li>
-<li><b>Check with a dump of another game.</b> Your triggers should come up on the screens they are meant for and nowhere else. In Serum, load that dump in the editor’s frame tester, not in the project. ColorizingDMD’s tester saves your project into VPinMAME’s <code>altcolor</code> folder, over a colourisation of the same ROM, so keep a copy of that first. In PIN2DMD, save the project, load the dump as another recording and press <code>Check Keyframe</code>. Close without saving: the button also ties the trigger to the frame shown.</li>
-<li><b>Give credit.</b> Put the <a href="#credit" id="tocredit">credit line</a> in the build notes of your colourisation: the release post or download page, or the message you send it with. As far as our masks go, you may sell and lock your pack. <a data-at="/blob/HEAD/LICENSING.md">The project’s <code>LICENSING.md</code></a> has the details.</li>
-</ol>
-<p class="note">The codes follow the published source code of libserum, dmd-extensions and the PIN2DMD editor. Neither the codes nor these steps have been tried in an editor, on a PIN2DMD board or on a real machine yet. If you try one, please report what happened, under <a data-at="/issues">Issues</a> on the project’s GitHub page.</p>
+<section id="differences" hidden>
+<h2>Differences between versions</h2>
+<p class="note" id="sharing"></p>
+<div class="list" id="apart"></div>
 </section>
 <footer id="foot"></footer>
 </main>
@@ -202,7 +218,7 @@ const drawnOver = (n, s) => ((map.screens.find(o => o.n === +n) || {}).b || []).
 const lowOn = (t, s) => { const all = Object.entries(t.w || {}).concat(Object.entries(t.fw || {})).filter(x => x[1] >= 1).map(x => x[0]); return rightOf(t) == null || rightOf(t) >= 90 ? "" : all.length && all.every(n => drawnOver(n, s)) ? "over" : "wrong"; };
 const rightOf = t => t.r == null ? t.fr : t.fr == null ? t.r : Math.min(t.r, t.fr);
 const best = s => { const r = using(s).map(rightOf).filter(r => r != null); return r.length ? Math.max(...r) : null; };
-/* Screens that need their often wrong triggers, measured on the test recordings: see step 2 in maps/README.md. */
+/* Screens that need their often wrong triggers, measured on the test recordings: see docs/choose-triggers.md. The same list is in src/wpcmask/mapuse.py. */
 const NEEDED = {"black-rose": [47, 79], "the-addams-family": [12, 23, 62], "the-getaway-high-speed-ii": [1], "twilight-zone": [132]};
 const needed = s => (NEEDED[map.game] || []).includes(s.n);
 /* Test appearances of a screen and how many were caught. */
@@ -213,12 +229,12 @@ const pc = (x, wrong) => x == null ? "–" : x >= 100 && wrong ? "over 99.9%" : 
 
 function showNav() {
   $("nav").replaceChildren(...MAPS.map(m => {
-    const a = el("a", {href: "#" + m.game, textContent: m.title});
+    const a = el("a", {href: "#" + m.game + "/" + PACKS[tool], textContent: m.title});
     if (m === map) a.setAttribute("aria-current", "page");
     return a;
   }));
   $("tool").replaceChildren(...TOOLS.map((name, i) => {
-    const button = el("button", {type: "button", textContent: name, onclick: () => { tool = i; only = null; show(); }});
+    const button = el("button", {type: "button", textContent: name, onclick: () => { tool = i; only = null; keep(); show(); }});
     button.setAttribute("aria-pressed", String(tool === i));
     return button;
   }));
@@ -230,7 +246,7 @@ function showTop() {
   $("lead").replaceChildren(b(`${s.with_trigger} of ${screens}`), ` screens in ${map.title}${version == null ? "" : " " + map.versions[version]} have a trigger, with `, b(plural(s.masks, "mask")),
     ` for ${TOOLS[tool]}. In test recordings that were not used to find them, the triggers caught `, b(pc(s.caught)), ` of the ${times.toLocaleString("en")} screen appearances counted, each of 0.4 s or more. When a trigger fired, it was the right screen `, b(pc(s.right, shown().some(s => using(s).some(t => Object.keys(t.w).length)))), " of the time.");
   const own = all[PACKS[tool]], also = [[own.sharing, "a different screen"], [own.sharing_variants, "a variant of the same screen"]].filter(x => x[0]).map(([n, what], i) => `${i ? "for" : version == null ? "For" : "Over all versions, for"} ${plural(n, "screen")} every trigger also matches ${what}`);
-  $("basis").textContent = (also.length ? also.join(", and ") + ". " : "") + `${many ? "Versions covered: " + map.versions.join(", ") : "The one version covered is " + map.versions[0]}. All of it was found automatically from ${plural(map.recordings, "recording")} of the emulated game and ${map.pictures.toLocaleString("en")} different pictures. Not yet tried on a real machine.`
+  $("basis").textContent = (also.length ? also.join(", and ") + ". " : "") + `${many ? "Versions covered: " + map.versions.join(", ") : "The one version covered is " + map.versions[0]}. All of it was found automatically from ${plural(map.recordings, "recording")} of the emulated game and ${map.pictures.toLocaleString("en")} different pictures.`
     + (all.missing.length ? ` Seen for 0.4 s or more only in the test recordings, so not in this map: number ${all.missing.join(", ")}.` : "");
 }
 /* Why a trigger is not for every version: the most that any mask at all could catch on both sides, from comparing pictures. */
@@ -251,7 +267,7 @@ function showDifferences() {
   $("sharing").textContent = `${own.shared_masks === own.masks ? `All ${own.masks}` : `${own.shared_masks} of ${own.masks}`} masks for ${TOOLS[tool]} serve every version that has their screens`
     + (few.length ? `; ${few.map(m => `${m.id} only ${m.o[tool].map(i => map.versions[i]).join(", ")}`).join("; ")}` : "") + `. ${own.in_every_version} of the ${plural(own.triggers, "trigger")} are the same in all of these versions.`
     + (codes ? ` ${plural(codes, "more is a code", "more are codes")} for some of the versions, because the others showed something else there. ${codes === 1 ? "It uses" : "They use"} the shared masks, so ${codes === 1 ? "it takes" : "they take"} no extra place. Make those you have a frame for, whichever version you own: a setting such as free play changes the picture too.` : "")
-    + (rows.length ? ` ${plural(rows.length, "trigger")} for some versions only ${rows.length === 1 ? "is" : "are"} listed here with the reason. ${rows.length === 1 ? "It is" : "They are"} already part of the list below and need${rows.length === 1 ? "s" : ""} no pack of ${rows.length === 1 ? "its" : "their"} own.` : "")
+    + (rows.length ? ` ${plural(rows.length, "trigger")} for some versions only ${rows.length === 1 ? "is" : "are"} listed here with the reason. ${rows.length === 1 ? "It is" : "They are"} already part of the list of screens above and need${rows.length === 1 ? "s" : ""} no pack of ${rows.length === 1 ? "its" : "their"} own.` : "")
     + (extra ? ` ${plural(extra, "more is", "more are")} for some versions only because shared triggers already catch at least 95% of the screen in the others.` : "")
     + (part.length ? ` ${plural(part.length, "screen")} ${part.length === 1 ? "was" : "were"} not seen in every version, either missing there or rare. See number ${part.map(s => s.n).join(", ")} in the list of screens.` : "");
   $("apart").hidden = !rows.length;
@@ -261,7 +277,7 @@ function showMasks() {
   const ten = map.masks.filter(m => m.p[1]).slice(0, 10).map(m => m.id), early = shown().filter(s => using(s).some(t => !t.m || ten.includes(t.m))).length;
   const some = map.masks.filter(m => m.p[tool] && shown().some(s => using(s).some(t => t.m === m.id))), whole = shown().flatMap(using).filter(t => !t.m).length;
   const both = some.filter(m => m.p[1]).length;
-  $("limitnote").textContent = (tool ? "PIN2DMD has room for 25 masks in its editor. It counts them from 0, so M01 goes in mask 0. Old firmware may take 10: then use the first 10, which give " + early + " of the " + shown().length + " screens a trigger" + (map.summary.pin2dmd.first_ten_caught == null ? "" : ` and catch ${map.summary.pin2dmd.first_ten_caught}% of the test appearances${version == null ? "" : " over all versions"}, ${map.summary.pin2dmd.first_ten_caught === map.summary.pin2dmd.caught ? "as many as the whole list" : `not ${map.summary.pin2dmd.caught}%`}`) + ". The masks that add the most come first."
+  $("limitnote").textContent = (tool ? "PIN2DMD has room for 25 masks in its editor. It counts them from 0, so M01 goes in mask 0. A display board may take only 10: then use the first 10 and the triggers that need no mask. Together they give " + early + " of the " + shown().length + " screens a trigger" + (map.summary.pin2dmd.first_ten_caught == null ? "" : ` and catch ${map.summary.pin2dmd.first_ten_caught}% of the test appearances${version == null ? "" : " over all versions"}, ${map.summary.pin2dmd.first_ten_caught === map.summary.pin2dmd.caught ? "as many as the whole list" : `not ${map.summary.pin2dmd.caught}%`}`) + ". The masks that add the most come first."
     : `Serum has room for 64 masks. The first ${both} are those chosen for PIN2DMD, in the order that suits PIN2DMD. The rest add what only Serum has room for, and of these the masks that add the most come first.`)
     + (whole ? ` ${plural(whole, "more trigger")} compare${whole === 1 ? "s" : ""} the whole picture and need${whole === 1 ? "s" : ""} no mask.` : "") + " Select a mask to list the screens it recognises.";
   $("masks").replaceChildren(...some.map(m => {
@@ -283,8 +299,9 @@ const alsoOn = t => t.a.filter(n => version == null || !t.ai || !t.ai[n] || t.ai
 const seconds = x => { const all = Object.entries(x || {}).sort((a, b) => b[1] - a[1]); return all.slice(0, 5).map(([n, sec]) => `${nameOf(+n)}, ${sec} s`).join("; ") + (all.length > 5 ? `; and ${all.length - 5} more` : ""); };
 function result(t, s) {
   const low = lowOn(t, s), r = t.r, other = seconds(t.w), same = seconds(t.sw), before = seconds(t.fs), up = t.a.length ? "one of these screens" : "this screen", worst = map.versions.length > 1 ? ", in the version where it did worst" : "";
-  return (low === "wrong" ? (needed(s) ? "Often wrong, but this screen needs it: choose colours that also suit the others. " : "Often wrong: leave it out at first. The other triggers of this screen catch nearly as many of its appearances, but may match for less of its time. ") : low ? "Often fires under another number, but that one shows this screen\u2019s picture part of the time. " : "")
-    + (r == null ? (same ? "In the test recordings it fired only where another number showed the same whole picture." : t.d ? "In the test recordings it fired for less than 0.1 s at times that count, too little to tell." : "It did not fire in the test recordings.")
+  return (r != null && t.q ? `Fired ${plural(t.q, "time")} in the test${map.versions.length > 1 ? ", all versions together" : ""}. ` : "")
+    + (low === "wrong" ? (needed(s) ? "Often wrong, but this screen needs it: choose colours that also suit the others. " : "Often wrong: leave it out at first. The other triggers of this screen catch nearly as many of its appearances, but may match for less of its time. ") : low ? "Often fires under another number, but that one shows this screen\u2019s picture part of the time. " : "")
+    + (r == null ? (same ? "In the test recordings it fired only where another number showed the same whole picture." : t.q ? "In the test recordings it fired for less than 0.1 s at times that count, too little to tell." : "It did not fire in the test recordings.")
       : r >= 99.95 && !other ? (t.a.length ? `In testing it fired on no ${same ? "picture" : "screen"} but these.` : `In testing it fired on no other ${same ? "picture" : "screen"}.`)
       : `In testing, ${up} was up ${pc(r, other)} of the time it fired${worst}.` + (other ? ` Otherwise: ${other}.` : ""))
     + (t.fr != null ? ` In the recordings searched, ${up} was up ${t.fr}% of the time it fired${worst}.` + (t.fw ? ` Otherwise: ${seconds(t.fw)}.` : "") : "")
@@ -312,11 +329,12 @@ function more(s) {
     : "No trigger: either nothing on it is its own, or it was seen too seldom during the search to tell."}));
   if (s.recorded != null) trig.append(el("p", {className: "note", textContent: s.recorded ? `Seen properly in only ${s.recorded === 1 ? "one recording" : "two recordings"} of the search, so go by it with care.` : "Seen only for moments during the search."}));
   if (ts.length && s.test && s.test.t[tool] != null) trig.append(el("p", {className: "note", textContent: `In the test recordings${version == null ? "" : " of all versions together"} a trigger matched for ${s.test.t[tool]}% of this screen\u2019s time.` + (s.test.t[tool] < 80 ? " Colour the rest frame by frame, or it keeps the colours or the picture of the last match." : "")}));
-  if (ts.length > 1) trig.append(el("p", {textContent: `It has ${ts.length} looks or moments worth a trigger. Each needs a frame of its own.` + (new Set(ts.map(t => t.m)).size < ts.length ? " Those with the same mask differ only in their code: step 2 below tells how to find the frame for each." : "")}));
-  const others = version == null ? [] : s.t.filter(t => t.p[tool] && !inVersion(t) && t.y === "codes");
+  if (ts.length > 1) trig.append(el("p", {textContent: `It has ${ts.length} looks or moments worth a trigger. Each needs a frame of its own.` + (new Set(ts.map(t => t.m)).size < ts.length ? " Those with the same mask differ only in their code: step 2 above tells how to find the frame for each." : "")}));
+  const id = t => [t.m, ...(tool ? t.c.slice(2) : t.c.slice(0, 1))].join(), have = new Set(version == null ? [] : shown().flatMap(using).map(id));
+  const others = version == null ? [] : s.t.filter(t => t.p[tool] && !inVersion(t) && !have.has(id(t)));
   for (const t of [...ts, ...others]) {
     const m = t.m && masks[t.m], area = m ? m.k : [[0, 0, 128, 32]];
-    if (t === others[0]) trig.append(el("p", {textContent: "Codes seen in other versions only. Make these too if you have a frame for them, since your settings may call for them:"}));
+    if (t === others[0]) trig.append(el("p", {textContent: "Codes listed for other versions only. Make these too if you have a frame for them, since your settings may call for them:"}));
     trig.append(el("div", {className: "trig"}, el("div", {}, ...picturesOf(s, t).flatMap(([picture, what]) => [panel(area, 2, m ? `Mask ${t.m}` : "The whole picture", false, picture), what ? el("p", {className: "note", textContent: what}) : null])), el("div", {},
       el("p", {}, el("b", {textContent: m ? `Mask ${t.m}` : "Whole picture, no mask"}), " ", el("span", {className: "at", textContent: m ? places(m.k) : ""}), t.o ? el("span", {}, " ", el("span", {className: "tag", textContent: "only " + versionsOf(t).join(", ")})) : null),
       tool ? el("div", {className: "codes"}, t.c[2] ? code(t.c[3] === t.c[2] ? "Either bit plane" : "Low bit plane", t.c[2]) : null, t.c[3] && t.c[3] !== t.c[2] ? code("High bit plane", t.c[3]) : null)
@@ -350,7 +368,7 @@ function showList() {
   const words = $("find").value.toLowerCase().split(/\s+/).filter(Boolean), kind = $("kind").value;
   const rows = shown().filter(s => (!kind || s.kind === kind) && words.every(w => (s.name + " " + s.n + " " + (s.note || "")).toLowerCase().includes(w)) && (!only || using(s).some(t => t.m === only)));
   $("all").hidden = !only;
-  $("listnote").textContent = (only ? `Screens recognised with mask ${only}. ` : "") + `${plural(rows.length, "screen")}. The numbers are the game's own${map.own || ""}${Object.entries(map.renumbered).map(([i, n]) => `, except in ${map.versions[i]}, whose own numbers differ from ${n} up`).join("")}. The bar shows how many test appearances were caught. A warning marks triggers that often fired on another screen: right less than 90% of the time. There is none if that other screen shows this one\u2019s picture part of the time: open the screen to see the figure.`;
+  $("listnote").textContent = "Select a screen to see its masks and codes. " + (only ? `Screens recognised with mask ${only}. ` : "") + `${plural(rows.length, "screen")}. The numbers are the game's own${map.own || ""}${Object.entries(map.renumbered).map(([i, n]) => `, except in ${map.versions[i]}, whose own numbers differ from ${n} up`).join("")}. The bar shows how many test appearances were caught. A red warning marks triggers that were right for less than 90% of the time. If the other screen shows the same picture for a while, there is no warning, but the opened row gives the figure.`;
   $("list").replaceChildren(...(rows.length ? rows.map(s => {
     const ts = using(s), used = [...new Set((only ? [only] : []).concat(ts.map(t => t.m)))], got = tested(s);
     const d = el("details"), masks = Object.fromEntries(map.masks.map(m => [m.id, m]));
@@ -370,23 +388,32 @@ function showList() {
 function show() {
   const a = document.activeElement, box = a && a.closest("#nav, #tool, #masks"), at = box ? [...box.querySelectorAll("a, button")].indexOf(a) : -1;
   showNav(); showTop(); showDifferences(); showMasks(); showList();
+  $("steps0").hidden = !!tool; $("steps1").hidden = !tool;
+  $("steps").href = $("steps").href.replace(/use-with-\w+/, tool ? "use-with-pin2dmd" : "use-with-serum");
   const again = box && box.querySelectorAll("a, button")[at];      // the buttons are made anew: keep the keyboard where it was
   if (again) again.focus({preventScroll: true});
 }
+/* The address names what is shown, so that it can be sent to someone. */
+function keep() { history.replaceState(null, "", "#" + [map.game, PACKS[tool]].concat(version == null ? [] : [encodeURIComponent(map.versions[version])]).join("/")); }
 function choose() {
-  const named = MAPS.find(m => m.game === location.hash.slice(1));
+  const [game, ...rest] = decodeURIComponent(location.hash.slice(1)).split("/"), named = MAPS.find(m => m.game === game);
   map = named || MAPS[0];
   only = null; version = null; $("find").value = "";
+  for (const word of rest) {
+    if (PACKS.includes(word.toLowerCase())) tool = PACKS.indexOf(word.toLowerCase());
+    const v = map.versions.findIndex(v => v.toLowerCase() === word.toLowerCase());
+    if (v >= 0) version = v;
+  }
   map.own = {"bram-stokers-dracula": ", except those from 100 up: the game shows all of these under one number", hurricane: ", except 100: the game shows that page under several numbers", "the-party-zone": ", except 100 to 102: the game shows those pages under other numbers"}[map.game];
   $("version").replaceChildren(el("option", {value: "", textContent: "All versions"}), ...map.versions.map((v, i) => el("option", {value: i, textContent: v})));
+  $("version").value = version == null ? "" : version;
   const kinds = [...new Set(map.screens.map(s => s.kind))].sort((a, b) => Object.keys(KINDS).indexOf(a) - Object.keys(KINDS).indexOf(b));
   $("kind").replaceChildren(el("option", {value: "", textContent: "All kinds"}), ...kinds.map(k => el("option", {value: k, textContent: KINDS[k] || k})));
-  document.title = (PICTURES ? "Private: " : "") + (named || !PROJECT.name ? map.title + ": " : "") + (PROJECT.name || "mask map");
+  $("project").textContent = "Masks for " + map.title;
+  document.title = (PICTURES ? "Private: " : "") + "Masks for " + map.title + (PROJECT.name ? " · " + PROJECT.name : "");
   show();
 }
-$("private").hidden = !PICTURES;
-$("foot").textContent = PICTURES ? "Private copy with game pictures. Do not share." : `Made by the ${PROJECT.name ? PROJECT.name + " project" : "project this page came with"}. The masks and texts are under CC BY 4.0, with an extra permission: colourisation packs that name the project may be locked and have terms of their own. See LICENSING.md in the project. The games, their artwork, names and trademarks belong to their owners. The same data is in the project’s maps folder as JSON.`;
-if (PROJECT.name) $("project").textContent = PROJECT.name;
+$("foot").textContent = `${PROJECT.name || "This project"} is independent, and the makers of the games, of Serum and of PIN2DMD do not endorse it. The masks and texts are under CC BY 4.0, with an extra permission: colourisation packs that name the project may be locked and have terms of their own. See LICENSING.md in the project. The games, their artwork, names and trademarks belong to their owners. The same data is in the project’s maps folder as JSON.`;
 if (PROJECT.link) {      // the files the texts speak of are in the project, wherever this page is
   for (const a of document.querySelectorAll("[data-at]")) a.href = PROJECT.link + a.dataset.at;
   if (!PICTURES) $("foot").append(" ", el("a", {href: PROJECT.link, textContent: "The project on GitHub"}), ".");
@@ -397,11 +424,10 @@ $("copy").addEventListener("click", e => {
   const mark = () => { getSelection().selectAllChildren($("credit")); say("Marked: copy it now"); };
   navigator.clipboard ? navigator.clipboard.writeText(PROJECT.credit).then(() => say("Copied"), mark) : mark();
 });
-$("version").addEventListener("change", e => { version = e.target.value === "" ? null : +e.target.value; only = null; show(); });
+$("toscreens").addEventListener("click", () => { $("screens").scrollIntoView(); $("find").focus({preventScroll: true}); });
+$("version").addEventListener("change", e => { version = e.target.value === "" ? null : +e.target.value; only = null; keep(); show(); });
 $("all").addEventListener("click", () => { only = null; $("find").value = $("kind").value = ""; show(); const row = $("list").querySelector("summary"); if (row) row.focus({preventScroll: true}); });
 $("find").addEventListener("input", showList); $("kind").addEventListener("change", showList); addEventListener("hashchange", choose);
-$("tocredit").addEventListener("click", e => { e.preventDefault(); $("credit").scrollIntoView({block: "center"}); $("copy").focus({preventScroll: true}); });
-$("tohow").addEventListener("click", e => { e.preventDefault(); $("how").scrollIntoView(); $("how").focus({preventScroll: true}); });      // the address keeps the game
 choose();
 </script>
 </body>

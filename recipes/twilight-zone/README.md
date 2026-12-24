@@ -1,5 +1,7 @@
 # Twilight Zone recipes
 
+> **Not about the mask lists.** This belongs to a separate, unfinished line of work: detection records checked by hand. For the masks, go to [`maps/`](../../maps/README.md).
+
 Status: **2026-12-22. No recipes exist yet.** No detection record has been drafted, evaluated or verified for any Twilight Zone revision, configuration, scene or target.
 
 | Item | State |

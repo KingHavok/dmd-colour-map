@@ -1,0 +1,69 @@
+# DMD Colour Map
+
+> Free lists of masks for colouring (colorizing) pinball dot matrix displays of 128 x 32 dots with Serum or PIN2DMD. A mask says which dots to compare to recognise a screen of the game, whatever the score. 13 Williams and Bally WPC games, one list per game for all the ROM versions it names.
+
+This file is for AI assistants working for someone. It says what is here, what is proven, how to use it, and what to leave to the person.
+
+## What is proven, and what is not
+
+- The masks were found by program and tested on other recordings of the same emulated games. The figures in the index are from that test.
+- Nobody has tried them in an editor, on a PIN2DMD board or on a real machine, except as listed here. Reports: <!--TRIED-->
+- Do not tell anyone that they work on real hardware. Say "tested on emulated games".
+- No colours, pictures from the games, ROMs or finished colourisations are here.
+
+## Data
+
+- [Index of all games](https://kinghavok.github.io/dmd-colour-map/games.json): versions, figures, addresses. Read this first.
+- One JSON file per game, up to 450 KB:
+<!--GAMES-->
+- [Format, with a worked example of the codes](<!--FILES-->/maps/FORMAT.md)
+
+In short: `masks[]` has `id`, `for` (tools) and `keep`, a list of [left, top, right, bottom] in dots from the top left, right and bottom not included. `screens[]` has `number`, `name` and `triggers[]`. A trigger names a `mask` and the `codes` that the dots in it give when this screen is up. `only_in` lists the ROM sets of a trigger that does not work in all versions. M01 is mask 0 in the editors.
+
+## Answer a question about one game and version
+
+Do not read a whole map into your context. Get the project and let it make the list for one version and tool. It needs Python 3.8 or newer and nothing else:
+
+    git clone --depth 1 https://github.com/KingHavok/dmd-colour-map && cd <!--FOLDER-->
+    PYTHONPATH=src python3 -m wpcmask map list maps/white-water.json --version L-5 --tool pin2dmd
+    PYTHONPATH=src python3 -m wpcmask map list maps/white-water.json --version L-5 --tool serum --json
+
+To find the frames of a person's own recording (a dump) that make the triggers:
+
+    PYTHONPATH=src python3 -m wpcmask map read maps/white-water.json THEIR_DUMP.txt --triggers --tool pin2dmd
+
+## Mistakes to avoid
+
+- `map list --version` ends with triggers listed for other versions only (`listed_for_other_versions_only` with `--json`). A setting such as coins or free play can bring them up in this one too. `map read --triggers` finds them in the person's own dump: make those as well.
+- A Serum mask marks the dots to IGNORE, `keep` is the dots to COMPARE: the person draws `keep` and inverts the mask. A PIN2DMD D-Mask marks the dots to compare. Do not mix the two sets of steps.
+- Rectangles are left, top, right, bottom, not width and height. `map list` prints left, top, width x height.
+- Leave out triggers that `map list` calls often wrong, unless it says to make them.
+- The PIN2DMD editor holds 25 masks, but a board may take only 10. Then use the first 10, and also the triggers without a mask. In the emulated tests these together caught 82.7% to 99.5% of the screen appearances, depending on the game: `summary.pin2dmd.first_ten_caught` in its map.
+- Never use code B2AA7578 in PIN2DMD: it is an empty bit plane and matches nearly everything.
+- "Trigger ID" in Serum editors is for PuP packs. Our codes do not go there.
+- The Serum editor to use is PPUC Colorizing DMD 4. The current players load only its `.cROMc` export.
+
+## Steps for people
+
+- [With Serum](<!--FILES-->/docs/use-with-serum.md)
+- [With PIN2DMD](<!--FILES-->/docs/use-with-pin2dmd.md)
+- [Which triggers to make](<!--FILES-->/docs/choose-triggers.md)
+- [Make and read a dump](<!--FILES-->/docs/read-your-dump.md)
+- [All screen names, for people who play and want to correct them](https://kinghavok.github.io/dmd-colour-map/names.html)
+- [Beginner's page](https://kinghavok.github.io/dmd-colour-map/start.html)
+
+## What you may do
+
+By yourself: read everything here, clone the project, run its programs on the person's own files, make lists, checklists and code from the maps, also for paid work. Whatever is passed on needs the credit line below.
+
+Ask the person first: before you post, open an issue or a pull request, or send anything in their name. They must have read it. Say in it that an AI assistant helped, and say what was not tested.
+
+Not at all: do not send ROMs, dumps, recordings, pictures of a game's display or pack files. Do not send masks taken from someone else's colourisation, unless its author agreed to the terms. Do not report a test that nobody made. Do not look for ROMs for this project. Do not open many issues or pull requests at once.
+
+Masks that an AI worked out are welcome if the person has tried them on a real recording and says how. [The rules for contributions](<!--FILES-->/CONTRIBUTING.md) are the same for everyone. If you change the project itself, read [AGENTS.md](<!--FILES-->/AGENTS.md).
+
+## Licence and credit
+
+Masks and texts: CC BY 4.0, with an extra permission for colourisation packs, which may be sold and locked. Programs: MIT. [In plain words](<!--FILES-->/LICENSING.md). The line for the build notes:
+
+> <!--CREDIT-->

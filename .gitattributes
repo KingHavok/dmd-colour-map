@@ -1,0 +1,2 @@
+# The same line endings everywhere: some checks compare files byte by byte.
+* text=auto eol=lf

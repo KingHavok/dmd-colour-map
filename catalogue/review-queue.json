@@ -1,0 +1,5127 @@
+{
+  "catalogue_date": "2026-12-21",
+  "items": [
+    {
+      "category": "chip-digest-incomplete",
+      "details": {
+        "chip": "s6v0_1.rom"
+      },
+      "id": "chip-digest-incomplete:pinmame:cv_d52",
+      "reason": "a sound chip has no complete CRC32 and SHA-1 (status no-dump)",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/cv.c:301"
+      ],
+      "subject": {
+        "id": "pinmame:cv_d52",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "14a1d90a",
+          "name": "Creature From The Black Lagoon U6 game ROM rev L-4 patch eccc.rom",
+          "sha1": "864acf529fbf953c47feecd9a98810fa04a0223c",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "20fc538f",
+            "name": "Creature From The Black Lagoon U6 game ROM rev L-4 patch 8c6a.rom",
+            "ref": "src/wpc/sims/wpc/full/cftbl.c:388",
+            "sha1": "688f6663c985b02550df0c06ccd4b6f1ec32a38a",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:cftbl_l4c",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/cftbl.c:388",
+        "src/wpc/sims/wpc/full/cftbl.c:389"
+      ],
+      "subject": {
+        "id": "pinmame:cftbl_l4c",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "19e764a9",
+          "name": "Demolition Man U6 game ROM rev LH-6 patch 4d2b.rom",
+          "sha1": "333e422d2f641952a3e4fddf2a70fdba7268b4e0",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "57de32fd",
+            "name": "dman_h6c.rom",
+            "ref": "src/wpc/sims/wpc/full/dm.c:510",
+            "sha1": "b3ec3b3b2e1136989d92347a22ba38a44bf29e24",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:dm_h6c",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/dm.c:510",
+        "src/wpc/sims/wpc/full/dm.c:511"
+      ],
+      "subject": {
+        "id": "pinmame:dm_h6c",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "f669f92d",
+          "name": "Demolition Man U6 game ROM rev LX-4 patch 00c6.rom",
+          "sha1": "0dc1c746c8a6ebcbcbc3866bbdcd5471a1d626ba",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "d05d3bd6",
+            "name": "dman_lx4c.rom",
+            "ref": "src/wpc/sims/wpc/full/dm.c:500",
+            "sha1": "eb99dfbc43e299b7ecfe3208905c70d89886be55",
+            "size": 524288,
+            "status": "good"
+          },
+          {
+            "crc32": "b4df0ac3",
+            "name": "Demolition Man U6 game ROM rev LX-4 patch c53f.rom",
+            "ref": "src/wpc/sims/wpc/full/dm.c:501",
+            "sha1": "5f8498b066d02fbd64a01ae3da352f976b67059a",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:dm_lx4c",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/dm.c:500",
+        "src/wpc/sims/wpc/full/dm.c:501",
+        "src/wpc/sims/wpc/full/dm.c:502"
+      ],
+      "subject": {
+        "id": "pinmame:dm_lx4c",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "c37d8fed",
+          "name": "jd_l1d.u6",
+          "sha1": "05d85c9c6a59866de4a7a5bb2258b69a1964efa3",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "ad0352de",
+            "name": "jd_l1d.u6",
+            "ref": "src/wpc/sims/wpc/full/jd.c:469",
+            "sha1": "b099437d0c91094e0d259af02f470cce3e866b9d",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:jd_l1d",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/jd.c:469",
+        "src/wpc/sims/wpc/full/jd.c:470"
+      ],
+      "subject": {
+        "id": "pinmame:jd_l1d",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "f007b120",
+          "name": "Junk Yard G11 game ROM rev 12 patch 41d7.rom",
+          "sha1": "4e0d82bbbc9d11a7f6f6222b176e8680e7fd716e",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "8c02d599",
+            "name": "jy_g11.1_2c",
+            "ref": "src/wpc/sims/wpc/prelim/jy.c:255",
+            "sha1": "c09b7d9a9964aac016e2956ba86a9c7659732fb5",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:jy_12c",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/jy.c:255",
+        "src/wpc/sims/wpc/prelim/jy.c:256"
+      ],
+      "subject": {
+        "id": "pinmame:jy_12c",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "535bcda6",
+          "name": "trek_x8.rom",
+          "sha1": "26468e905b6f9e8362fafd8bbb47d18da9af860d",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "22880bf0",
+            "name": "trek_RC1_828A.rom",
+            "ref": "src/wpc/sims/wpc/full/sttng.c:609",
+            "sha1": "40e5aa3846240b7c4a7fe78ad57059207d91421c",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:sttng_x8",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/sttng.c:609",
+        "src/wpc/sims/wpc/full/sttng.c:610"
+      ],
+      "subject": {
+        "id": "pinmame:sttng_x8",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "1e0b0757",
+          "name": "The Addams Family U6 game ROM rev L-5 patch 3901.rom",
+          "sha1": "baecc50f7cb1f34df9cf6660bfb6fe5bce43c33f",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "2c924647",
+            "name": "The Addams Family U6 game ROM rev L-5 patch a656.rom",
+            "ref": "src/wpc/sims/wpc/full/taf.c:447",
+            "sha1": "b2bf0bb713df210186fd8e547ce3eb8cfa9f6a51",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:taf_l5c",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/taf.c:447",
+        "src/wpc/sims/wpc/full/taf.c:448"
+      ],
+      "subject": {
+        "id": "pinmame:taf_l5c",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "aa5212d3",
+          "name": "cpu-u6i3bs.rom",
+          "sha1": "99a36be924e14eb6a5d48c762eec273fd92266e0",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "92c6abbc",
+            "name": "cpu-u6i3bs.rom",
+            "ref": "src/wpc/sims/wpc/full/taf.c:499",
+            "sha1": "55c0c4ede80da0b7085947085c9356b0c0c6c584",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:tafg_i3bs",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/taf.c:499",
+        "src/wpc/sims/wpc/full/taf.c:500"
+      ],
+      "subject": {
+        "id": "pinmame:tafg_i3bs",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "commented-program-image-differs",
+      "details": {
+        "catalogued_program_chip": {
+          "crc32": "ae9f0009",
+          "name": "Theatre Of Magic U6 game ROM rev 13x patch f0f8.rom",
+          "sha1": "7bed19310e8fa8398ca3dfc6bda37510aabc0325",
+          "size": 524288
+        },
+        "commented_program_chips": [
+          {
+            "crc32": "a651b709",
+            "name": "Theatre Of Magic U6 game ROM rev 13x patch 34ee.rom",
+            "ref": "src/wpc/sims/wpc/full/tom.c:557",
+            "sha1": "8c7501fc72f0780a7673d545b7e9221e731b21cd",
+            "size": 524288,
+            "status": "good"
+          },
+          {
+            "crc32": "3e870f40",
+            "name": "Theatre Of Magic U6 game ROM rev 13x patch 5bc8.rom",
+            "ref": "src/wpc/sims/wpc/full/tom.c:558",
+            "sha1": "d2aece3d12d4aed63599f92395296f675bc7ee53",
+            "size": 524288,
+            "status": "good"
+          }
+        ]
+      },
+      "id": "commented-program-image-differs:pinmame:tom_13c",
+      "reason": "a commented-out ROM definition with this set name gives a different first program chip; that program image is not catalogued and its relation to the catalogued set is not stated",
+      "refs": [
+        "src/wpc/sims/wpc/full/tom.c:556",
+        "src/wpc/sims/wpc/full/tom.c:557",
+        "src/wpc/sims/wpc/full/tom.c:558"
+      ],
+      "subject": {
+        "id": "pinmame:tom_13c",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:fs_lx5",
+          "pinmame:fs_sp2"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-01319e7973464359",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/fs.c:270",
+        "src/wpc/sims/wpc/prelim/fs.c:275"
+      ],
+      "subject": {
+        "id": "alias-01319e7973464359",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:ss_11",
+          "pinmame:ss_11s10"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-064c7e3e215021e6",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/full/ss.c:383",
+        "src/wpc/sims/wpc/full/ss.c:389"
+      ],
+      "subject": {
+        "id": "alias-064c7e3e215021e6",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:wd_12gp",
+          "pinmame:wd_12p"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-20d699c2dbaf8ea7",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/wd.c:309",
+        "src/wpc/sims/wpc/prelim/wd.c:312"
+      ],
+      "subject": {
+        "id": "alias-20d699c2dbaf8ea7",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:wd_12",
+          "pinmame:wd_12g"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-3814a7dc2ee7b0d7",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/wd.c:306",
+        "src/wpc/sims/wpc/prelim/wd.c:311"
+      ],
+      "subject": {
+        "id": "alias-3814a7dc2ee7b0d7",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:sc_18n11",
+          "pinmame:sc_18ns2"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-5fe47a7c3f34c3da",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/sc.c:269",
+        "src/wpc/sims/wpc/prelim/sc.c:272"
+      ],
+      "subject": {
+        "id": "alias-5fe47a7c3f34c3da",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:nbaf_11",
+          "pinmame:nbaf_11a",
+          "pinmame:nbaf_11s"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-66b8b6b28ab1e3b4",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/full/nbaf.c:488",
+        "src/wpc/sims/wpc/full/nbaf.c:489",
+        "src/wpc/sims/wpc/full/nbaf.c:496"
+      ],
+      "subject": {
+        "id": "alias-66b8b6b28ab1e3b4",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:fh_l2",
+          "pinmame:fh_pa1"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-6e37fb878fef69e1",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/full/fh.c:663",
+        "src/wpc/sims/wpc/full/fh.c:674"
+      ],
+      "subject": {
+        "id": "alias-6e37fb878fef69e1",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:fs_dx5",
+          "pinmame:fs_sp2d"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-a5fdc7fd9caf303c",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/fs.c:271",
+        "src/wpc/sims/wpc/prelim/fs.c:276"
+      ],
+      "subject": {
+        "id": "alias-a5fdc7fd9caf303c",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:congo_20",
+          "pinmame:congo_20s10k"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-aa89627597a4bec0",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/congo.c:262",
+        "src/wpc/sims/wpc/prelim/congo.c:283"
+      ],
+      "subject": {
+        "id": "alias-aa89627597a4bec0",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:t2_l2",
+          "pinmame:t2_l2sp1"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-b8c4c8ef0cd3c2bd",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/full/t2.c:611",
+        "src/wpc/sims/wpc/full/t2.c:622"
+      ],
+      "subject": {
+        "id": "alias-b8c4c8ef0cd3c2bd",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "display-equivalence-unreviewed",
+      "details": {
+        "romsets": [
+          "pinmame:sc_18s11",
+          "pinmame:sc_18s2"
+        ],
+        "supporting_chips": "differ"
+      },
+      "id": "display-equivalence-unreviewed:alias-cab2ec53fcff3a8d",
+      "reason": "ROM sets share identical program chips; display equivalence has not been reviewed",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/sc.c:268",
+        "src/wpc/sims/wpc/prelim/sc.c:271"
+      ],
+      "subject": {
+        "id": "alias-cab2ec53fcff3a8d",
+        "kind": "alias-group"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "date": "06/94",
+        "manufacturer_letter": "W"
+      },
+      "id": "documented-without-simulator-entry:WPC-620",
+      "reason": "model number listed in driver.c with no registered set",
+      "refs": [
+        "src/wpc/driver.c:3215"
+      ],
+      "subject": {
+        "id": "WPC-620",
+        "kind": "documented-model"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration"
+        ],
+        "title_id": "creature-from-the-black-lagoon"
+      },
+      "id": "documented-without-simulator-entry:cftbl_l5",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3055"
+      ],
+      "subject": {
+        "id": "cftbl_l5",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration",
+          "commented-rom-definition"
+        ],
+        "program_chips": [
+          {
+            "crc32": "9cb6f4b3",
+            "name": "creat_l5c.rom",
+            "sha1": "310b125935694d9c5ef040340e1608006e27a214",
+            "size": 524288,
+            "status": "good"
+          }
+        ],
+        "title_id": "creature-from-the-black-lagoon"
+      },
+      "id": "documented-without-simulator-entry:cftbl_l5c",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3053",
+        "src/wpc/sims/wpc/full/cftbl.c:387"
+      ],
+      "subject": {
+        "id": "cftbl_l5c",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration",
+          "commented-rom-definition"
+        ],
+        "program_chips": [
+          {
+            "crc32": "de77e678",
+            "name": "dman_h5c.rom",
+            "sha1": "886da8b79baff2403fb66c2e5b4278fbc39d634e",
+            "size": 524288,
+            "status": "good"
+          }
+        ],
+        "title_id": "demolition-man"
+      },
+      "id": "documented-without-simulator-entry:dm_h5c",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3182",
+        "src/wpc/sims/wpc/full/dm.c:507"
+      ],
+      "subject": {
+        "id": "dm_h5c",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration",
+          "commented-rom-definition"
+        ],
+        "program_chips": [
+          {
+            "crc32": "0f0361c3",
+            "name": "DM_V7VULG.BIN",
+            "sha1": "01c76542bd09e89457ea93f444495b4e2b58aa75",
+            "size": 524288,
+            "status": "good"
+          }
+        ],
+        "title_id": "demolition-man"
+      },
+      "id": "documented-without-simulator-entry:dm_h7",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3188",
+        "src/wpc/sims/wpc/full/dm.c:512"
+      ],
+      "subject": {
+        "id": "dm_h7",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration"
+        ],
+        "title_id": "junk-yard"
+      },
+      "id": "documented-without-simulator-entry:jy_20",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3365"
+      ],
+      "subject": {
+        "id": "jy_20",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration",
+          "commented-rom-definition"
+        ],
+        "program_chips": [
+          {
+            "crc32": "0a560e79",
+            "name": "Road Show U6 game ROM rev 7.0.rom",
+            "sha1": "c718a3842d5b33504b9703b0f37caa1022240fbb",
+            "size": 524288,
+            "status": "good"
+          }
+        ],
+        "title_id": "red-and-teds-road-show"
+      },
+      "id": "documented-without-simulator-entry:rs_70",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3251",
+        "src/wpc/sims/wpc/full/rs.c:563"
+      ],
+      "subject": {
+        "id": "rs_70",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration"
+        ],
+        "title_id": "scared-stiff"
+      },
+      "id": "documented-without-simulator-entry:ss_10",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3354"
+      ],
+      "subject": {
+        "id": "ss_10",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration"
+        ],
+        "title_id": "scared-stiff"
+      },
+      "id": "documented-without-simulator-entry:ss_13",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3358"
+      ],
+      "subject": {
+        "id": "ss_13",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration"
+        ],
+        "title_id": "the-addams-family-special-collectors-edition-gold"
+      },
+      "id": "documented-without-simulator-entry:tafg_lx2",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3197"
+      ],
+      "subject": {
+        "id": "tafg_lx2",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration",
+          "commented-rom-definition"
+        ],
+        "program_chips": [
+          {
+            "crc32": "fd029a7d",
+            "name": "tom1_5c.rom",
+            "sha1": "52c74a1977b45915d82bb42d3788daad1e382adc",
+            "size": 524288,
+            "status": "good"
+          }
+        ],
+        "title_id": "theatre-of-magic"
+      },
+      "id": "documented-without-simulator-entry:tom_15c",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3286",
+        "src/wpc/sims/wpc/full/tom.c:559"
+      ],
+      "subject": {
+        "id": "tom_15c",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "documented-without-simulator-entry",
+      "details": {
+        "kinds": [
+          "commented-driver-registration",
+          "commented-rom-definition"
+        ],
+        "program_chips": [
+          {
+            "crc32": "90b29266",
+            "name": "Theatre Of Magic U6 game ROM rev 20.rom",
+            "sha1": "8bc03f4412f2986fc0816f25f40ac9b16200de07",
+            "size": 524288,
+            "status": "good"
+          }
+        ],
+        "title_id": "theatre-of-magic"
+      },
+      "id": "documented-without-simulator-entry:tom_20",
+      "reason": "set appears only in comments or inactive registrations",
+      "refs": [
+        "src/wpc/driver.c:3288",
+        "src/wpc/sims/wpc/full/tom.c:555"
+      ],
+      "subject": {
+        "id": "tom_20",
+        "kind": "documented-set"
+      }
+    },
+    {
+      "category": "generation-date-conflict",
+      "details": {
+        "date_inside": {
+          "GEN_WPCDMD": [
+            "1991-07",
+            "1991-10"
+          ]
+        },
+        "earliest_date": "1991-08",
+        "earliest_romset": "pinmame:hurr_l2",
+        "flag": "GEN_WPCFLIPTRON",
+        "flag_range": [
+          "1992-02",
+          "1993-05"
+        ]
+      },
+      "id": "generation-date-conflict:hurricane",
+      "reason": "earliest driver.c date 1991-08 (pinmame:hurr_l2) of sets flagged GEN_WPCFLIPTRON is before the 1992-02 to 1993-05 range gen.h states for that flag and inside the range it states for GEN_WPCDMD; the scope group follows the emulator flag",
+      "refs": [
+        "src/wpc/driver.c:2945",
+        "src/wpc/gen.h:12",
+        "src/wpc/gen.h:13"
+      ],
+      "subject": {
+        "id": "hurricane",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "generation-date-conflict",
+      "details": {
+        "date_inside": {
+          "GEN_WPCDMD": [
+            "1991-07",
+            "1991-10"
+          ]
+        },
+        "earliest_date": "1991-10",
+        "earliest_romset": "pinmame:pz_f4",
+        "flag": "GEN_WPCFLIPTRON",
+        "flag_range": [
+          "1992-02",
+          "1993-05"
+        ]
+      },
+      "id": "generation-date-conflict:the-party-zone",
+      "reason": "earliest driver.c date 1991-10 (pinmame:pz_f4) of sets flagged GEN_WPCFLIPTRON is before the 1992-02 to 1993-05 range gen.h states for that flag and inside the range it states for GEN_WPCDMD; the scope group follows the emulator flag",
+      "refs": [
+        "src/wpc/driver.c:2983",
+        "src/wpc/gen.h:12",
+        "src/wpc/gen.h:13"
+      ],
+      "subject": {
+        "id": "the-party-zone",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "generation-date-conflict",
+      "details": {
+        "date_inside": {
+          "GEN_WPCDCS": [
+            "1993-10",
+            "1994-03"
+          ]
+        },
+        "earliest_date": "1994-02",
+        "earliest_romset": "pinmame:wcs_la2",
+        "flag": "GEN_WPCSECURITY",
+        "flag_range": [
+          "1994-03",
+          "1995-10"
+        ]
+      },
+      "id": "generation-date-conflict:world-cup-soccer",
+      "reason": "earliest driver.c date 1994-02 (pinmame:wcs_la2) of sets flagged GEN_WPCSECURITY is before the 1994-03 to 1995-10 range gen.h states for that flag and inside the range it states for GEN_WPCDCS; the scope group follows the emulator flag",
+      "refs": [
+        "src/wpc/driver.c:3204",
+        "src/wpc/gen.h:14",
+        "src/wpc/gen.h:15"
+      ],
+      "subject": {
+        "id": "world-cup-soccer",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "generation-differs-within-title",
+      "details": {
+        "flags": [
+          "GEN_WPC95",
+          "GEN_WPC95DCS"
+        ]
+      },
+      "id": "generation-differs-within-title:congo",
+      "reason": "sets of this title link to different generation flags",
+      "refs": [
+        "src/wpc/sims/wpc/prelim/congo.c:320",
+        "src/wpc/sims/wpc/prelim/congo.c:336"
+      ],
+      "subject": {
+        "id": "congo",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "generation-differs-within-title",
+      "details": {
+        "flags": [
+          "GEN_WPCALPHA_1",
+          "GEN_WPCALPHA_2"
+        ]
+      },
+      "id": "generation-differs-within-title:funhouse",
+      "reason": "sets of this title link to different generation flags",
+      "refs": [
+        "src/wpc/sims/wpc/full/fh.c:727",
+        "src/wpc/sims/wpc/full/fh.c:748"
+      ],
+      "subject": {
+        "id": "funhouse",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "pinball-fx"
+      },
+      "id": "label-needs-review:attack-from-mars@1.1-pinball-fx-s1.1",
+      "reason": "image packaged with a digital port; relationship to an operator release not stated",
+      "refs": [
+        "src/wpc/driver.c:3328",
+        "src/wpc/sims/wpc/full/afm.c:347",
+        "src/wpc/sims/wpc/full/afm.c:402"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.1-pinball-fx-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "ultrapin"
+      },
+      "id": "label-needs-review:attack-from-mars@1.1-ultrapin-s1.1",
+      "reason": "image packaged for a multi-game cabinet; relationship to an operator release not stated",
+      "refs": [
+        "src/wpc/driver.c:3327",
+        "src/wpc/sims/wpc/full/afm.c:341",
+        "src/wpc/sims/wpc/full/afm.c:401"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.1-ultrapin-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:attack-from-mars@1.13b-s1.1",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3330",
+        "src/wpc/sims/wpc/full/afm.c:371",
+        "src/wpc/sims/wpc/full/afm.c:399"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.13b-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "third-party-version"
+      },
+      "id": "label-needs-review:cactus-canyon@1.04-test-0.2",
+      "reason": "third-party distributor version",
+      "refs": [
+        "src/wpc/driver.c:3404",
+        "src/wpc/sims/wpc/prelim/cc.c:314",
+        "src/wpc/sims/wpc/prelim/cc.c:330"
+      ],
+      "subject": {
+        "id": "cactus-canyon@1.04-test-0.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:cirqus-voltaire@2.0h-coin-play",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3388",
+        "src/wpc/sims/wpc/prelim/cv.c:293",
+        "src/wpc/sims/wpc/prelim/cv.c:338"
+      ],
+      "subject": {
+        "id": "cirqus-voltaire@2.0h-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:demolition-man@dh-5b-coin-play-led-ghost-fix",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3184",
+        "src/wpc/sims/wpc/full/dm.c:506",
+        "src/wpc/sims/wpc/full/dm.c:533"
+      ],
+      "subject": {
+        "id": "demolition-man@dh-5b-coin-play-led-ghost-fix",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:demolition-man@h-5b-coin-play",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3181",
+        "src/wpc/sims/wpc/full/dm.c:505",
+        "src/wpc/sims/wpc/full/dm.c:532"
+      ],
+      "subject": {
+        "id": "demolition-man@h-5b-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:demolition-man@h-6b-coin-play",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3186",
+        "src/wpc/sims/wpc/full/dm.c:509",
+        "src/wpc/sims/wpc/full/dm.c:536"
+      ],
+      "subject": {
+        "id": "demolition-man@h-6b-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:funhouse@9.06h-coin-play",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:2918",
+        "src/wpc/sims/wpc/full/fh.c:651",
+        "src/wpc/sims/wpc/full/fh.c:696"
+      ],
+      "subject": {
+        "id": "funhouse@9.06h-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "pinball-fx"
+      },
+      "id": "label-needs-review:medieval-madness@1.0-pinball-fx",
+      "reason": "image packaged with a digital port; relationship to an operator release not stated",
+      "refs": [
+        "src/wpc/driver.c:3378",
+        "src/wpc/sims/wpc/full/mm.c:467",
+        "src/wpc/sims/wpc/full/mm.c:482"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.0-pinball-fx",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "ultrapin"
+      },
+      "id": "label-needs-review:medieval-madness@1.0-ultrapin",
+      "reason": "image packaged for a multi-game cabinet; relationship to an operator release not stated",
+      "refs": [
+        "src/wpc/driver.c:3377",
+        "src/wpc/sims/wpc/full/mm.c:466",
+        "src/wpc/sims/wpc/full/mm.c:481"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.0-ultrapin",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:medieval-madness@1.09b",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3380",
+        "src/wpc/sims/wpc/full/mm.c:463",
+        "src/wpc/sims/wpc/full/mm.c:484"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.09b",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:monster-bash@1.06b",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3399",
+        "src/wpc/sims/wpc/prelim/mb.c:268",
+        "src/wpc/sims/wpc/prelim/mb.c:300"
+      ],
+      "subject": {
+        "id": "monster-bash@1.06b",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "pinball-fx"
+      },
+      "id": "label-needs-review:safe-cracker@1.8-pinball-fx-s1.0",
+      "reason": "image packaged with a digital port; relationship to an operator release not stated",
+      "refs": [
+        "src/wpc/driver.c:3345",
+        "src/wpc/sims/wpc/prelim/sc.c:280",
+        "src/wpc/sims/wpc/prelim/sc.c:297"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.8-pinball-fx-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:scared-stiff@d.01r-prototype-coin-play-sound-0.25",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3352",
+        "src/wpc/sims/wpc/full/ss.c:406",
+        "src/wpc/sims/wpc/full/ss.c:422"
+      ],
+      "subject": {
+        "id": "scared-stiff@d.01r-prototype-coin-play-sound-0.25",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "pinball-fx"
+      },
+      "id": "label-needs-review:the-champion-pub@1.6-pinball-fx",
+      "reason": "image packaged with a digital port; relationship to an operator release not stated",
+      "refs": [
+        "src/wpc/driver.c:3395",
+        "src/wpc/sims/wpc/prelim/cp.c:259",
+        "src/wpc/sims/wpc/prelim/cp.c:273"
+      ],
+      "subject": {
+        "id": "the-champion-pub@1.6-pinball-fx",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "pinball-fx"
+      },
+      "id": "label-needs-review:the-party-zone@f-4-pinball-fx",
+      "reason": "image packaged with a digital port; relationship to an operator release not stated",
+      "refs": [
+        "src/wpc/driver.c:2985",
+        "src/wpc/sims/wpc/full/pz.c:539",
+        "src/wpc/sims/wpc/full/pz.c:595"
+      ],
+      "subject": {
+        "id": "the-party-zone@f-4-pinball-fx",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:theatre-of-magic@1.4h-coin-play",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3285",
+        "src/wpc/sims/wpc/full/tom.c:552",
+        "src/wpc/sims/wpc/full/tom.c:577"
+      ],
+      "subject": {
+        "id": "theatre-of-magic@1.4h-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:twilight-zone@9.4ch-coin-play",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3107",
+        "src/wpc/sims/wpc/full/tz.c:444",
+        "src/wpc/sims/wpc/full/tz.c:516"
+      ],
+      "subject": {
+        "id": "twilight-zone@9.4ch-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "label-needs-review",
+      "details": {
+        "trigger": "coin-play-variant"
+      },
+      "id": "label-needs-review:white-water@lh-6-coin-play",
+      "reason": "coin-play variant; base release not stated",
+      "refs": [
+        "src/wpc/driver.c:3071",
+        "src/wpc/sims/wpc/full/ww.c:413",
+        "src/wpc/sims/wpc/full/ww.c:452"
+      ],
+      "subject": {
+        "id": "white-water@lh-6-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "multiple-roots",
+      "id": "multiple-roots:dr-dude",
+      "reason": "title group has more than one parent-less set",
+      "refs": [
+        "src/wpc/sims/wpc/full/dd_wpc.c:417",
+        "src/wpc/sims/wpc/full/dd_wpc.c:418"
+      ],
+      "subject": {
+        "id": "dr-dude",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "parent-outside-catalogue",
+      "details": {
+        "parent": "dd_l2"
+      },
+      "id": "parent-outside-catalogue:dr-dude",
+      "reason": "the root set is a clone of dd_l2, which has no WPC ROM block",
+      "refs": [
+        "src/wpc/sims/wpc/full/dd_wpc.c:418"
+      ],
+      "subject": {
+        "id": "dr-dude",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:attack-from-mars@1.13-s1.1",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3329",
+        "src/wpc/sims/wpc/full/afm.c:365",
+        "src/wpc/sims/wpc/full/afm.c:398"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.13-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:black-rose@p-17-prototype-sp-1",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3023",
+        "src/wpc/sims/wpc/full/br.c:429",
+        "src/wpc/sims/wpc/full/br.c:470"
+      ],
+      "subject": {
+        "id": "black-rose@p-17-prototype-sp-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Competition",
+          "MOD"
+        ]
+      },
+      "id": "release-class-low-confidence:bram-stokers-dracula@l-2c-competition-mod",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3081",
+        "src/wpc/sims/wpc/full/drac.c:489",
+        "src/wpc/sims/wpc/full/drac.c:517"
+      ],
+      "subject": {
+        "id": "bram-stokers-dracula@l-2c-competition-mod",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:bram-stokers-dracula@p-11-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3077",
+        "src/wpc/sims/wpc/full/drac.c:501",
+        "src/wpc/sims/wpc/full/drac.c:519"
+      ],
+      "subject": {
+        "id": "bram-stokers-dracula@p-11-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "patch"
+        ]
+      },
+      "id": "release-class-low-confidence:cactus-canyon@1.3-real-knocker-patch",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3403",
+        "src/wpc/sims/wpc/prelim/cc.c:305",
+        "src/wpc/sims/wpc/prelim/cc.c:329"
+      ],
+      "subject": {
+        "id": "cactus-canyon@1.3-real-knocker-patch",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:cirqus-voltaire@2.0h",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3387",
+        "src/wpc/sims/wpc/prelim/cv.c:285",
+        "src/wpc/sims/wpc/prelim/cv.c:337"
+      ],
+      "subject": {
+        "id": "cirqus-voltaire@2.0h",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:cirqus-voltaire@2.0h-coin-play",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3388",
+        "src/wpc/sims/wpc/prelim/cv.c:293",
+        "src/wpc/sims/wpc/prelim/cv.c:338"
+      ],
+      "subject": {
+        "id": "cirqus-voltaire@2.0h-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Competition",
+          "MOD",
+          "patch"
+        ]
+      },
+      "id": "release-class-low-confidence:creature-from-the-black-lagoon@l-4c-competition-led-ghost-mod",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3054",
+        "src/wpc/sims/wpc/full/cftbl.c:389",
+        "src/wpc/sims/wpc/full/cftbl.c:436"
+      ],
+      "subject": {
+        "id": "creature-from-the-black-lagoon@l-4c-competition-led-ghost-mod",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:creature-from-the-black-lagoon@p-3-prototype-sp-1",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3046",
+        "src/wpc/sims/wpc/full/cftbl.c:425",
+        "src/wpc/sims/wpc/full/cftbl.c:442"
+      ],
+      "subject": {
+        "id": "creature-from-the-black-lagoon@p-3-prototype-sp-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:doctor-who@p-5-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3040",
+        "src/wpc/sims/wpc/prelim/dw.c:326",
+        "src/wpc/sims/wpc/prelim/dw.c:344"
+      ],
+      "subject": {
+        "id": "doctor-who@p-5-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:dr-dude@pa-6-wpc-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:2903",
+        "src/wpc/sims/wpc/full/dd_wpc.c:403",
+        "src/wpc/sims/wpc/full/dd_wpc.c:418"
+      ],
+      "subject": {
+        "id": "dr-dude@pa-6-wpc-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:dr-dude@pa-7-wpc-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:2904",
+        "src/wpc/sims/wpc/full/dd_wpc.c:397",
+        "src/wpc/sims/wpc/full/dd_wpc.c:417"
+      ],
+      "subject": {
+        "id": "dr-dude@pa-7-wpc-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "bugfix",
+          "patch"
+        ]
+      },
+      "id": "release-class-low-confidence:fish-tales@l-5-text-size-patch",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3038",
+        "src/wpc/sims/wpc/full/ft.c:456",
+        "src/wpc/sims/wpc/full/ft.c:492"
+      ],
+      "subject": {
+        "id": "fish-tales@l-5-text-size-patch",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:fish-tales@p-2-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3031",
+        "src/wpc/sims/wpc/full/ft.c:476",
+        "src/wpc/sims/wpc/full/ft.c:497"
+      ],
+      "subject": {
+        "id": "fish-tales@p-2-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:fish-tales@p-4-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3032",
+        "src/wpc/sims/wpc/full/ft.c:480",
+        "src/wpc/sims/wpc/full/ft.c:498"
+      ],
+      "subject": {
+        "id": "fish-tales@p-4-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:funhouse@l-2-prototype-pa-1-system-11-sound",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:2905",
+        "src/wpc/sims/wpc/full/fh.c:663",
+        "src/wpc/sims/wpc/full/fh.c:699"
+      ],
+      "subject": {
+        "id": "funhouse@l-2-prototype-pa-1-system-11-sound",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:hot-shot-basketball@p-8-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/bowlgames.c:547",
+        "src/wpc/bowlgames.c:552",
+        "src/wpc/driver.c:3056"
+      ],
+      "subject": {
+        "id": "hot-shot-basketball@p-8-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:johnny-mnemonic@1.2r",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3307",
+        "src/wpc/sims/wpc/prelim/jm.c:251",
+        "src/wpc/sims/wpc/prelim/jm.c:284"
+      ],
+      "subject": {
+        "id": "johnny-mnemonic@1.2r",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:medieval-madness@1.09",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3379",
+        "src/wpc/sims/wpc/full/mm.c:462",
+        "src/wpc/sims/wpc/full/mm.c:483"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.09",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:medieval-madness@1.09b",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3380",
+        "src/wpc/sims/wpc/full/mm.c:463",
+        "src/wpc/sims/wpc/full/mm.c:484"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.09b",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:medieval-madness@1.09c-profanity",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3381",
+        "src/wpc/sims/wpc/full/mm.c:464",
+        "src/wpc/sims/wpc/full/mm.c:485"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.09c-profanity",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:monster-bash@1.06",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3398",
+        "src/wpc/sims/wpc/prelim/mb.c:259",
+        "src/wpc/sims/wpc/prelim/mb.c:299"
+      ],
+      "subject": {
+        "id": "monster-bash@1.06",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "German"
+        ]
+      },
+      "id": "release-class-low-confidence:nba-fastbreak@2.1-s3.0-english-german",
+      "reason": "release class 'regional' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3371",
+        "src/wpc/sims/wpc/full/nbaf.c:507",
+        "src/wpc/sims/wpc/full/nbaf.c:519"
+      ],
+      "subject": {
+        "id": "nba-fastbreak@2.1-s3.0-english-german",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "German"
+        ]
+      },
+      "id": "release-class-low-confidence:nba-fastbreak@2.2-s3.0-english-german",
+      "reason": "release class 'regional' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3372",
+        "src/wpc/sims/wpc/full/nbaf.c:508",
+        "src/wpc/sims/wpc/full/nbaf.c:520"
+      ],
+      "subject": {
+        "id": "nba-fastbreak@2.2-s3.0-english-german",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "German"
+        ]
+      },
+      "id": "release-class-low-confidence:nba-fastbreak@2.3-s3.0-english-german",
+      "reason": "release class 'regional' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3373",
+        "src/wpc/sims/wpc/full/nbaf.c:509",
+        "src/wpc/sims/wpc/full/nbaf.c:521"
+      ],
+      "subject": {
+        "id": "nba-fastbreak@2.3-s3.0-english-german",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "German"
+        ]
+      },
+      "id": "release-class-low-confidence:nba-fastbreak@3.1-s3.0-english-german",
+      "reason": "release class 'regional' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3374",
+        "src/wpc/sims/wpc/full/nbaf.c:483",
+        "src/wpc/sims/wpc/full/nbaf.c:514"
+      ],
+      "subject": {
+        "id": "nba-fastbreak@3.1-s3.0-english-german",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Competition",
+          "MOD"
+        ]
+      },
+      "id": "release-class-low-confidence:tales-of-the-arabian-nights@1.5c-competition-mod-s1.1",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3350",
+        "src/wpc/sims/wpc/prelim/totan.c:274",
+        "src/wpc/sims/wpc/prelim/totan.c:306"
+      ],
+      "subject": {
+        "id": "tales-of-the-arabian-nights@1.5c-competition-mod-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Fix",
+          "patch"
+        ]
+      },
+      "id": "release-class-low-confidence:terminator-2-judgment-day@l-81-attract-sound-patch",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:2959",
+        "src/wpc/sims/wpc/full/t2.c:540",
+        "src/wpc/sims/wpc/full/t2.c:651"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-81-attract-sound-patch",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Hacked",
+          "patch"
+        ]
+      },
+      "id": "release-class-low-confidence:terminator-2-judgment-day@l-82-attract-score-patch",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:2960",
+        "src/wpc/sims/wpc/full/t2.c:546",
+        "src/wpc/sims/wpc/full/t2.c:652"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-82-attract-score-patch",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:the-addams-family-special-collectors-edition-gold@h-3",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3191",
+        "src/wpc/sims/wpc/full/taf.c:490",
+        "src/wpc/sims/wpc/full/taf.c:559"
+      ],
+      "subject": {
+        "id": "the-addams-family-special-collectors-edition-gold@h-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:the-addams-family@p-2-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:2988",
+        "src/wpc/sims/wpc/full/taf.c:406",
+        "src/wpc/sims/wpc/full/taf.c:532"
+      ],
+      "subject": {
+        "id": "the-addams-family@p-2-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:the-getaway-high-speed-ii@p-7-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3012",
+        "src/wpc/sims/wpc/full/gw.c:506",
+        "src/wpc/sims/wpc/full/gw.c:543"
+      ],
+      "subject": {
+        "id": "the-getaway-high-speed-ii@p-7-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:the-getaway-high-speed-ii@p-b-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3009",
+        "src/wpc/sims/wpc/full/gw.c:495",
+        "src/wpc/sims/wpc/full/gw.c:540"
+      ],
+      "subject": {
+        "id": "the-getaway-high-speed-ii@p-b-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:the-getaway-high-speed-ii@p-c-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3010",
+        "src/wpc/sims/wpc/full/gw.c:499",
+        "src/wpc/sims/wpc/full/gw.c:541"
+      ],
+      "subject": {
+        "id": "the-getaway-high-speed-ii@p-c-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "patch"
+        ]
+      },
+      "id": "release-class-low-confidence:the-machine-bride-of-pinbot@l-8-billionaire-multiplayer-patch",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:2934",
+        "src/wpc/sims/wpc/full/bop.c:472",
+        "src/wpc/sims/wpc/full/bop.c:490"
+      ],
+      "subject": {
+        "id": "the-machine-bride-of-pinbot@l-8-billionaire-multiplayer-patch",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:the-shadow@lh-6",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3265",
+        "src/wpc/sims/wpc/prelim/ts.c:254",
+        "src/wpc/sims/wpc/prelim/ts.c:295"
+      ],
+      "subject": {
+        "id": "the-shadow@lh-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home",
+          "bugfix",
+          "patch"
+        ]
+      },
+      "id": "release-class-low-confidence:the-shadow@lh-6-text-index-patch",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3266",
+        "src/wpc/sims/wpc/prelim/ts.c:255",
+        "src/wpc/sims/wpc/prelim/ts.c:296"
+      ],
+      "subject": {
+        "id": "the-shadow@lh-6-text-index-patch",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:theatre-of-magic@1.4h",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3284",
+        "src/wpc/sims/wpc/full/tom.c:551",
+        "src/wpc/sims/wpc/full/tom.c:576"
+      ],
+      "subject": {
+        "id": "theatre-of-magic@1.4h",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:theatre-of-magic@1.4h-coin-play",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3285",
+        "src/wpc/sims/wpc/full/tom.c:552",
+        "src/wpc/sims/wpc/full/tom.c:577"
+      ],
+      "subject": {
+        "id": "theatre-of-magic@1.4h-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:twilight-zone@9.4ch-coin-play",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3107",
+        "src/wpc/sims/wpc/full/tz.c:444",
+        "src/wpc/sims/wpc/full/tz.c:516"
+      ],
+      "subject": {
+        "id": "twilight-zone@9.4ch-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Home"
+        ]
+      },
+      "id": "release-class-low-confidence:twilight-zone@9.4h",
+      "reason": "release class 'home' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3106",
+        "src/wpc/sims/wpc/full/tz.c:443",
+        "src/wpc/sims/wpc/full/tz.c:515"
+      ],
+      "subject": {
+        "id": "twilight-zone@9.4h",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:twilight-zone@p-3-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3084",
+        "src/wpc/sims/wpc/full/tz.c:487",
+        "src/wpc/sims/wpc/full/tz.c:519"
+      ],
+      "subject": {
+        "id": "twilight-zone@p-3-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Prototype"
+        ]
+      },
+      "id": "release-class-low-confidence:twilight-zone@p-4-prototype",
+      "reason": "release class 'prototype' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3086",
+        "src/wpc/sims/wpc/full/tz.c:498",
+        "src/wpc/sims/wpc/full/tz.c:521"
+      ],
+      "subject": {
+        "id": "twilight-zone@p-4-prototype",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "fix"
+        ]
+      },
+      "id": "release-class-low-confidence:who-dunnit@1.2-elevator-text-fix",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3316",
+        "src/wpc/sims/wpc/prelim/wd.c:309",
+        "src/wpc/sims/wpc/prelim/wd.c:328"
+      ],
+      "subject": {
+        "id": "who-dunnit@1.2-elevator-text-fix",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "German",
+          "fix"
+        ]
+      },
+      "id": "release-class-low-confidence:who-dunnit@1.2-german-sound-elevator-text-fix",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3318",
+        "src/wpc/sims/wpc/prelim/wd.c:312",
+        "src/wpc/sims/wpc/prelim/wd.c:330"
+      ],
+      "subject": {
+        "id": "who-dunnit@1.2-german-sound-elevator-text-fix",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-low-confidence",
+      "details": {
+        "matched": [
+          "Competition",
+          "MOD"
+        ]
+      },
+      "id": "release-class-low-confidence:world-cup-soccer@lx-3c-competition-mod",
+      "reason": "release class 'community-modification' is stated in only one source text",
+      "refs": [
+        "src/wpc/driver.c:3203",
+        "src/wpc/sims/wpc/full/wcs.c:402",
+        "src/wpc/sims/wpc/full/wcs.c:455"
+      ],
+      "subject": {
+        "id": "world-cup-soccer@lx-3c-competition-mod",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:addams-family-values-coin-dropper@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/bowlgames.c:576",
+        "src/wpc/bowlgames.c:624",
+        "src/wpc/driver.c:3141"
+      ],
+      "subject": {
+        "id": "addams-family-values-coin-dropper@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:attack-from-mars@1.0-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3325",
+        "src/wpc/sims/wpc/full/afm.c:353",
+        "src/wpc/sims/wpc/full/afm.c:403"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.0-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:attack-from-mars@1.1-pinball-fx-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3328",
+        "src/wpc/sims/wpc/full/afm.c:347",
+        "src/wpc/sims/wpc/full/afm.c:402"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.1-pinball-fx-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:attack-from-mars@1.1-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3326",
+        "src/wpc/sims/wpc/full/afm.c:335",
+        "src/wpc/sims/wpc/full/afm.c:400"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.1-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:attack-from-mars@1.1-ultrapin-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3327",
+        "src/wpc/sims/wpc/full/afm.c:341",
+        "src/wpc/sims/wpc/full/afm.c:401"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.1-ultrapin-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:attack-from-mars@1.13b-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3330",
+        "src/wpc/sims/wpc/full/afm.c:371",
+        "src/wpc/sims/wpc/full/afm.c:399"
+      ],
+      "subject": {
+        "id": "attack-from-mars@1.13b-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:black-rose@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3025",
+        "src/wpc/sims/wpc/full/br.c:441",
+        "src/wpc/sims/wpc/full/br.c:472"
+      ],
+      "subject": {
+        "id": "black-rose@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:black-rose@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3027",
+        "src/wpc/sims/wpc/full/br.c:453",
+        "src/wpc/sims/wpc/full/br.c:474"
+      ],
+      "subject": {
+        "id": "black-rose@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:black-rose@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3029",
+        "src/wpc/sims/wpc/full/br.c:417",
+        "src/wpc/sims/wpc/full/br.c:468"
+      ],
+      "subject": {
+        "id": "black-rose@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:bram-stokers-dracula@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3079",
+        "src/wpc/sims/wpc/full/drac.c:483",
+        "src/wpc/sims/wpc/full/drac.c:516"
+      ],
+      "subject": {
+        "id": "bram-stokers-dracula@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cactus-canyon@1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3400",
+        "src/wpc/sims/wpc/prelim/cc.c:278",
+        "src/wpc/sims/wpc/prelim/cc.c:328"
+      ],
+      "subject": {
+        "id": "cactus-canyon@1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cactus-canyon@1.04-test-0.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3404",
+        "src/wpc/sims/wpc/prelim/cc.c:314",
+        "src/wpc/sims/wpc/prelim/cc.c:330"
+      ],
+      "subject": {
+        "id": "cactus-canyon@1.04-test-0.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cactus-canyon@1.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3401",
+        "src/wpc/sims/wpc/prelim/cc.c:287",
+        "src/wpc/sims/wpc/prelim/cc.c:327"
+      ],
+      "subject": {
+        "id": "cactus-canyon@1.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cactus-canyon@1.3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3402",
+        "src/wpc/sims/wpc/prelim/cc.c:296",
+        "src/wpc/sims/wpc/prelim/cc.c:326"
+      ],
+      "subject": {
+        "id": "cactus-canyon@1.3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cirqus-voltaire@1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3383",
+        "src/wpc/sims/wpc/prelim/cv.c:309",
+        "src/wpc/sims/wpc/prelim/cv.c:340"
+      ],
+      "subject": {
+        "id": "cirqus-voltaire@1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cirqus-voltaire@1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3384",
+        "src/wpc/sims/wpc/prelim/cv.c:317",
+        "src/wpc/sims/wpc/prelim/cv.c:341"
+      ],
+      "subject": {
+        "id": "cirqus-voltaire@1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cirqus-voltaire@1.3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3385",
+        "src/wpc/sims/wpc/prelim/cv.c:325",
+        "src/wpc/sims/wpc/prelim/cv.c:342"
+      ],
+      "subject": {
+        "id": "cirqus-voltaire@1.3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:cirqus-voltaire@1.4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3386",
+        "src/wpc/sims/wpc/prelim/cv.c:277",
+        "src/wpc/sims/wpc/prelim/cv.c:336"
+      ],
+      "subject": {
+        "id": "cirqus-voltaire@1.4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:congo@1.1-dcs95-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3319",
+        "src/wpc/sims/wpc/prelim/congo.c:274",
+        "src/wpc/sims/wpc/prelim/congo.c:299"
+      ],
+      "subject": {
+        "id": "congo@1.1-dcs95-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:congo@1.3-dcs95-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3320",
+        "src/wpc/sims/wpc/prelim/congo.c:268",
+        "src/wpc/sims/wpc/prelim/congo.c:298"
+      ],
+      "subject": {
+        "id": "congo@1.3-dcs95-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:congo@2.0-dcs95-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3321",
+        "src/wpc/sims/wpc/prelim/congo.c:262",
+        "src/wpc/sims/wpc/prelim/congo.c:296"
+      ],
+      "subject": {
+        "id": "congo@2.0-dcs95-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:congo@2.0-wpc-s-s1.0-kit",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3322",
+        "src/wpc/sims/wpc/prelim/congo.c:283",
+        "src/wpc/sims/wpc/prelim/congo.c:297"
+      ],
+      "subject": {
+        "id": "congo@2.0-wpc-s-s1.0-kit",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:congo@2.1-dcs95-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3323",
+        "src/wpc/sims/wpc/prelim/congo.c:254",
+        "src/wpc/sims/wpc/prelim/congo.c:295"
+      ],
+      "subject": {
+        "id": "congo@2.1-dcs95-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:corvette@2.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3234",
+        "src/wpc/sims/wpc/prelim/corv.c:312",
+        "src/wpc/sims/wpc/prelim/corv.c:405"
+      ],
+      "subject": {
+        "id": "corvette@2.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:corvette@la-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3229",
+        "src/wpc/sims/wpc/prelim/corv.c:339",
+        "src/wpc/sims/wpc/prelim/corv.c:409"
+      ],
+      "subject": {
+        "id": "corvette@la-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:corvette@la-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3232",
+        "src/wpc/sims/wpc/prelim/corv.c:321",
+        "src/wpc/sims/wpc/prelim/corv.c:412"
+      ],
+      "subject": {
+        "id": "corvette@la-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:corvette@lx-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3230",
+        "src/wpc/sims/wpc/prelim/corv.c:348",
+        "src/wpc/sims/wpc/prelim/corv.c:410"
+      ],
+      "subject": {
+        "id": "corvette@lx-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:corvette@lx-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3233",
+        "src/wpc/sims/wpc/prelim/corv.c:330",
+        "src/wpc/sims/wpc/prelim/corv.c:413"
+      ],
+      "subject": {
+        "id": "corvette@lx-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:creature-from-the-black-lagoon@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3047",
+        "src/wpc/sims/wpc/full/cftbl.c:413",
+        "src/wpc/sims/wpc/full/cftbl.c:440"
+      ],
+      "subject": {
+        "id": "creature-from-the-black-lagoon@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:creature-from-the-black-lagoon@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3049",
+        "src/wpc/sims/wpc/full/cftbl.c:401",
+        "src/wpc/sims/wpc/full/cftbl.c:438"
+      ],
+      "subject": {
+        "id": "creature-from-the-black-lagoon@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:creature-from-the-black-lagoon@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3051",
+        "src/wpc/sims/wpc/full/cftbl.c:381",
+        "src/wpc/sims/wpc/full/cftbl.c:434"
+      ],
+      "subject": {
+        "id": "creature-from-the-black-lagoon@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:demolition-man@h-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3180",
+        "src/wpc/sims/wpc/full/dm.c:503",
+        "src/wpc/sims/wpc/full/dm.c:530"
+      ],
+      "subject": {
+        "id": "demolition-man@h-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:demolition-man@h-5b-coin-play",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3181",
+        "src/wpc/sims/wpc/full/dm.c:505",
+        "src/wpc/sims/wpc/full/dm.c:532"
+      ],
+      "subject": {
+        "id": "demolition-man@h-5b-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:demolition-man@h-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3185",
+        "src/wpc/sims/wpc/full/dm.c:508",
+        "src/wpc/sims/wpc/full/dm.c:535"
+      ],
+      "subject": {
+        "id": "demolition-man@h-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:demolition-man@h-6b-coin-play",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3186",
+        "src/wpc/sims/wpc/full/dm.c:509",
+        "src/wpc/sims/wpc/full/dm.c:536"
+      ],
+      "subject": {
+        "id": "demolition-man@h-6b-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:demolition-man@la-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3173",
+        "src/wpc/sims/wpc/full/dm.c:479",
+        "src/wpc/sims/wpc/full/dm.c:526"
+      ],
+      "subject": {
+        "id": "demolition-man@la-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:demolition-man@lx-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3175",
+        "src/wpc/sims/wpc/full/dm.c:496",
+        "src/wpc/sims/wpc/full/dm.c:528"
+      ],
+      "subject": {
+        "id": "demolition-man@lx-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:demolition-man@lx-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3177",
+        "src/wpc/sims/wpc/full/dm.c:498",
+        "src/wpc/sims/wpc/full/dm.c:519"
+      ],
+      "subject": {
+        "id": "demolition-man@lx-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:dirty-harry@lx-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3272",
+        "src/wpc/sims/wpc/prelim/dh.c:250",
+        "src/wpc/sims/wpc/prelim/dh.c:277"
+      ],
+      "subject": {
+        "id": "dirty-harry@lx-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:doctor-who@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3042",
+        "src/wpc/sims/wpc/prelim/dw.c:315",
+        "src/wpc/sims/wpc/prelim/dw.c:342"
+      ],
+      "subject": {
+        "id": "doctor-who@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:doctor-who@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3044",
+        "src/wpc/sims/wpc/prelim/dw.c:304",
+        "src/wpc/sims/wpc/prelim/dw.c:340"
+      ],
+      "subject": {
+        "id": "doctor-who@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:fish-tales@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3034",
+        "src/wpc/sims/wpc/full/ft.c:468",
+        "src/wpc/sims/wpc/full/ft.c:495"
+      ],
+      "subject": {
+        "id": "fish-tales@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:fish-tales@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3035",
+        "src/wpc/sims/wpc/full/ft.c:472",
+        "src/wpc/sims/wpc/full/ft.c:496"
+      ],
+      "subject": {
+        "id": "fish-tales@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:fish-tales@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3036",
+        "src/wpc/sims/wpc/full/ft.c:451",
+        "src/wpc/sims/wpc/full/ft.c:491"
+      ],
+      "subject": {
+        "id": "fish-tales@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:funhouse@9.05h",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2917",
+        "src/wpc/sims/wpc/full/fh.c:650",
+        "src/wpc/sims/wpc/full/fh.c:695"
+      ],
+      "subject": {
+        "id": "funhouse@9.05h",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:funhouse@9.06h-coin-play",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2918",
+        "src/wpc/sims/wpc/full/fh.c:651",
+        "src/wpc/sims/wpc/full/fh.c:696"
+      ],
+      "subject": {
+        "id": "funhouse@9.06h-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:funhouse@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2906",
+        "src/wpc/sims/wpc/full/fh.c:674",
+        "src/wpc/sims/wpc/full/fh.c:700"
+      ],
+      "subject": {
+        "id": "funhouse@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:funhouse@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2907",
+        "src/wpc/sims/wpc/full/fh.c:676",
+        "src/wpc/sims/wpc/full/fh.c:701"
+      ],
+      "subject": {
+        "id": "funhouse@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:funhouse@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2909",
+        "src/wpc/sims/wpc/full/fh.c:679",
+        "src/wpc/sims/wpc/full/fh.c:703"
+      ],
+      "subject": {
+        "id": "funhouse@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:funhouse@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2911",
+        "src/wpc/sims/wpc/full/fh.c:682",
+        "src/wpc/sims/wpc/full/fh.c:705"
+      ],
+      "subject": {
+        "id": "funhouse@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:funhouse@l-9-sl-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2913",
+        "src/wpc/sims/wpc/full/fh.c:640",
+        "src/wpc/sims/wpc/full/fh.c:691"
+      ],
+      "subject": {
+        "id": "funhouse@l-9-sl-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:gilligans-island@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2968",
+        "src/wpc/sims/wpc/full/gi.c:470",
+        "src/wpc/sims/wpc/full/gi.c:483"
+      ],
+      "subject": {
+        "id": "gilligans-island@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:gilligans-island@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2970",
+        "src/wpc/sims/wpc/full/gi.c:472",
+        "src/wpc/sims/wpc/full/gi.c:485"
+      ],
+      "subject": {
+        "id": "gilligans-island@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:gilligans-island@l-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2972",
+        "src/wpc/sims/wpc/full/gi.c:474",
+        "src/wpc/sims/wpc/full/gi.c:487"
+      ],
+      "subject": {
+        "id": "gilligans-island@l-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:gilligans-island@l-8",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2974",
+        "src/wpc/sims/wpc/full/gi.c:476",
+        "src/wpc/sims/wpc/full/gi.c:489"
+      ],
+      "subject": {
+        "id": "gilligans-island@l-8",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:gilligans-island@l-9",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2975",
+        "src/wpc/sims/wpc/full/gi.c:468",
+        "src/wpc/sims/wpc/full/gi.c:481"
+      ],
+      "subject": {
+        "id": "gilligans-island@l-9",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:harley-davidson@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2936",
+        "src/wpc/sims/wpc/full/hd.c:378",
+        "src/wpc/sims/wpc/full/hd.c:406"
+      ],
+      "subject": {
+        "id": "harley-davidson@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:harley-davidson@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2938",
+        "src/wpc/sims/wpc/full/hd.c:368",
+        "src/wpc/sims/wpc/full/hd.c:404"
+      ],
+      "subject": {
+        "id": "harley-davidson@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:harley-davidson@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2940",
+        "src/wpc/sims/wpc/full/hd.c:358",
+        "src/wpc/sims/wpc/full/hd.c:402"
+      ],
+      "subject": {
+        "id": "harley-davidson@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:hurricane@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2945",
+        "src/wpc/sims/wpc/full/hurr.c:327",
+        "src/wpc/sims/wpc/full/hurr.c:353"
+      ],
+      "subject": {
+        "id": "hurricane@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indiana-jones-the-pinball-adventure@hk-1-no-hate-speech",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3127",
+        "src/wpc/sims/wpc/full/ij.c:618",
+        "src/wpc/sims/wpc/full/ij.c:753"
+      ],
+      "subject": {
+        "id": "indiana-jones-the-pinball-adventure@hk-1-no-hate-speech",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indiana-jones-the-pinball-adventure@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3115",
+        "src/wpc/sims/wpc/full/ij.c:718",
+        "src/wpc/sims/wpc/full/ij.c:763"
+      ],
+      "subject": {
+        "id": "indiana-jones-the-pinball-adventure@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indiana-jones-the-pinball-adventure@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3117",
+        "src/wpc/sims/wpc/full/ij.c:698",
+        "src/wpc/sims/wpc/full/ij.c:761"
+      ],
+      "subject": {
+        "id": "indiana-jones-the-pinball-adventure@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indiana-jones-the-pinball-adventure@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3119",
+        "src/wpc/sims/wpc/full/ij.c:678",
+        "src/wpc/sims/wpc/full/ij.c:759"
+      ],
+      "subject": {
+        "id": "indiana-jones-the-pinball-adventure@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indiana-jones-the-pinball-adventure@l-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3121",
+        "src/wpc/sims/wpc/full/ij.c:658",
+        "src/wpc/sims/wpc/full/ij.c:757"
+      ],
+      "subject": {
+        "id": "indiana-jones-the-pinball-adventure@l-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indiana-jones-the-pinball-adventure@l-7",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3123",
+        "src/wpc/sims/wpc/full/ij.c:598",
+        "src/wpc/sims/wpc/full/ij.c:751"
+      ],
+      "subject": {
+        "id": "indiana-jones-the-pinball-adventure@l-7",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indianapolis-500@1.0r",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3300",
+        "src/wpc/sims/wpc/prelim/i500.c:291",
+        "src/wpc/sims/wpc/prelim/i500.c:305"
+      ],
+      "subject": {
+        "id": "indianapolis-500@1.0r",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:indianapolis-500@1.1r",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3298",
+        "src/wpc/sims/wpc/prelim/i500.c:273",
+        "src/wpc/sims/wpc/prelim/i500.c:303"
+      ],
+      "subject": {
+        "id": "indianapolis-500@1.1r",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:jack-bot@1.0r",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3301",
+        "src/wpc/sims/wpc/prelim/jb.c:256",
+        "src/wpc/sims/wpc/prelim/jb.c:299"
+      ],
+      "subject": {
+        "id": "jack-bot@1.0r",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:judge-dredd@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3129",
+        "src/wpc/sims/wpc/full/jd.c:466",
+        "src/wpc/sims/wpc/full/jd.c:483"
+      ],
+      "subject": {
+        "id": "judge-dredd@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:judge-dredd@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3133",
+        "src/wpc/sims/wpc/full/jd.c:471",
+        "src/wpc/sims/wpc/full/jd.c:487"
+      ],
+      "subject": {
+        "id": "judge-dredd@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:judge-dredd@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3135",
+        "src/wpc/sims/wpc/full/jd.c:473",
+        "src/wpc/sims/wpc/full/jd.c:489"
+      ],
+      "subject": {
+        "id": "judge-dredd@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:judge-dredd@l-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3137",
+        "src/wpc/sims/wpc/full/jd.c:475",
+        "src/wpc/sims/wpc/full/jd.c:491"
+      ],
+      "subject": {
+        "id": "judge-dredd@l-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:judge-dredd@l-7",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3139",
+        "src/wpc/sims/wpc/full/jd.c:464",
+        "src/wpc/sims/wpc/full/jd.c:481"
+      ],
+      "subject": {
+        "id": "judge-dredd@l-7",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:junk-yard@1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3362",
+        "src/wpc/sims/wpc/prelim/jy.c:263",
+        "src/wpc/sims/wpc/prelim/jy.c:282"
+      ],
+      "subject": {
+        "id": "junk-yard@1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:junk-yard@1.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3363",
+        "src/wpc/sims/wpc/prelim/jy.c:248",
+        "src/wpc/sims/wpc/prelim/jy.c:280"
+      ],
+      "subject": {
+        "id": "junk-yard@1.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:league-champ@1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/bowlgames.c:677",
+        "src/wpc/bowlgames.c:683",
+        "src/wpc/driver.c:3334"
+      ],
+      "subject": {
+        "id": "league-champ@1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:medieval-madness@1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3376",
+        "src/wpc/sims/wpc/full/mm.c:465",
+        "src/wpc/sims/wpc/full/mm.c:480"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:medieval-madness@1.0-pinball-fx",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3378",
+        "src/wpc/sims/wpc/full/mm.c:467",
+        "src/wpc/sims/wpc/full/mm.c:482"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.0-pinball-fx",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:medieval-madness@1.0-ultrapin",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3377",
+        "src/wpc/sims/wpc/full/mm.c:466",
+        "src/wpc/sims/wpc/full/mm.c:481"
+      ],
+      "subject": {
+        "id": "medieval-madness@1.0-ultrapin",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:monster-bash@1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3397",
+        "src/wpc/sims/wpc/prelim/mb.c:277",
+        "src/wpc/sims/wpc/prelim/mb.c:298"
+      ],
+      "subject": {
+        "id": "monster-bash@1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:monster-bash@1.06b",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3399",
+        "src/wpc/sims/wpc/prelim/mb.c:268",
+        "src/wpc/sims/wpc/prelim/mb.c:300"
+      ],
+      "subject": {
+        "id": "monster-bash@1.06b",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:nba-fastbreak@1.1-s0.4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3367",
+        "src/wpc/sims/wpc/full/nbaf.c:496",
+        "src/wpc/sims/wpc/full/nbaf.c:515"
+      ],
+      "subject": {
+        "id": "nba-fastbreak@1.1-s0.4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:nba-fastbreak@1.1-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3368",
+        "src/wpc/sims/wpc/full/nbaf.c:488",
+        "src/wpc/sims/wpc/full/nbaf.c:516"
+      ],
+      "subject": {
+        "id": "nba-fastbreak@1.1-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:nba-fastbreak@1.15-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3370",
+        "src/wpc/sims/wpc/full/nbaf.c:503",
+        "src/wpc/sims/wpc/full/nbaf.c:518"
+      ],
+      "subject": {
+        "id": "nba-fastbreak@1.15-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:no-fear-dangerous-sports@2.0-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3293",
+        "src/wpc/sims/wpc/prelim/nf.c:285",
+        "src/wpc/sims/wpc/prelim/nf.c:340"
+      ],
+      "subject": {
+        "id": "no-fear-dangerous-sports@2.0-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:no-fear-dangerous-sports@2.2-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3294",
+        "src/wpc/sims/wpc/prelim/nf.c:276",
+        "src/wpc/sims/wpc/prelim/nf.c:339"
+      ],
+      "subject": {
+        "id": "no-fear-dangerous-sports@2.2-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:no-fear-dangerous-sports@2.3-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3295",
+        "src/wpc/sims/wpc/prelim/nf.c:258",
+        "src/wpc/sims/wpc/prelim/nf.c:337"
+      ],
+      "subject": {
+        "id": "no-fear-dangerous-sports@2.3-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:no-good-gofers@1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3390",
+        "src/wpc/sims/wpc/full/ngg.c:575",
+        "src/wpc/sims/wpc/full/ngg.c:599"
+      ],
+      "subject": {
+        "id": "no-good-gofers@1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:no-good-gofers@1.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3391",
+        "src/wpc/sims/wpc/full/ngg.c:567",
+        "src/wpc/sims/wpc/full/ngg.c:600"
+      ],
+      "subject": {
+        "id": "no-good-gofers@1.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:no-good-gofers@1.3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3392",
+        "src/wpc/sims/wpc/full/ngg.c:559",
+        "src/wpc/sims/wpc/full/ngg.c:597"
+      ],
+      "subject": {
+        "id": "no-good-gofers@1.3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:popeye-saves-the-earth@la-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3165",
+        "src/wpc/sims/wpc/prelim/pop.c:273",
+        "src/wpc/sims/wpc/prelim/pop.c:283"
+      ],
+      "subject": {
+        "id": "popeye-saves-the-earth@la-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:popeye-saves-the-earth@lx-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3166",
+        "src/wpc/sims/wpc/prelim/pop.c:272",
+        "src/wpc/sims/wpc/prelim/pop.c:282"
+      ],
+      "subject": {
+        "id": "popeye-saves-the-earth@lx-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:popeye-saves-the-earth@lx-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3167",
+        "src/wpc/sims/wpc/prelim/pop.c:270",
+        "src/wpc/sims/wpc/prelim/pop.c:280"
+      ],
+      "subject": {
+        "id": "popeye-saves-the-earth@lx-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:red-and-teds-road-show@l-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3236",
+        "src/wpc/sims/wpc/full/rs.c:555",
+        "src/wpc/sims/wpc/full/rs.c:629"
+      ],
+      "subject": {
+        "id": "red-and-teds-road-show@l-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:red-and-teds-road-show@la-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3242",
+        "src/wpc/sims/wpc/full/rs.c:583",
+        "src/wpc/sims/wpc/full/rs.c:636"
+      ],
+      "subject": {
+        "id": "red-and-teds-road-show@la-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:red-and-teds-road-show@la-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3246",
+        "src/wpc/sims/wpc/full/rs.c:567",
+        "src/wpc/sims/wpc/full/rs.c:632"
+      ],
+      "subject": {
+        "id": "red-and-teds-road-show@la-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:red-and-teds-road-show@lx-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3238",
+        "src/wpc/sims/wpc/full/rs.c:607",
+        "src/wpc/sims/wpc/full/rs.c:642"
+      ],
+      "subject": {
+        "id": "red-and-teds-road-show@lx-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:red-and-teds-road-show@lx-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3240",
+        "src/wpc/sims/wpc/full/rs.c:599",
+        "src/wpc/sims/wpc/full/rs.c:640"
+      ],
+      "subject": {
+        "id": "red-and-teds-road-show@lx-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:red-and-teds-road-show@lx-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3244",
+        "src/wpc/sims/wpc/full/rs.c:591",
+        "src/wpc/sims/wpc/full/rs.c:638"
+      ],
+      "subject": {
+        "id": "red-and-teds-road-show@lx-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:red-and-teds-road-show@lx-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3248",
+        "src/wpc/sims/wpc/full/rs.c:575",
+        "src/wpc/sims/wpc/full/rs.c:634"
+      ],
+      "subject": {
+        "id": "red-and-teds-road-show@lx-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:rush@1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:105",
+        "src/wpc/wpcgames.c:238",
+        "src/wpc/wpcgames.c:241"
+      ],
+      "subject": {
+        "id": "rush@1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:safe-cracker@1.0-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3337",
+        "src/wpc/sims/wpc/prelim/sc.c:277",
+        "src/wpc/sims/wpc/prelim/sc.c:295"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.0-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:safe-cracker@1.4-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3338",
+        "src/wpc/sims/wpc/prelim/sc.c:276",
+        "src/wpc/sims/wpc/prelim/sc.c:294"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.4-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:safe-cracker@1.7-no-percentaging-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3340",
+        "src/wpc/sims/wpc/prelim/sc.c:275",
+        "src/wpc/sims/wpc/prelim/sc.c:293"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.7-no-percentaging-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:safe-cracker@1.7-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3339",
+        "src/wpc/sims/wpc/prelim/sc.c:274",
+        "src/wpc/sims/wpc/prelim/sc.c:292"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.7-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:safe-cracker@1.8-no-percentaging-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3342",
+        "src/wpc/sims/wpc/prelim/sc.c:269",
+        "src/wpc/sims/wpc/prelim/sc.c:289"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.8-no-percentaging-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:safe-cracker@1.8-pinball-fx-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3345",
+        "src/wpc/sims/wpc/prelim/sc.c:280",
+        "src/wpc/sims/wpc/prelim/sc.c:297"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.8-pinball-fx-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:safe-cracker@1.8-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3341",
+        "src/wpc/sims/wpc/prelim/sc.c:268",
+        "src/wpc/sims/wpc/prelim/sc.c:288"
+      ],
+      "subject": {
+        "id": "safe-cracker@1.8-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:scared-stiff@1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3356",
+        "src/wpc/sims/wpc/full/ss.c:383",
+        "src/wpc/sims/wpc/full/ss.c:418"
+      ],
+      "subject": {
+        "id": "scared-stiff@1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:scared-stiff@1.1-sound-1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3355",
+        "src/wpc/sims/wpc/full/ss.c:389",
+        "src/wpc/sims/wpc/full/ss.c:419"
+      ],
+      "subject": {
+        "id": "scared-stiff@1.1-sound-1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:scared-stiff@1.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3357",
+        "src/wpc/sims/wpc/full/ss.c:378",
+        "src/wpc/sims/wpc/full/ss.c:417"
+      ],
+      "subject": {
+        "id": "scared-stiff@1.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:scared-stiff@1.4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3359",
+        "src/wpc/sims/wpc/full/ss.c:373",
+        "src/wpc/sims/wpc/full/ss.c:416"
+      ],
+      "subject": {
+        "id": "scared-stiff@1.4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:scared-stiff@1.5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3360",
+        "src/wpc/sims/wpc/full/ss.c:368",
+        "src/wpc/sims/wpc/full/ss.c:415"
+      ],
+      "subject": {
+        "id": "scared-stiff@1.5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:slugfest@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/bowlgames.c:490",
+        "src/wpc/bowlgames.c:501",
+        "src/wpc/driver.c:2943"
+      ],
+      "subject": {
+        "id": "slugfest@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:star-trek-the-next-generation@la-7-sound-l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3154",
+        "src/wpc/sims/wpc/full/sttng.c:601",
+        "src/wpc/sims/wpc/full/sttng.c:640"
+      ],
+      "subject": {
+        "id": "star-trek-the-next-generation@la-7-sound-l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:star-trek-the-next-generation@lx-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3147",
+        "src/wpc/sims/wpc/full/sttng.c:629",
+        "src/wpc/sims/wpc/full/sttng.c:651"
+      ],
+      "subject": {
+        "id": "star-trek-the-next-generation@lx-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:star-trek-the-next-generation@lx-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3149",
+        "src/wpc/sims/wpc/full/sttng.c:631",
+        "src/wpc/sims/wpc/full/sttng.c:653"
+      ],
+      "subject": {
+        "id": "star-trek-the-next-generation@lx-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:star-trek-the-next-generation@lx-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3151",
+        "src/wpc/sims/wpc/full/sttng.c:633",
+        "src/wpc/sims/wpc/full/sttng.c:655"
+      ],
+      "subject": {
+        "id": "star-trek-the-next-generation@lx-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:star-trek-the-next-generation@lx-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3152",
+        "src/wpc/sims/wpc/full/sttng.c:634",
+        "src/wpc/sims/wpc/full/sttng.c:656"
+      ],
+      "subject": {
+        "id": "star-trek-the-next-generation@lx-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:star-trek-the-next-generation@lx-7-sound-l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3153",
+        "src/wpc/sims/wpc/full/sttng.c:600",
+        "src/wpc/sims/wpc/full/sttng.c:639"
+      ],
+      "subject": {
+        "id": "star-trek-the-next-generation@lx-7-sound-l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:star-trek-the-next-generation@lx-7-special-sound-l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3157",
+        "src/wpc/sims/wpc/full/sttng.c:604",
+        "src/wpc/sims/wpc/full/sttng.c:643"
+      ],
+      "subject": {
+        "id": "star-trek-the-next-generation@lx-7-special-sound-l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:strike-master@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/bowlgames.c:517",
+        "src/wpc/bowlgames.c:528",
+        "src/wpc/driver.c:2986"
+      ],
+      "subject": {
+        "id": "strike-master@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:tales-of-the-arabian-nights@1.2-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3347",
+        "src/wpc/sims/wpc/prelim/totan.c:288",
+        "src/wpc/sims/wpc/prelim/totan.c:308"
+      ],
+      "subject": {
+        "id": "tales-of-the-arabian-nights@1.2-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:tales-of-the-arabian-nights@1.3-s1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3348",
+        "src/wpc/sims/wpc/prelim/totan.c:281",
+        "src/wpc/sims/wpc/prelim/totan.c:307"
+      ],
+      "subject": {
+        "id": "tales-of-the-arabian-nights@1.3-s1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:tales-of-the-arabian-nights@1.4-s1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3349",
+        "src/wpc/sims/wpc/prelim/totan.c:267",
+        "src/wpc/sims/wpc/prelim/totan.c:305"
+      ],
+      "subject": {
+        "id": "tales-of-the-arabian-nights@1.4-s1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:terminator-2-judgment-day@l-2-l-3-sound",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2949",
+        "src/wpc/sims/wpc/full/t2.c:611",
+        "src/wpc/sims/wpc/full/t2.c:663"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-2-l-3-sound",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:terminator-2-judgment-day@l-2-p-1-sound",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2948",
+        "src/wpc/sims/wpc/full/t2.c:622",
+        "src/wpc/sims/wpc/full/t2.c:665"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-2-p-1-sound",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:terminator-2-judgment-day@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2951",
+        "src/wpc/sims/wpc/full/t2.c:600",
+        "src/wpc/sims/wpc/full/t2.c:661"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:terminator-2-judgment-day@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2953",
+        "src/wpc/sims/wpc/full/t2.c:589",
+        "src/wpc/sims/wpc/full/t2.c:659"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:terminator-2-judgment-day@l-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2955",
+        "src/wpc/sims/wpc/full/t2.c:552",
+        "src/wpc/sims/wpc/full/t2.c:655"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:terminator-2-judgment-day@l-8",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2957",
+        "src/wpc/sims/wpc/full/t2.c:529",
+        "src/wpc/sims/wpc/full/t2.c:649"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@l-8",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:terminator-2-judgment-day@p-2f-profanity",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2963",
+        "src/wpc/sims/wpc/full/t2.c:564",
+        "src/wpc/sims/wpc/full/t2.c:657"
+      ],
+      "subject": {
+        "id": "terminator-2-judgment-day@p-2f-profanity",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family-special-collectors-edition-gold@la-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3196",
+        "src/wpc/sims/wpc/full/taf.c:505",
+        "src/wpc/sims/wpc/full/taf.c:562"
+      ],
+      "subject": {
+        "id": "the-addams-family-special-collectors-edition-gold@la-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family-special-collectors-edition-gold@la-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3199",
+        "src/wpc/sims/wpc/full/taf.c:514",
+        "src/wpc/sims/wpc/full/taf.c:564"
+      ],
+      "subject": {
+        "id": "the-addams-family-special-collectors-edition-gold@la-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family-special-collectors-edition-gold@lx-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3194",
+        "src/wpc/sims/wpc/full/taf.c:481",
+        "src/wpc/sims/wpc/full/taf.c:557"
+      ],
+      "subject": {
+        "id": "the-addams-family-special-collectors-edition-gold@lx-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family@h-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3006",
+        "src/wpc/sims/wpc/full/taf.c:470",
+        "src/wpc/sims/wpc/full/taf.c:551"
+      ],
+      "subject": {
+        "id": "the-addams-family@h-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2990",
+        "src/wpc/sims/wpc/full/taf.c:413",
+        "src/wpc/sims/wpc/full/taf.c:534"
+      ],
+      "subject": {
+        "id": "the-addams-family@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2992",
+        "src/wpc/sims/wpc/full/taf.c:420",
+        "src/wpc/sims/wpc/full/taf.c:536"
+      ],
+      "subject": {
+        "id": "the-addams-family@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2994",
+        "src/wpc/sims/wpc/full/taf.c:427",
+        "src/wpc/sims/wpc/full/taf.c:538"
+      ],
+      "subject": {
+        "id": "the-addams-family@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2996",
+        "src/wpc/sims/wpc/full/taf.c:434",
+        "src/wpc/sims/wpc/full/taf.c:540"
+      ],
+      "subject": {
+        "id": "the-addams-family@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2998",
+        "src/wpc/sims/wpc/full/taf.c:441",
+        "src/wpc/sims/wpc/full/taf.c:529"
+      ],
+      "subject": {
+        "id": "the-addams-family@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-addams-family@l-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3001",
+        "src/wpc/sims/wpc/full/taf.c:452",
+        "src/wpc/sims/wpc/full/taf.c:548"
+      ],
+      "subject": {
+        "id": "the-addams-family@l-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-champion-pub@1.5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3393",
+        "src/wpc/sims/wpc/prelim/cp.c:250",
+        "src/wpc/sims/wpc/prelim/cp.c:272"
+      ],
+      "subject": {
+        "id": "the-champion-pub@1.5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-champion-pub@1.6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3394",
+        "src/wpc/sims/wpc/prelim/cp.c:241",
+        "src/wpc/sims/wpc/prelim/cp.c:271"
+      ],
+      "subject": {
+        "id": "the-champion-pub@1.6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-champion-pub@1.6-pinball-fx",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3395",
+        "src/wpc/sims/wpc/prelim/cp.c:259",
+        "src/wpc/sims/wpc/prelim/cp.c:273"
+      ],
+      "subject": {
+        "id": "the-champion-pub@1.6-pinball-fx",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-flintstones@la-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3223",
+        "src/wpc/sims/wpc/prelim/fs.c:272",
+        "src/wpc/sims/wpc/prelim/fs.c:293"
+      ],
+      "subject": {
+        "id": "the-flintstones@la-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-flintstones@lx-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3216",
+        "src/wpc/sims/wpc/prelim/fs.c:273",
+        "src/wpc/sims/wpc/prelim/fs.c:286"
+      ],
+      "subject": {
+        "id": "the-flintstones@lx-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-flintstones@lx-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3220",
+        "src/wpc/sims/wpc/prelim/fs.c:277",
+        "src/wpc/sims/wpc/prelim/fs.c:288"
+      ],
+      "subject": {
+        "id": "the-flintstones@lx-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-flintstones@lx-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3221",
+        "src/wpc/sims/wpc/prelim/fs.c:278",
+        "src/wpc/sims/wpc/prelim/fs.c:291"
+      ],
+      "subject": {
+        "id": "the-flintstones@lx-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-flintstones@lx-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3224",
+        "src/wpc/sims/wpc/prelim/fs.c:270",
+        "src/wpc/sims/wpc/prelim/fs.c:284"
+      ],
+      "subject": {
+        "id": "the-flintstones@lx-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-flintstones@lx-5-sp-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3218",
+        "src/wpc/sims/wpc/prelim/fs.c:275",
+        "src/wpc/sims/wpc/prelim/fs.c:289"
+      ],
+      "subject": {
+        "id": "the-flintstones@lx-5-sp-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-getaway-high-speed-ii@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3014",
+        "src/wpc/sims/wpc/full/gw.c:513",
+        "src/wpc/sims/wpc/full/gw.c:545"
+      ],
+      "subject": {
+        "id": "the-getaway-high-speed-ii@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-getaway-high-speed-ii@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3016",
+        "src/wpc/sims/wpc/full/gw.c:520",
+        "src/wpc/sims/wpc/full/gw.c:547"
+      ],
+      "subject": {
+        "id": "the-getaway-high-speed-ii@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-getaway-high-speed-ii@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3018",
+        "src/wpc/sims/wpc/full/gw.c:527",
+        "src/wpc/sims/wpc/full/gw.c:549"
+      ],
+      "subject": {
+        "id": "the-getaway-high-speed-ii@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-getaway-high-speed-ii@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3020",
+        "src/wpc/sims/wpc/full/gw.c:485",
+        "src/wpc/sims/wpc/full/gw.c:537"
+      ],
+      "subject": {
+        "id": "the-getaway-high-speed-ii@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-machine-bride-of-pinbot@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2922",
+        "src/wpc/sims/wpc/full/bop.c:482",
+        "src/wpc/sims/wpc/full/bop.c:500"
+      ],
+      "subject": {
+        "id": "the-machine-bride-of-pinbot@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-machine-bride-of-pinbot@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2924",
+        "src/wpc/sims/wpc/full/bop.c:480",
+        "src/wpc/sims/wpc/full/bop.c:498"
+      ],
+      "subject": {
+        "id": "the-machine-bride-of-pinbot@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-machine-bride-of-pinbot@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2926",
+        "src/wpc/sims/wpc/full/bop.c:478",
+        "src/wpc/sims/wpc/full/bop.c:496"
+      ],
+      "subject": {
+        "id": "the-machine-bride-of-pinbot@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-machine-bride-of-pinbot@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2928",
+        "src/wpc/sims/wpc/full/bop.c:476",
+        "src/wpc/sims/wpc/full/bop.c:494"
+      ],
+      "subject": {
+        "id": "the-machine-bride-of-pinbot@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-machine-bride-of-pinbot@l-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2930",
+        "src/wpc/sims/wpc/full/bop.c:474",
+        "src/wpc/sims/wpc/full/bop.c:492"
+      ],
+      "subject": {
+        "id": "the-machine-bride-of-pinbot@l-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-machine-bride-of-pinbot@l-7",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2932",
+        "src/wpc/sims/wpc/full/bop.c:470",
+        "src/wpc/sims/wpc/full/bop.c:488"
+      ],
+      "subject": {
+        "id": "the-machine-bride-of-pinbot@l-7",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-party-zone@f-4-fliptronic",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2983",
+        "src/wpc/sims/wpc/full/pz.c:532",
+        "src/wpc/sims/wpc/full/pz.c:594"
+      ],
+      "subject": {
+        "id": "the-party-zone@f-4-fliptronic",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-party-zone@f-4-pinball-fx",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2985",
+        "src/wpc/sims/wpc/full/pz.c:539",
+        "src/wpc/sims/wpc/full/pz.c:595"
+      ],
+      "subject": {
+        "id": "the-party-zone@f-4-pinball-fx",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-party-zone@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2977",
+        "src/wpc/sims/wpc/full/pz.c:551",
+        "src/wpc/sims/wpc/full/pz.c:597"
+      ],
+      "subject": {
+        "id": "the-party-zone@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-party-zone@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2979",
+        "src/wpc/sims/wpc/full/pz.c:563",
+        "src/wpc/sims/wpc/full/pz.c:599"
+      ],
+      "subject": {
+        "id": "the-party-zone@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-party-zone@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:2981",
+        "src/wpc/sims/wpc/full/pz.c:575",
+        "src/wpc/sims/wpc/full/pz.c:601"
+      ],
+      "subject": {
+        "id": "the-party-zone@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-shadow@la-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3254",
+        "src/wpc/sims/wpc/prelim/ts.c:268",
+        "src/wpc/sims/wpc/prelim/ts.c:309"
+      ],
+      "subject": {
+        "id": "the-shadow@la-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-shadow@la-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3256",
+        "src/wpc/sims/wpc/prelim/ts.c:263",
+        "src/wpc/sims/wpc/prelim/ts.c:306"
+      ],
+      "subject": {
+        "id": "the-shadow@la-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-shadow@la-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3263",
+        "src/wpc/sims/wpc/prelim/ts.c:270",
+        "src/wpc/sims/wpc/prelim/ts.c:298"
+      ],
+      "subject": {
+        "id": "the-shadow@la-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-shadow@lm-6-mild",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3270",
+        "src/wpc/sims/wpc/prelim/ts.c:259",
+        "src/wpc/sims/wpc/prelim/ts.c:302"
+      ],
+      "subject": {
+        "id": "the-shadow@lm-6-mild",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-shadow@lx-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3258",
+        "src/wpc/sims/wpc/prelim/ts.c:265",
+        "src/wpc/sims/wpc/prelim/ts.c:304"
+      ],
+      "subject": {
+        "id": "the-shadow@lx-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:the-shadow@lx-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3261",
+        "src/wpc/sims/wpc/prelim/ts.c:261",
+        "src/wpc/sims/wpc/prelim/ts.c:293"
+      ],
+      "subject": {
+        "id": "the-shadow@lx-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:theatre-of-magic@1.2a",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3279",
+        "src/wpc/sims/wpc/full/tom.c:560",
+        "src/wpc/sims/wpc/full/tom.c:578"
+      ],
+      "subject": {
+        "id": "theatre-of-magic@1.2a",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:theatre-of-magic@1.2x",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3280",
+        "src/wpc/sims/wpc/full/tom.c:561",
+        "src/wpc/sims/wpc/full/tom.c:579"
+      ],
+      "subject": {
+        "id": "theatre-of-magic@1.2x",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:theatre-of-magic@1.3x",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3282",
+        "src/wpc/sims/wpc/full/tom.c:553",
+        "src/wpc/sims/wpc/full/tom.c:571"
+      ],
+      "subject": {
+        "id": "theatre-of-magic@1.3x",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:ticket-tac-toe@1.0",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3335",
+        "src/wpc/wpcgames.c:38",
+        "src/wpc/wpcgames.c:43"
+      ],
+      "subject": {
+        "id": "ticket-tac-toe@1.0",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@9.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3104",
+        "src/wpc/sims/wpc/full/tz.c:441",
+        "src/wpc/sims/wpc/full/tz.c:513"
+      ],
+      "subject": {
+        "id": "twilight-zone@9.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@h-7",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3099",
+        "src/wpc/sims/wpc/full/tz.c:454",
+        "src/wpc/sims/wpc/full/tz.c:534"
+      ],
+      "subject": {
+        "id": "twilight-zone@h-7",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@h-8",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3101",
+        "src/wpc/sims/wpc/full/tz.c:456",
+        "src/wpc/sims/wpc/full/tz.c:536"
+      ],
+      "subject": {
+        "id": "twilight-zone@h-8",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@l-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3088",
+        "src/wpc/sims/wpc/full/tz.c:465",
+        "src/wpc/sims/wpc/full/tz.c:523"
+      ],
+      "subject": {
+        "id": "twilight-zone@l-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3090",
+        "src/wpc/sims/wpc/full/tz.c:445",
+        "src/wpc/sims/wpc/full/tz.c:525"
+      ],
+      "subject": {
+        "id": "twilight-zone@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3092",
+        "src/wpc/sims/wpc/full/tz.c:447",
+        "src/wpc/sims/wpc/full/tz.c:529"
+      ],
+      "subject": {
+        "id": "twilight-zone@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3096",
+        "src/wpc/sims/wpc/full/tz.c:449",
+        "src/wpc/sims/wpc/full/tz.c:531"
+      ],
+      "subject": {
+        "id": "twilight-zone@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:twilight-zone@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3098",
+        "src/wpc/sims/wpc/full/tz.c:451",
+        "src/wpc/sims/wpc/full/tz.c:533"
+      ],
+      "subject": {
+        "id": "twilight-zone@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:white-water@l-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3061",
+        "src/wpc/sims/wpc/full/ww.c:418",
+        "src/wpc/sims/wpc/full/ww.c:458"
+      ],
+      "subject": {
+        "id": "white-water@l-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:white-water@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3063",
+        "src/wpc/sims/wpc/full/ww.c:416",
+        "src/wpc/sims/wpc/full/ww.c:456"
+      ],
+      "subject": {
+        "id": "white-water@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:white-water@l-4",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3065",
+        "src/wpc/sims/wpc/full/ww.c:414",
+        "src/wpc/sims/wpc/full/ww.c:454"
+      ],
+      "subject": {
+        "id": "white-water@l-4",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:white-water@l-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3067",
+        "src/wpc/sims/wpc/full/ww.c:409",
+        "src/wpc/sims/wpc/full/ww.c:449"
+      ],
+      "subject": {
+        "id": "white-water@l-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:white-water@lh-5",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3069",
+        "src/wpc/sims/wpc/full/ww.c:411",
+        "src/wpc/sims/wpc/full/ww.c:453"
+      ],
+      "subject": {
+        "id": "white-water@lh-5",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:white-water@lh-6",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3070",
+        "src/wpc/sims/wpc/full/ww.c:412",
+        "src/wpc/sims/wpc/full/ww.c:451"
+      ],
+      "subject": {
+        "id": "white-water@lh-6",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:white-water@lh-6-coin-play",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3071",
+        "src/wpc/sims/wpc/full/ww.c:413",
+        "src/wpc/sims/wpc/full/ww.c:452"
+      ],
+      "subject": {
+        "id": "white-water@lh-6-coin-play",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:who-dunnit@1.0r",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3311",
+        "src/wpc/sims/wpc/prelim/wd.c:314",
+        "src/wpc/sims/wpc/prelim/wd.c:332"
+      ],
+      "subject": {
+        "id": "who-dunnit@1.0r",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:who-dunnit@1.1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3314",
+        "src/wpc/sims/wpc/prelim/wd.c:315",
+        "src/wpc/sims/wpc/prelim/wd.c:331"
+      ],
+      "subject": {
+        "id": "who-dunnit@1.1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:who-dunnit@1.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3315",
+        "src/wpc/sims/wpc/prelim/wd.c:306",
+        "src/wpc/sims/wpc/prelim/wd.c:327"
+      ],
+      "subject": {
+        "id": "who-dunnit@1.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:world-cup-soccer@la-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3206",
+        "src/wpc/sims/wpc/full/wcs.c:418",
+        "src/wpc/sims/wpc/full/wcs.c:458"
+      ],
+      "subject": {
+        "id": "world-cup-soccer@la-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:world-cup-soccer@la-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3204",
+        "src/wpc/sims/wpc/full/wcs.c:410",
+        "src/wpc/sims/wpc/full/wcs.c:456"
+      ],
+      "subject": {
+        "id": "world-cup-soccer@la-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:world-cup-soccer@lx-1",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3205",
+        "src/wpc/sims/wpc/full/wcs.c:414",
+        "src/wpc/sims/wpc/full/wcs.c:457"
+      ],
+      "subject": {
+        "id": "world-cup-soccer@lx-1",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:world-cup-soccer@lx-2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3201",
+        "src/wpc/sims/wpc/full/wcs.c:398",
+        "src/wpc/sims/wpc/full/wcs.c:454"
+      ],
+      "subject": {
+        "id": "world-cup-soccer@lx-2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:wpc-test-fixture-alphanumeric@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3406",
+        "src/wpc/wpcgames.c:215",
+        "src/wpc/wpcgames.c:217"
+      ],
+      "subject": {
+        "id": "wpc-test-fixture-alphanumeric@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:wpc-test-fixture-dmd@l-3",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3407",
+        "src/wpc/wpcgames.c:149",
+        "src/wpc/wpcgames.c:151"
+      ],
+      "subject": {
+        "id": "wpc-test-fixture-dmd@l-3",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:wpc-test-fixture-security@1.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3408",
+        "src/wpc/wpcgames.c:170",
+        "src/wpc/wpcgames.c:174"
+      ],
+      "subject": {
+        "id": "wpc-test-fixture-security@1.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "release-class-unknown",
+      "id": "release-class-unknown:wpc-test-fixture-wpc-95@1.2",
+      "reason": "no documented rule assigns a release class from the long name or driver comment",
+      "refs": [
+        "src/wpc/driver.c:3409",
+        "src/wpc/wpcgames.c:193",
+        "src/wpc/wpcgames.c:197"
+      ],
+      "subject": {
+        "id": "wpc-test-fixture-wpc-95@1.2",
+        "kind": "revision"
+      }
+    },
+    {
+      "category": "title-scope-review",
+      "details": {
+        "rules": [
+          "community-or-homebrew-title",
+          "year-unknown"
+        ]
+      },
+      "id": "title-scope-review:rush",
+      "reason": "title manufacturer is not an official WPC manufacturer (Astill Entertainment); root set year is '20??'",
+      "refs": [
+        "src/wpc/wpcgames.c:238",
+        "src/wpc/wpcgames.c:241"
+      ],
+      "subject": {
+        "id": "rush",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "title-scope-review",
+      "details": {
+        "rules": [
+          "possible-non-pinball"
+        ]
+      },
+      "id": "title-scope-review:ticket-tac-toe",
+      "reason": "title name contains 'Ticket'; no source text states the machine type",
+      "refs": [
+        "src/wpc/wpcgames.c:38",
+        "src/wpc/wpcgames.c:43"
+      ],
+      "subject": {
+        "id": "ticket-tac-toe",
+        "kind": "title"
+      }
+    },
+    {
+      "category": "year-unknown",
+      "id": "year-unknown:pinmame:rush_10",
+      "reason": "year field is not a four-digit year ('20??')",
+      "refs": [
+        "src/wpc/wpcgames.c:241"
+      ],
+      "subject": {
+        "id": "pinmame:rush_10",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "year-unknown",
+      "id": "year-unknown:pinmame:tz_f19",
+      "reason": "year field is not a four-digit year ('20??')",
+      "refs": [
+        "src/wpc/sims/wpc/full/tz.c:540"
+      ],
+      "subject": {
+        "id": "pinmame:tz_f19",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "year-unknown",
+      "id": "year-unknown:pinmame:tz_f50",
+      "reason": "year field is not a four-digit year ('20??')",
+      "refs": [
+        "src/wpc/sims/wpc/full/tz.c:541"
+      ],
+      "subject": {
+        "id": "pinmame:tz_f50",
+        "kind": "romset"
+      }
+    },
+    {
+      "category": "year-unknown",
+      "id": "year-unknown:pinmame:tz_f86",
+      "reason": "year field is not a four-digit year ('20??')",
+      "refs": [
+        "src/wpc/sims/wpc/full/tz.c:542"
+      ],
+      "subject": {
+        "id": "pinmame:tz_f86",
+        "kind": "romset"
+      }
+    }
+  ],
+  "kind": "review-queue",
+  "schema": "wpc-catalogue/0.1",
+  "snapshot_label": "pinmame-3c645a7"
+}

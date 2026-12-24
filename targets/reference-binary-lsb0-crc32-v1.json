@@ -1,0 +1,115 @@
+{
+  "algorithm": "AND all 512 field bytes with the 512 mask bytes; zlib.crc32 of the 512 selected bytes (omitted bits zeroed); format as 8 lowercase hex digits",
+  "bit_order": "lsb0",
+  "bytes_per_row": 16,
+  "checksum": "crc32",
+  "compatibility_claims": {
+    "colorprism": "none",
+    "other_devices": "none",
+    "pin2dmd": "none"
+  },
+  "examples": [
+    {
+      "first_byte": "0x81",
+      "key": "f688171d",
+      "mask_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "rest": "511 zero bytes"
+    },
+    {
+      "first_byte": "0xff",
+      "key": "f688171d",
+      "mask_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "rest": "511 zero bytes"
+    },
+    {
+      "first_byte": "0x01",
+      "key": "a2d8ae50",
+      "mask_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "rest": "511 zero bytes"
+    },
+    {
+      "first_byte": "0x80",
+      "key": "e6facc35",
+      "mask_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "rest": "511 zero bytes"
+    },
+    {
+      "first_byte": "0x00",
+      "key": "b2aa7578",
+      "mask_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "rest": "511 zero bytes"
+    }
+  ],
+  "height": 32,
+  "id": "reference-binary-lsb0-crc32-v1",
+  "key_format": "8 lowercase hex digits",
+  "keys_namespace": "Keys are only meaningful together with this target ID. The matcher compares a key it computes under a record's target only with that record's keys; it cannot tell from the record alone whether those keys were computed under that target (a record retargeted without re-deriving its keys is not detected by validation).",
+  "layout": "128x32 field as 512 bytes, 16 bytes per row; pixel (x, y) is bit x % 8 of byte 16 * y + x // 8",
+  "planes": [
+    "binary"
+  ],
+  "priority_models": [
+    "bank-order-first-match"
+  ],
+  "priority_note": "No device priority behaviour is described. bank-order-first-match is an explicit lab assumption the matcher applies only when asked.",
+  "purpose": "Shared, executable reference for implementers (BRIEF section 5). Used for synthetic tests and lab replay.",
+  "schema": "wpc-target/0.1",
+  "status": "invented-reference",
+  "synthetic_only": false,
+  "width": 128
+}

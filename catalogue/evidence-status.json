@@ -1,0 +1,179 @@
+{
+  "as_of": "2026-12-23",
+  "identified_local_sets": [
+    "pinmame:br_l1",
+    "pinmame:br_l3",
+    "pinmame:br_l4",
+    "pinmame:cftbl_l2",
+    "pinmame:cftbl_l3",
+    "pinmame:cftbl_l4",
+    "pinmame:drac_l1",
+    "pinmame:dw_l1",
+    "pinmame:dw_l2",
+    "pinmame:ft_l3",
+    "pinmame:ft_l4",
+    "pinmame:ft_l5",
+    "pinmame:gw_l1",
+    "pinmame:gw_l2",
+    "pinmame:gw_l3",
+    "pinmame:gw_l5",
+    "pinmame:hurr_l2",
+    "pinmame:lc_11",
+    "pinmame:pz_f4",
+    "pinmame:pz_l1",
+    "pinmame:pz_l2",
+    "pinmame:pz_l3",
+    "pinmame:strik_l4",
+    "pinmame:taf_h4",
+    "pinmame:taf_l1",
+    "pinmame:taf_l2",
+    "pinmame:taf_l3",
+    "pinmame:taf_l4",
+    "pinmame:taf_l5",
+    "pinmame:taf_l6",
+    "pinmame:tafg_h3",
+    "pinmame:tafg_la2",
+    "pinmame:tafg_la3",
+    "pinmame:tafg_lx3",
+    "pinmame:tz_92",
+    "pinmame:tz_94h",
+    "pinmame:tz_h7",
+    "pinmame:tz_h8",
+    "pinmame:tz_l1",
+    "pinmame:tz_l2",
+    "pinmame:tz_l3",
+    "pinmame:tz_l4",
+    "pinmame:tz_l5",
+    "pinmame:ww_l2",
+    "pinmame:ww_l3",
+    "pinmame:ww_l4",
+    "pinmame:ww_l5",
+    "pinmame:ww_lh5",
+    "pinmame:ww_lh6"
+  ],
+  "kind": "evidence-status",
+  "note": "ROM sets tz_92 and tz_94h were identified by the size and checksums of their program chips. Revisions 9.2 and 9.4H were captured in 84 new emulated runs of known configuration, recorded 2026-12-22 with this project's capture build, all accepted by the integrity checks (decision D-020), and earlier in imported previous-lab emulated runs (development data only, decision D-005). The other 47 ROM sets that the mask maps cover (decision D-033) were identified the same way. One revision each of eight other Fliptronics titles was captured in 16 emulated development runs recorded 2026-12-22 for the timebase tolerance (decisions D-027, D-028, D-029), with a second revision of The Getaway in 2 more (decision D-030), all accepted by the integrity checks; no scene is defined for those titles. The defined scenes are draft pilot definitions; none is labelled and no recipe is verified",
+  "recipes_verified": [],
+  "revisions_captured": [
+    "black-rose@l-4",
+    "bram-stokers-dracula@l-1",
+    "creature-from-the-black-lagoon@l-4",
+    "doctor-who@l-2",
+    "fish-tales@l-5",
+    "the-addams-family@l-5",
+    "the-getaway-high-speed-ii@l-2",
+    "the-getaway-high-speed-ii@l-5",
+    "twilight-zone@9.2",
+    "twilight-zone@9.4h",
+    "white-water@lh-6"
+  ],
+  "scenes_defined": [
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.attract.high-scores"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.attract.last-scores"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.attract.other"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.award.extra-ball"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.bonus.count"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.boot"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.credits.display"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.game-over"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.initials.entry"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.match"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.score.live"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.service.menu"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.tilt"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.transition.ball-start"
+    },
+    {
+      "revision_ids": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.4h"
+      ],
+      "scene_id": "twilight-zone.transition.game-start"
+    }
+  ],
+  "scenes_labelled": [],
+  "schema": "wpc-evidence-status/0.1"
+}

@@ -1,0 +1,72 @@
+{
+  "algorithm": "Convert the field to this layout, AND with the mask packed in this layout, zlib.crc32 of the 512 selected bytes, 8 lowercase hex digits",
+  "bit_order": "msb0",
+  "bytes_per_row": 16,
+  "checksum": "crc32",
+  "compatibility_claims": {
+    "colorprism": "none",
+    "other_devices": "none",
+    "pin2dmd": "none"
+  },
+  "examples": [
+    {
+      "key": "e6facc35",
+      "lit_pixels": [
+        [
+          0,
+          0
+        ]
+      ],
+      "mask_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "key": "a2d8ae50",
+      "lit_pixels": [
+        [
+          7,
+          0
+        ]
+      ],
+      "mask_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ]
+    }
+  ],
+  "height": 32,
+  "id": "reference-binary-msb0-crc32-v1",
+  "key_format": "8 lowercase hex digits",
+  "keys_namespace": "Keys are only meaningful together with this target ID. The matcher compares a key it computes under a record's target only with that record's keys; it cannot tell from the record alone whether those keys were computed under that target (a record retargeted without re-deriving its keys is not detected by validation).",
+  "layout": "128x32 field as 512 bytes, 16 bytes per row; pixel (x, y) is bit 7 - x % 8 of byte 16 * y + x // 8",
+  "planes": [
+    "binary"
+  ],
+  "priority_models": [
+    "bank-order-first-match"
+  ],
+  "priority_note": "No device priority behaviour is described. bank-order-first-match is an explicit lab assumption the matcher applies only when asked.",
+  "purpose": "Synthetic bit-order variant for tests: shows that keys differ between bit orders for content asymmetric within a byte, and that a key string alone does not say which target produced it. Never use for real recommendations.",
+  "schema": "wpc-target/0.1",
+  "status": "invented-synthetic-only",
+  "synthetic_only": true,
+  "width": 128
+}

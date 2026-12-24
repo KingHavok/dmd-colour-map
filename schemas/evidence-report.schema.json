@@ -1,0 +1,132 @@
+{
+  "$defs": {
+    "ratio": {
+      "properties": {
+        "denominator": {
+          "type": "integer"
+        },
+        "numerator": {
+          "type": "integer"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "unavailable"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "denominator",
+        "numerator",
+        "status",
+        "value"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "wpc-evidence-report-0.1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Versioned, redacted evidence report (wpcmask.evidence). Contains identities, integrity status, options, per-capture metrics with numerators and denominators, an aggregate and limitations. Never contains display content, paths or ROM data. Dates are explicit, never read from a clock.",
+  "properties": {
+    "aggregate": {
+      "type": "object"
+    },
+    "date": {
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "type": "string"
+    },
+    "inputs": {
+      "properties": {
+        "identities": {
+          "description": "pseudonymous (default; required for public reports): capture IDs are report-local pseudonyms and no source digest is included. content-bound: private working reports only.",
+          "enum": [
+            "content-bound",
+            "pseudonymous"
+          ]
+        }
+      },
+      "required": [
+        "bank",
+        "captures",
+        "labels"
+      ],
+      "type": "object"
+    },
+    "kind": {
+      "enum": [
+        "emulated",
+        "physical",
+        "synthetic"
+      ]
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "options": {
+      "type": "object"
+    },
+    "report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "report_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "results": {
+      "items": {
+        "properties": {
+          "precision": {
+            "$ref": "#/$defs/ratio"
+          },
+          "timely_recall": {
+            "$ref": "#/$defs/ratio"
+          }
+        },
+        "required": [
+          "capture_id",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "schema": {
+      "const": "wpc-evidence-report/0.1"
+    },
+    "tool": {
+      "required": [
+        "name",
+        "version"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "aggregate",
+    "date",
+    "inputs",
+    "kind",
+    "limitations",
+    "options",
+    "report_id",
+    "report_version",
+    "results",
+    "schema",
+    "tool"
+  ],
+  "title": "wpc-evidence-report/0.1",
+  "type": "object"
+}

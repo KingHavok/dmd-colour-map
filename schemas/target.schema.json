@@ -1,0 +1,106 @@
+{
+  "$id": "wpc-target-0.1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "description": "Documents a registered target (targets/<id>.json). The registry in wpcmask.targets is authoritative.",
+  "properties": {
+    "algorithm": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "bit_order": {
+      "enum": [
+        "lsb0",
+        "msb0"
+      ]
+    },
+    "bytes_per_row": {
+      "type": "integer"
+    },
+    "checksum": {
+      "const": "crc32"
+    },
+    "compatibility_claims": {
+      "additionalProperties": {
+        "const": "none"
+      },
+      "type": "object"
+    },
+    "examples": {
+      "items": {
+        "required": [
+          "key",
+          "mask_spans"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "key_format": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "layout": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "planes": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "priority_models": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema": {
+      "const": "wpc-target/0.1"
+    },
+    "status": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "synthetic_only": {
+      "type": "boolean"
+    },
+    "width": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "algorithm",
+    "bit_order",
+    "bytes_per_row",
+    "checksum",
+    "compatibility_claims",
+    "examples",
+    "height",
+    "id",
+    "key_format",
+    "layout",
+    "planes",
+    "priority_models",
+    "schema",
+    "status",
+    "synthetic_only",
+    "width"
+  ],
+  "title": "wpc-target/0.1 target description",
+  "type": "object"
+}

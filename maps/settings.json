@@ -1,0 +1,167 @@
+{
+ "common": {"not_screens": [0, 170, 255], "nobody": [0, 170, 255], "late": [5], "sequences": [4]},
+ "games": {
+  "black-rose": {
+   "title": "Black Rose",
+   "versions": [
+    {"set": "br_l1", "revision": "L-1", "revision_id": "black-rose@l-1", "screen_number_at": "0x482"},
+    {"set": "br_l3", "revision": "L-3", "revision_id": "black-rose@l-3", "screen_number_at": "0x48d"},
+    {"set": "br_l4", "revision": "L-4", "revision_id": "black-rose@l-4", "screen_number_at": "0x48d"}
+   ],
+   "alike": [[1, 2, 3], [12, 23]],
+   "play_only": [87],
+   "weights": {"2": 3, "3": 3}
+  },
+  "bram-stokers-dracula": {
+   "title": "Bram Stoker's Dracula",
+   "versions": [
+    {"set": "drac_l1", "revision": "L-1", "revision_id": "bram-stokers-dracula@l-1", "screen_number_at": "0x42d"}
+   ],
+   "alike": [[2, 3], [23, 28], [44, 131], [45, 132], [113, 138]],
+   "apart": [[[29], [23, 28]]],
+   "weights": {"2": 3, "3": 3},
+   "sequences": [4, 36, 133],
+   "not_screens": [0, 1, 31, 170, 255],
+   "nobody": [0, 1, 170, 255],
+   "split": {"number": 31, "routine_address_at": ["0xcd0", "0xcd1"], "scenes": {"103:201": 100, "106:116": 101, "71:38": 102, "79:93": 103, "68:152": 104, "102:154": 105, "99:12": 106, "116:194": 107, "95:253": 108, "67:111": 109, "99:254": 110, "81:201": 111, "77:214": 112, "85:137": 113, "86:237": 114, "94:48": 115, "76:183": 116, "92:63": 117, "110:195": 118, "91:70": 119, "99:172": 120, "69:135": 121, "112:152": 122, "113:112": 123, "75:102": 124, "108:195": 125, "114:239": 126, "88:251": 127, "69:56": 128, "85:31": 129, "88:177": 130, "88:109": 131, "88:49": 132, "74:205": 133, "77:107": 134, "115:223": 135, "87:217": 136, "108:56": 137, "86:27": 138, "83:38": 139}}
+  },
+  "creature-from-the-black-lagoon": {
+   "title": "Creature from the Black Lagoon",
+   "versions": [
+    {"set": "cftbl_l2", "revision": "L-2", "revision_id": "creature-from-the-black-lagoon@l-2", "screen_number_at": "0x48d"},
+    {"set": "cftbl_l3", "revision": "L-3", "revision_id": "creature-from-the-black-lagoon@l-3", "screen_number_at": "0x48d"},
+    {"set": "cftbl_l4", "revision": "L-4", "revision_id": "creature-from-the-black-lagoon@l-4", "screen_number_at": "0x48d"}
+   ],
+   "alike": [[1, 2, 3], [84, 85]],
+   "weights": {"2": 3, "3": 3},
+   "sequences": [4, 6]
+  },
+  "doctor-who": {
+   "title": "Doctor Who",
+   "versions": [
+    {"set": "dw_l1", "revision": "L-1", "revision_id": "doctor-who@l-1", "screen_number_at": "0x42d"},
+    {"set": "dw_l2", "revision": "L-2", "revision_id": "doctor-who@l-2", "screen_number_at": "0x42d"}
+   ],
+   "not_screens": [0, 1, 170, 255],
+   "nobody": [0, 1, 170, 255],
+   "alike": [[32, 42], [23, 28, 29], [38, 39], [47, 48]],
+   "play_only": [41],
+   "weights": {"31": 10, "32": 3, "41": 3, "42": 3},
+   "sequences": [4, 49]
+  },
+  "fish-tales": {
+   "title": "Fish Tales",
+   "versions": [
+    {"set": "ft_l3", "revision": "L-3", "revision_id": "fish-tales@l-3", "screen_number_at": "0x422"},
+    {"set": "ft_l4", "revision": "L-4", "revision_id": "fish-tales@l-4", "screen_number_at": "0x422"},
+    {"set": "ft_l5", "revision": "L-5", "revision_id": "fish-tales@l-5", "screen_number_at": "0x42d"}
+   ],
+   "alike": [[2, 3], [12, 23], [59, 60], [40, 41]],
+   "play_only": [1, 28, 58],
+   "weights": {"2": 3, "3": 3}
+  },
+  "hurricane": {
+   "title": "Hurricane",
+   "versions": [
+    {"set": "hurr_l2", "revision": "L-2", "revision_id": "hurricane@l-2", "screen_number_at": "0x422"}
+   ],
+   "not_screens": [0, 60, 170, 255],
+   "pages": [{"number": 100, "keep": [13, 4, 117, 13], "lit": "7D62D5F9"}],
+   "alike": [[1, 2, 3, 70], [12, 23]],
+   "weights": {"2": 3, "3": 3}
+  },
+  "league-champ": {
+   "title": "League Champ",
+   "versions": [
+    {"set": "lc_11", "revision": "1.1", "revision_id": "league-champ@1.1", "screen_number_at": "0x441"}
+   ],
+   "alike": [[1, 2, 3, 11], [12, 23], [36, 49]],
+   "weights": {"2": 3, "3": 3}
+  },
+  "strike-master": {
+   "title": "Strike Master Shuffle Alley",
+   "versions": [
+    {"set": "strik_l4", "revision": "L-4", "revision_id": "strike-master@l-4", "screen_number_at": "0x492"}
+   ],
+   "alike": [[1, 2, 3, 11], [12, 23], [36, 49]],
+   "weights": {"2": 3, "3": 3}
+  },
+  "the-addams-family": {
+   "title": "The Addams Family",
+   "versions": [
+    {"set": "taf_l1", "revision": "L-1", "revision_id": "the-addams-family@l-1", "screen_number_at": "0x482"},
+    {"set": "taf_l2", "revision": "L-2", "revision_id": "the-addams-family@l-2", "screen_number_at": "0x482"},
+    {"set": "taf_l3", "revision": "L-3", "revision_id": "the-addams-family@l-3", "screen_number_at": "0x482"},
+    {"set": "taf_l4", "revision": "L-4", "revision_id": "the-addams-family@l-4", "screen_number_at": "0x482"},
+    {"set": "taf_l5", "revision": "L-5", "revision_id": "the-addams-family@l-5", "screen_number_at": "0x48d"},
+    {"set": "taf_l6", "revision": "L-6", "revision_id": "the-addams-family@l-6", "screen_number_at": "0x48d"},
+    {"set": "taf_h4", "revision": "H-4", "revision_id": "the-addams-family@h-4", "screen_number_at": "0x490"},
+    {"set": "tafg_h3", "revision": "Gold H-3", "revision_id": "the-addams-family-special-collectors-edition-gold@h-3", "screen_number_at": "0x430"},
+    {"set": "tafg_la2", "revision": "Gold LA-2", "revision_id": "the-addams-family-special-collectors-edition-gold@la-2", "screen_number_at": "0x490"},
+    {"set": "tafg_la3", "revision": "Gold LA-3", "revision_id": "the-addams-family-special-collectors-edition-gold@la-3", "screen_number_at": "0x490"},
+    {"set": "tafg_lx3", "revision": "Gold LX-3", "revision_id": "the-addams-family-special-collectors-edition-gold@lx-3", "screen_number_at": "0x490"}
+   ],
+   "alike": [[1, 2, 3], [18, 104], [12, 23], [38, 52], [74, 96], [78, 79]],
+   "weights": {"2": 3, "3": 3}
+  },
+  "the-getaway-high-speed-ii": {
+   "title": "The Getaway: High Speed II",
+   "versions": [
+    {"set": "gw_l1", "revision": "L-1", "revision_id": "the-getaway-high-speed-ii@l-1", "screen_number_at": "0x482"},
+    {"set": "gw_l2", "revision": "L-2", "revision_id": "the-getaway-high-speed-ii@l-2", "screen_number_at": "0x482"},
+    {"set": "gw_l3", "revision": "L-3", "revision_id": "the-getaway-high-speed-ii@l-3", "screen_number_at": "0x48d"},
+    {"set": "gw_l5", "revision": "L-5", "revision_id": "the-getaway-high-speed-ii@l-5", "screen_number_at": "0x48d"}
+   ],
+   "alike": [[2, 3], [44, 87], [28, 91], [67, 96], [89, 90]],
+   "weights": {"2": 3, "3": 3}
+  },
+  "the-party-zone": {
+   "title": "The Party Zone",
+   "versions": [
+    {"set": "pz_f4", "revision": "F-4", "revision_id": "the-party-zone@f-4-fliptronic", "screen_number_at": "0x482"},
+    {"set": "pz_l1", "revision": "L-1", "revision_id": "the-party-zone@l-1", "screen_number_at": "0x481"},
+    {"set": "pz_l2", "revision": "L-2", "revision_id": "the-party-zone@l-2", "screen_number_at": "0x481"},
+    {"set": "pz_l3", "revision": "L-3", "revision_id": "the-party-zone@l-3", "screen_number_at": "0x481"}
+   ],
+   "pages": [{"number": 100, "keep": [5, 4, 81, 7], "lit": "3517980D"}, {"number": 101, "keep": [10, 3, 28, 28], "lit": "26BA146F"},
+             {"number": 101, "keep": [10, 3, 28, 28], "lit": "C8A603BE"}, {"number": 102, "keep": [103, 0, 115, 16], "lit": "AE4092DB"}],
+   "alike": [[1, 2, 3], [14, 15], [50, 67], [57, 58]],
+   "apart": [[[32], [33]]],
+   "weights": {"2": 3, "3": 3}
+  },
+  "twilight-zone": {
+   "title": "Twilight Zone",
+   "versions": [
+    {"set": "tz_l1", "revision": "L-1", "revision_id": "twilight-zone@l-1", "screen_number_at": "0x48d"},
+    {"set": "tz_l2", "revision": "L-2", "revision_id": "twilight-zone@l-2", "screen_number_at": "0x48d"},
+    {"set": "tz_l3", "revision": "L-3", "revision_id": "twilight-zone@l-3", "screen_number_at": "0x48d"},
+    {"set": "tz_l4", "revision": "L-4", "revision_id": "twilight-zone@l-4", "screen_number_at": "0x490"},
+    {"set": "tz_l5", "revision": "L-5", "revision_id": "twilight-zone@l-5", "screen_number_at": "0x490"},
+    {"set": "tz_h7", "revision": "H-7", "revision_id": "twilight-zone@h-7", "screen_number_at": "0x433"},
+    {"set": "tz_h8", "revision": "H-8", "revision_id": "twilight-zone@h-8", "screen_number_at": "0x433"},
+    {"set": "tz_92", "revision": "9.2", "revision_id": "twilight-zone@9.2", "screen_number_at": "0x433"},
+    {"set": "tz_94h", "revision": "9.4H", "revision_id": "twilight-zone@9.4h", "screen_number_at": "0x436", "numbers": [[1, 39, 1], [40, 43, 41], [44, 134, 46]]}
+   ],
+   "not_screens": [0, 105, 170, 255],
+   "nobody": [0, 105, 170, 255],
+   "alike": [[1, 2, 3, 126], [12, 23], [43, 123], [30, 44, 128], [31, 119], [16, 101], [49, 125], [122, 124], [33, 100]],
+   "weights": {"2": 3, "3": 3}
+  },
+  "white-water": {
+   "title": "White Water",
+   "versions": [
+    {"set": "ww_l2", "revision": "L-2", "revision_id": "white-water@l-2", "screen_number_at": "0x48d"},
+    {"set": "ww_l3", "revision": "L-3", "revision_id": "white-water@l-3", "screen_number_at": "0x48d"},
+    {"set": "ww_l4", "revision": "L-4", "revision_id": "white-water@l-4", "screen_number_at": "0x48d"},
+    {"set": "ww_l5", "revision": "L-5", "revision_id": "white-water@l-5", "screen_number_at": "0x48d"},
+    {"set": "ww_lh5", "revision": "LH-5", "revision_id": "white-water@lh-5", "screen_number_at": "0x433"},
+    {"set": "ww_lh6", "revision": "LH-6", "revision_id": "white-water@lh-6", "screen_number_at": "0x433"}
+   ],
+   "alike": [[1, 2, 3], [12, 23], [66, 81]],
+   "leftovers": [69],
+   "play_only": [80],
+   "sequences": [4, 11],
+   "weights": {"2": 3, "3": 3}
+  }
+ }
+}

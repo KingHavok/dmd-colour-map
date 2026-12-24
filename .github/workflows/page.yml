@@ -1,0 +1,40 @@
+# Puts the browsable page online with GitHub Pages: only site/index.html, whenever it changes on main.
+name: page
+on:
+  push:
+    branches: [main]
+    paths: [site/index.html, .github/workflows/page.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  pack:
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: mkdir _page && cp site/index.html _page/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _page
+  publish:        # a job of its own: "Re-run failed jobs" then repeats only this, without a second upload
+    needs: pack
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.again.outputs.page_url || steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploy.outcome == 'failure'      # GitHub can take a while to list a new upload
+        run: sleep 60
+      - id: again
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5

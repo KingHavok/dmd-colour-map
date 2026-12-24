@@ -1,0 +1,338 @@
+{
+  "catalogue_date": "2026-12-21",
+  "items": [
+    {
+      "facts": {
+        "column": 1,
+        "macro": "WPC_ROMSTART"
+      },
+      "kind": "template-placeholder",
+      "reason": "template placeholder without arguments",
+      "ref": "src/wpc/sims/template/psst.c:376"
+    },
+    {
+      "facts": {
+        "column": 1,
+        "macro": "WPC_ROMSTART"
+      },
+      "kind": "template-placeholder",
+      "reason": "template placeholder without arguments",
+      "ref": "src/wpc/sims/template/pstm.c:426"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "9cb6f4b3",
+          "name": "creat_l5c.rom",
+          "sha1": "310b125935694d9c5ef040340e1608006e27a214",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "cftbl_l5c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/cftbl.c:387"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "20fc538f",
+          "name": "Creature From The Black Lagoon U6 game ROM rev L-4 patch 8c6a.rom",
+          "sha1": "688f6663c985b02550df0c06ccd4b6f1ec32a38a",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "cftbl_l4c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/cftbl.c:388"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "d05d3bd6",
+          "name": "dman_lx4c.rom",
+          "sha1": "eb99dfbc43e299b7ecfe3208905c70d89886be55",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "dm_lx4c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/dm.c:500"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "b4df0ac3",
+          "name": "Demolition Man U6 game ROM rev LX-4 patch c53f.rom",
+          "sha1": "5f8498b066d02fbd64a01ae3da352f976b67059a",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "dm_lx4c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/dm.c:501"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "de77e678",
+          "name": "dman_h5c.rom",
+          "sha1": "886da8b79baff2403fb66c2e5b4278fbc39d634e",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "dm_h5c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/dm.c:507"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "57de32fd",
+          "name": "dman_h6c.rom",
+          "sha1": "b3ec3b3b2e1136989d92347a22ba38a44bf29e24",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "dm_h6c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/dm.c:510"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "0f0361c3",
+          "name": "DM_V7VULG.BIN",
+          "sha1": "01c76542bd09e89457ea93f444495b4e2b58aa75",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "dm_h7"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/dm.c:512"
+    },
+    {
+      "facts": {
+        "column": 10,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "ad0352de",
+          "name": "jd_l1d.u6",
+          "sha1": "b099437d0c91094e0d259af02f470cce3e866b9d",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "jd_l1d"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/jd.c:469"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "0a560e79",
+          "name": "Road Show U6 game ROM rev 7.0.rom",
+          "sha1": "c718a3842d5b33504b9703b0f37caa1022240fbb",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "rs_70"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/rs.c:563"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "22880bf0",
+          "name": "trek_RC1_828A.rom",
+          "sha1": "40e5aa3846240b7c4a7fe78ad57059207d91421c",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "sttng_x8"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/sttng.c:609"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "2c924647",
+          "name": "The Addams Family U6 game ROM rev L-5 patch a656.rom",
+          "sha1": "b2bf0bb713df210186fd8e547ce3eb8cfa9f6a51",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "taf_l5c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/taf.c:447"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "92c6abbc",
+          "name": "cpu-u6i3bs.rom",
+          "sha1": "55c0c4ede80da0b7085947085c9356b0c0c6c584",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "tafg_i3bs"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/taf.c:499"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "90b29266",
+          "name": "Theatre Of Magic U6 game ROM rev 20.rom",
+          "sha1": "8bc03f4412f2986fc0816f25f40ac9b16200de07",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "tom_20"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/tom.c:555"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "a651b709",
+          "name": "Theatre Of Magic U6 game ROM rev 13x patch 34ee.rom",
+          "sha1": "8c7501fc72f0780a7673d545b7e9221e731b21cd",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "tom_13c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/tom.c:557"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "3e870f40",
+          "name": "Theatre Of Magic U6 game ROM rev 13x patch 5bc8.rom",
+          "sha1": "d2aece3d12d4aed63599f92395296f675bc7ee53",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "tom_13c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/tom.c:558"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "fd029a7d",
+          "name": "tom1_5c.rom",
+          "sha1": "52c74a1977b45915d82bb42d3788daad1e382adc",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "tom_15c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/full/tom.c:559"
+    },
+    {
+      "facts": {
+        "column": 3,
+        "macro": "WPC_ROMSTART",
+        "program_chip": {
+          "crc32": "8c02d599",
+          "name": "jy_g11.1_2c",
+          "sha1": "c09b7d9a9964aac016e2956ba86a9c7659732fb5",
+          "size": 524288,
+          "status": "good"
+        },
+        "set": "jy_12c"
+      },
+      "kind": "commented-out-rom-definition",
+      "reason": "ROM definition exists only inside a comment",
+      "ref": "src/wpc/sims/wpc/prelim/jy.c:255"
+    },
+    {
+      "facts": {
+        "column": 9,
+        "macro": "WPC_ROMSTART"
+      },
+      "kind": "macro-definition",
+      "reason": "occurrence is inside the #define of WPC_ROMSTART",
+      "ref": "src/wpc/wpc.h:102"
+    },
+    {
+      "facts": {
+        "column": 9,
+        "macro": "WPC_ROMSTARTNV"
+      },
+      "kind": "macro-definition",
+      "reason": "occurrence is inside the #define of WPC_ROMSTARTNV",
+      "ref": "src/wpc/wpc.h:110"
+    }
+  ],
+  "kind": "exceptions",
+  "romstart_occurrences": {
+    "catalogued": 495,
+    "exceptions": 21,
+    "total": 516
+  },
+  "schema": "wpc-catalogue/0.1",
+  "snapshot_label": "pinmame-3c645a7"
+}

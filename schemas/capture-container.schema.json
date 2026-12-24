@@ -1,0 +1,247 @@
+{
+  "$defs": {
+    "end": {
+      "additionalProperties": false,
+      "properties": {
+        "frames": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "gaps": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "header_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "type": {
+          "const": "end"
+        }
+      },
+      "required": [
+        "frames",
+        "gaps",
+        "header_sha256",
+        "sha256",
+        "type"
+      ],
+      "type": "object"
+    },
+    "frame": {
+      "additionalProperties": false,
+      "properties": {
+        "planes": {
+          "additionalProperties": {
+            "pattern": "^[0-9a-f]{1024}$",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "minProperties": 1,
+          "type": "object"
+        },
+        "seq": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "t": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "type": {
+          "const": "frame"
+        }
+      },
+      "required": [
+        "planes",
+        "seq",
+        "t",
+        "type"
+      ],
+      "type": "object"
+    },
+    "gap": {
+      "additionalProperties": false,
+      "properties": {
+        "reason": {
+          "type": "string"
+        },
+        "type": {
+          "const": "gap"
+        }
+      },
+      "required": [
+        "reason",
+        "type"
+      ],
+      "type": "object"
+    },
+    "header": {
+      "additionalProperties": false,
+      "properties": {
+        "capture_id": {
+          "description": "Adapters use a content-bound ID: 'sha256:' + SHA-256 of the source file. A capture_id of that form must equal 'sha256:' + source.sha256 (checked by wpcmask.capture.container.read).",
+          "minLength": 1,
+          "type": "string"
+        },
+        "conditions": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "type": "object"
+        },
+        "conversions": {
+          "items": {
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "height": {
+          "const": 32
+        },
+        "plane_encoding": {
+          "const": "hex-lsb0-rows16"
+        },
+        "planes": {
+          "items": {
+            "properties": {
+              "description": {
+                "type": "string"
+              },
+              "id": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "provenance": {
+          "description": "kind is the evidence kind (decision D-005). Adapters set the format default 'emulated' with kind_basis 'format-default'. declared_outside_capture lists keys declared on the command line. source_integrity (written on conversion from an adapter) records what the source reader excluded; its windows_not_in_frames are reported again as incomplete windows by the reader.",
+          "properties": {
+            "declared_outside_capture": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "kind": {
+              "enum": [
+                "emulated",
+                "physical",
+                "synthetic"
+              ]
+            },
+            "kind_basis": {
+              "type": "string"
+            },
+            "source_integrity": {
+              "type": "object"
+            }
+          },
+          "type": "object"
+        },
+        "repeats_preserved": {
+          "type": "boolean"
+        },
+        "representation": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "revision_id": {
+          "description": "A catalogue revision ID (catalogue schema $defs/revision_id, including the optional ~<set> suffix) or a lowercase synthetic ID",
+          "minLength": 1,
+          "pattern": "^([a-z0-9]+(-[a-z0-9]+)*@[a-z0-9]+([.-][a-z0-9]+)*(~[a-z0-9_]+)?|[a-z0-9][a-z0-9._-]*)$",
+          "type": "string"
+        },
+        "romset_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema": {
+          "const": "wpc-capture/0.1"
+        },
+        "source": {
+          "type": "object"
+        },
+        "timebase": {
+          "properties": {
+            "note": {
+              "type": "string"
+            },
+            "unit": {
+              "enum": [
+                "ms",
+                "none",
+                "ns",
+                "opaque-tick",
+                "us"
+              ]
+            }
+          },
+          "required": [
+            "unit"
+          ],
+          "type": "object"
+        },
+        "title_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "type": {
+          "const": "header"
+        },
+        "width": {
+          "const": 128
+        }
+      },
+      "required": [
+        "capture_id",
+        "conversions",
+        "height",
+        "plane_encoding",
+        "planes",
+        "provenance",
+        "repeats_preserved",
+        "representation",
+        "schema",
+        "source",
+        "timebase",
+        "type",
+        "width"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "wpc-capture-0.1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Each line of a wpc-capture/0.1 JSONL file validates against exactly one of header, frame, gap or end. File-level rules (header first, end marker last, increasing seq, non-decreasing t, digest over frame and gap lines, frame and gap counts) are enforced by wpcmask.capture.container.read. Header types (including identity strings, conditions, source, provenance and conversions) are checked by the reader as fatal 'bad-header'.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/header"
+    },
+    {
+      "$ref": "#/$defs/frame"
+    },
+    {
+      "$ref": "#/$defs/gap"
+    },
+    {
+      "$ref": "#/$defs/end"
+    }
+  ],
+  "title": "wpc-capture/0.1 line"
+}

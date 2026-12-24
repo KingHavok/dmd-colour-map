@@ -1,0 +1,2255 @@
+{
+  "catalogue_date": "2026-12-21",
+  "counts": {
+    "exceptions": 21,
+    "program_images": 483,
+    "review_queue": 315,
+    "revisions": 495,
+    "romsets": 495,
+    "romstart_occurrences": {
+      "catalogued": 495,
+      "exceptions": 21,
+      "total": 516
+    },
+    "titles": 61
+  },
+  "extraction_command": "python3 -m wpcmask inventory build --source-root <PINMAME_SNAPSHOT> --out <CATALOGUE_DIR> --catalogue-date 2026-12-21 --snapshot-label pinmame-3c645a7 --source-repo https://github.com/vpinball/pinmame --source-commit 3c645a73e4747703af85516939927577fa52d113 --evidence-status <EVIDENCE_STATUS_JSON> --manual-revisions <MANUAL_REVISIONS_JSON>",
+  "files": [
+    {
+      "path": "src/wpc/allied.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "0002012125d7fd19cf2f52ced5feaa6fe1039a6b86de5a2e476213f79a4d4c79"
+    },
+    {
+      "path": "src/wpc/altsound/CMakeLists.txt",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "80c99dd611cdc243230d69908c3465210b83a4907b8f4c4cb9de285394d54a91"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_csv_parser.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "230c226071e62266bc61ccd381de5ccf0b8053c8b2f90c16cbfab20c3203906a"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_csv_parser.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a84900460f94f2d332bd63da23ed91328ff98fdbc9d0a79856a552f65c0df059"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_data.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "dffa56d833f979a1948e096a39babd6386cbe1b9cc8d2e40eebf88f6e3f5c606"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_data.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "cebc0fd2734178ea806d7a5d155e2dfbb12266dd2dcd8795ae4de23c0ca2c6e7"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_file_parser.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4fcd3713b79f18b1eaee761b932382c54d2e6337e9cc1c2f3b6085c71877a8be"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_file_parser.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e7098cb0e3e0dba4e8681261028bf0656666cb62e9def50498e0365af32544e0"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_ini_processor.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "60e0770a285fc58912b5690d8d249a86b31984419e16939de77b917367d22054"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_ini_processor.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "df0d961b3271f76c196f4a44be902d8e9411079829630d368ae3118bc6bec2cb"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_logger.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "32785ea6465e0f0525e957fdafc35785f630160200c183a2699c9d088cac9dd4"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_logger.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a54b2b6dffd2c25b737a72bf841c156e688b60ab9be6ba6526133585dd14fb0f"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_processor.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "ac7048e8f29d0da1236c9f4d927c82b88ac7e6529089c3f224a747c332952586"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_processor.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "59231a83f5ab0543742c84e1b7fa37bebfa06d70f8d4332f450ae3b702e69ed8"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_processor_base.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "41c2ecdb2177e57db7c56fe9cfe0b48e8cdfcdc375a393e009a18e5081b178df"
+    },
+    {
+      "path": "src/wpc/altsound/altsound_processor_base.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "b51fdc4d1a072da68466e510028da548c7893415e312e5c22914650a4bd57360"
+    },
+    {
+      "path": "src/wpc/altsound/cmake/helper_fns.cmake",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "226e53fa1f442f4162e7d3b4fe4022b444cb091a2d8360b5ce691e4f7ac84272"
+    },
+    {
+      "path": "src/wpc/altsound/gsound_csv_parser.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8076c49a8f2efa9a416bd5d51e1229e1274cda5f464bbdb0a966b167ab071872"
+    },
+    {
+      "path": "src/wpc/altsound/gsound_csv_parser.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "15025cbe2e742598bcd6556718b82c5f136de83f873aa9ad27b99547d8d2a384"
+    },
+    {
+      "path": "src/wpc/altsound/gsound_processor.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1bf3a575d32d72f8db29656c05c1c0f9124be3f60711e5b6679fdb9da5d74db0"
+    },
+    {
+      "path": "src/wpc/altsound/gsound_processor.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4823e15c205cbcbd02f6063254a0fa47628cefa2672e923d307559b92cd5cafe"
+    },
+    {
+      "path": "src/wpc/altsound/inipp.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f8d34e624d3e5ddc600646414280f8750ae991c577536857ec4d8ce5792527a7"
+    },
+    {
+      "path": "src/wpc/altsound/main.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e36c6acc83730a4d5751fb6182eab75097024594702541d0bafe7385b37216ce"
+    },
+    {
+      "path": "src/wpc/altsound/miniaudio_bass_compat.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8729f7e4fc88d987a88f237288605db314ec7c24cafb9610f18f049f0d42f141"
+    },
+    {
+      "path": "src/wpc/altsound/miniaudio_bass_compat.hpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "0e66a9550aa63e7a0a03a3a399611fcd5b95c09498f64693129dddf6873afd40"
+    },
+    {
+      "path": "src/wpc/altsound/miniaudio_private.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5de14e075e0948f8485009fdaa8ebba9e88155e1be3f3374bca38bb68de05741"
+    },
+    {
+      "path": "src/wpc/altsound/miniaudio_private.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "d28ba3a8d1b0ebe2d303838a66883c81e06f18a7f87ef42635cabd33511eb2b1"
+    },
+    {
+      "path": "src/wpc/altsound/snd_alt.cpp",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "58894c7a0f7bcc02eeff388b5fbde44157738450eaec56eeb0169a7fac89ce72"
+    },
+    {
+      "path": "src/wpc/altsound/snd_alt.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a94fe2c934c4cae2bca4e9396af00135ebce769347495078a45c7545f1f0f844"
+    },
+    {
+      "path": "src/wpc/alvg.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "960dc906ec0e0deb5325b5ad6bf4b9f02d9ebf4efc6b0395dd73d0832b64c374"
+    },
+    {
+      "path": "src/wpc/alvg.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a7843991f3b9eeb547f8f538b9c6e3798b5fa84fb52bc445c4b5f120afd1b885"
+    },
+    {
+      "path": "src/wpc/alvgdmd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f0f9cbe55a10fa8e3c4124556f2a61344baf0603dea8dbf5d520de3633261f8e"
+    },
+    {
+      "path": "src/wpc/alvgdmd.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "05952a8dd412d6562ae11c1e0861a00bdff21eca161627432cd8a253cec9fb64"
+    },
+    {
+      "path": "src/wpc/alvggames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3e8b6f6efe724b85b12143fda2b1b1be5d82eb7698d61c2b957c70b8de553aa8"
+    },
+    {
+      "path": "src/wpc/alvgs.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "43bdbbb514943b685ee07d52ed2f771a3b6877941da07416813a02d9c69c52f7"
+    },
+    {
+      "path": "src/wpc/alvgs.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5e72c975ec71be8f0d7b788266d5a5ef555cbb7f2d65d21a2d68b155e21a293f"
+    },
+    {
+      "path": "src/wpc/atari.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "6a59803b7027e815983a5191f35b6f0b891452cc9d92a30c069e63e0b0151fe3"
+    },
+    {
+      "path": "src/wpc/atari.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f53f1f901ed98b3e0f2e643730b4df58e8b55045f759b1c7eb3a95bd08dbc9c9"
+    },
+    {
+      "path": "src/wpc/atarigames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8d0fb32a8e62c75907e4166caf832e2dd358d495c6808a04e76ba2ca890ec7e8"
+    },
+    {
+      "path": "src/wpc/atarisnd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "9aec20fe02a654c5b245261a539d34ac8c327058565d1c2b25eaf62ad04a1638"
+    },
+    {
+      "path": "src/wpc/barni.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "68867fff08d620c91afe422495ebc1a4363ed408f146f520d89b7ebba8d074e6"
+    },
+    {
+      "path": "src/wpc/bingo.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3b5f99a394f412cc27fdd42d4e4f1594919f2fb24e139c4fc1fb704246a47cee"
+    },
+    {
+      "path": "src/wpc/boomerang.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "2d384c524d21cddd7c2f244551914a34ef48c68c189960851b4a3f1a363054e3"
+    },
+    {
+      "path": "src/wpc/bowarrow.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "86871f16491909847f466c60b4212aed4bb459d73f32a9d6901074f7a9464b4c"
+    },
+    {
+      "path": "src/wpc/bowlgames.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "ca2339f2806c95061b22a5be44314ded4874f78f54e9e129064c0f851d17ef9f"
+    },
+    {
+      "path": "src/wpc/bulb.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "82b16aa7b42cdb59a91c565e1ffd5d230ff415e4588bf68a071036291fd642fb"
+    },
+    {
+      "path": "src/wpc/bulb.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1f59501bb0df30688e651b74693eb8d49abefbd74efa965203f8ad945c3f4699"
+    },
+    {
+      "path": "src/wpc/by35.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "03214bce89680bb7377593e3cf71a873f33452b01ca6a9b299ea17745520fbf2"
+    },
+    {
+      "path": "src/wpc/by35.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "aa6cfe3df9d7e51bc4087c634e0ebaaed1f15cf3ccfc018aa2e46ae370aeef5a"
+    },
+    {
+      "path": "src/wpc/by35games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "fa8fb36ed3ba5c2ce0008d2f841fce27ae3fa5042294357da8e4d6a36034fcc2"
+    },
+    {
+      "path": "src/wpc/by35snd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "864793d2b6e7a276285b74f3d093afc3131aa164257e7f9c2c1cc4aa8092974e"
+    },
+    {
+      "path": "src/wpc/by35snd.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "3a629730f5db280a6fe90e818153ac182da076ecc973ad016a9549e2c1ca2024"
+    },
+    {
+      "path": "src/wpc/by6803.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4a52ac0cfb47177d5bd590c0a239a20a46adcc8a0f89e00477daf0e7ce79d42f"
+    },
+    {
+      "path": "src/wpc/by6803.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e0d4cc1a4a1afb2cbe6bcafc46dbfe63d79bf9f42d150ffc5ace001b6ec665e7"
+    },
+    {
+      "path": "src/wpc/by6803games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "74b7836ad21a0eba6664bc8447c66647d33a2547b9b679b6dfdfa9a69b115d82"
+    },
+    {
+      "path": "src/wpc/by68701.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "78221b10d8211f19302f58b4353eb151d54a37caf7eac659a957622c9fa54ff3"
+    },
+    {
+      "path": "src/wpc/byvidgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f2dffa77a4cc15c7afe44e683bf06fb2eb2a8b6a7e922866184ea491a70f8728"
+    },
+    {
+      "path": "src/wpc/byvidpin.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "957b4424d9abd76c1f4bac60dda62b0fafb711289405990a3eaccafb9ee502cf"
+    },
+    {
+      "path": "src/wpc/byvidpin.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "cc9d800eb3b9a5d1a3d3b2975e47c116a5ad91864046060ead4521f168246964"
+    },
+    {
+      "path": "src/wpc/capcom.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3213d95be91095a3d9384cb4f3def4e5f3185c38646e552cbd828123bed0b850"
+    },
+    {
+      "path": "src/wpc/capcom.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "92db7cb362d0d02b0291c69ed4907740c6cf0fc103fae052cda48a56d795316d"
+    },
+    {
+      "path": "src/wpc/capcoms.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "32b5d8f55c9d32375443d92220922c45cb7ef028e079ce1ec7caa2fbc9dc7c75"
+    },
+    {
+      "path": "src/wpc/capcoms.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "fe870bbc3fed6fce84ced556c5782b78fe80506a0ff3289333d64f94ca315a47"
+    },
+    {
+      "path": "src/wpc/capgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "6e92e47681df4ed634f65dc71f7b453f1dabe501c49c56864dd6a216242606dc"
+    },
+    {
+      "path": "src/wpc/core.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "fdc62e0700eb1e45818e8ca5e5941baf20152b6edd15831c950d163bc68f094a"
+    },
+    {
+      "path": "src/wpc/core.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "098d69c347884366e2a7c71ac8cb2ad390a77bebe2988bb9cee1f472e9566319"
+    },
+    {
+      "path": "src/wpc/dedmd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "65654713ae4bb67ab75b38bdafcd5f3b666a00b76ae2e25f751823c37a607363"
+    },
+    {
+      "path": "src/wpc/dedmd.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "9387049afdcbda1d75e57ff433d9898c49d21c8a3ad7a58d30d59422a16696e6"
+    },
+    {
+      "path": "src/wpc/degames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "223623584396cc530c8baef577772d4b96d39784aa2624f04746871c8f89f5d8"
+    },
+    {
+      "path": "src/wpc/desound.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "cdc5815a81f7f7995dfaf59bf5e79f3bbd4df243d00aba705c97f612ca8b3b78"
+    },
+    {
+      "path": "src/wpc/desound.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "ccfa2a75d3e73e68b2cc574c429fee935ed7cb62d78106cbe75787b6710c6a3a"
+    },
+    {
+      "path": "src/wpc/driver.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "0b285342561d2f57623fa83d0174cb401dfef4368eae5a7db585c7494225bc39"
+    },
+    {
+      "path": "src/wpc/efo.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5e327739868c85a3caff591cec689902154bcbf8a58918d88a6c0e8139b076b1"
+    },
+    {
+      "path": "src/wpc/efosnd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "dd7d434e1663e161197e1f0476c3234d7ae168c7e2d3c3ac46247ac1ea52b03a"
+    },
+    {
+      "path": "src/wpc/flicker.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "db80638f43e1c98a72ada339ff131211eca464ac1480b0865ce469f0c28763c8"
+    },
+    {
+      "path": "src/wpc/gen.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "77deabc0f1ff902381e31d6d60d23b6585a27631848a1d13e64111b7205d7562"
+    },
+    {
+      "path": "src/wpc/gp.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "45d2bef7f3364b5c900f0019609bbce84fc14701e48433ca49ebf3ba0859b96c"
+    },
+    {
+      "path": "src/wpc/gp.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "423ca8a4ab5ecfb725d90160efa0050cf3a2bf12d96f2541f48a27337afcc1bd"
+    },
+    {
+      "path": "src/wpc/gpgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "72bbbd7fb0ec7cf4977a609d2b9608d6c4f21700c11d353a728e0fd2218bfc86"
+    },
+    {
+      "path": "src/wpc/gpsnd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "28cc9547bb1d7b13daeb5dd3c884d08c93bda2ff47e561aa848b7eb99f3c016b"
+    },
+    {
+      "path": "src/wpc/gpsnd.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "0ac7b6d6651ffc11bd3a80ffc503d16015e8f92394596f54300022b6b1f7707d"
+    },
+    {
+      "path": "src/wpc/gts1.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "371af3b41e0ece017b4b0734c43565e0d9ffa70d1af42acb43583353e0e0c7ee"
+    },
+    {
+      "path": "src/wpc/gts1.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "589a079917b566c28f70a009bbf9edb3af27605ab2894df29f5ca827e8972cb1"
+    },
+    {
+      "path": "src/wpc/gts1games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1693527852b4d66e6a83d91f9b37d99b25d209c2196634d2c7920905bb1dc7c0"
+    },
+    {
+      "path": "src/wpc/gts3.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "9ccff92fb88b12379c792446428792ec3fe21b237e008999a98af4ff48a1e6c5"
+    },
+    {
+      "path": "src/wpc/gts3.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "4544cfa76c152c359f9ed74d4f9c9f618bce3550d766e2da05b5188fcae465ee"
+    },
+    {
+      "path": "src/wpc/gts3games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "05ac032002330e3546093af0b5067e2cd7f86354ce8ea0d54431e9142dd07ba8"
+    },
+    {
+      "path": "src/wpc/gts80.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8f85271d5dce91ab5ca822fa2888ff5c89a45253fd321b850a4f18b5ee0d25bb"
+    },
+    {
+      "path": "src/wpc/gts80.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "38d6750443a340bf19613310169a5dfed0e2be4aa625d41f2fb9ea7d92b77482"
+    },
+    {
+      "path": "src/wpc/gts80games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "153659b7e44bd4c8a2d05aeb430be8936f5b3a6c43bc2b8de0de6b85c542e610"
+    },
+    {
+      "path": "src/wpc/gts80s.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a82ae6a67d9b05f6f9e92505a304f43e517a308b22d3998f617fd6d0473dfa63"
+    },
+    {
+      "path": "src/wpc/gts80s.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "11a10323265cf80494d7a5504f0735f0654322fc87c0254483ddc6fbcb69b500"
+    },
+    {
+      "path": "src/wpc/hnkgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "9d1887c6fb75850db0f35d21f57b20d720e5d70e2f70758af4ac36bdcf7ad04a"
+    },
+    {
+      "path": "src/wpc/hnks.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "d9ea66f0296dd055a9abb5d992e4c01bc9806ee9bde1ef70fbb721e6183b5486"
+    },
+    {
+      "path": "src/wpc/hnks.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "db13d84a697c6555563d6c6c4c25fd510331187dee3f2166bad4c467ac0238da"
+    },
+    {
+      "path": "src/wpc/icecoldbeer.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1f3883dbaf94042278b9ecdef5580dfc4633cb520b54f313c875ae0de41b515e"
+    },
+    {
+      "path": "src/wpc/idsa.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "d489269850dd9c77bf2dfc0bf471e09bb81bd4486d4e601ff84b592f5ad10351"
+    },
+    {
+      "path": "src/wpc/inder.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "58aad9bf81469ecc806d82251511246c2df67bc19c33906db8a71d9b104f04fe"
+    },
+    {
+      "path": "src/wpc/inder.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "63997f4cfc195b9ddd44217748ddcbb066e1be085f7b4308aa1d3444d0de1527"
+    },
+    {
+      "path": "src/wpc/indergames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "0d2c849fdbdad1ad7aa4426ca167f52f2751e1b5cc8876383d031ebb159560cd"
+    },
+    {
+      "path": "src/wpc/inderp.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "82d3f77f4613536c151ebac5e01ec3e3cf4ebcf5c61fc17976651b25608003b5"
+    },
+    {
+      "path": "src/wpc/jeutel.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "6639660b2d221f0017af612e43c8234d31d8a9ba07a69fb6ac5e1d8ebb5895b1"
+    },
+    {
+      "path": "src/wpc/joctronic.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5642892714f299e65a1786a5bf5ffb98dfaef0ee4e13456885db27a4b501bf3d"
+    },
+    {
+      "path": "src/wpc/jp.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "2a1b3a1c997d68b73608272a9e60bc578e532a28983e4b79f9c8c10882f30cf9"
+    },
+    {
+      "path": "src/wpc/jp.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "efa20455e63bba0abb426e5d4326a3df4316686216e6af5034f7691ab4eec888"
+    },
+    {
+      "path": "src/wpc/jpgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3bc3e913f8ad18d7b930300bd3048922f29b08f081a9fd78489e72afd026e702"
+    },
+    {
+      "path": "src/wpc/jvh.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5ecd182767effbe7450ca314663098e7a42ed292f4abfecf0c9ba9534fdb33df"
+    },
+    {
+      "path": "src/wpc/kissproto.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a67f707e6ea334c4cbedba044b90ef3a9ef67f1f830fd81d4950a25f59cc8952"
+    },
+    {
+      "path": "src/wpc/lancelot.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "32476c0489db1359cf437bf4923f53cc1a9e3875a62f10c1182dab56a393740d"
+    },
+    {
+      "path": "src/wpc/ltd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "9f212360719ffdaae0e115919da01cd10f4158e2469a3165ce4c17c86df1ccb1"
+    },
+    {
+      "path": "src/wpc/ltd.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "7191e2cd44ef182170a9f5e4af5e89aae81b6e40a11bfe55f5fb73719ec49823"
+    },
+    {
+      "path": "src/wpc/ltdgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "2ea4fd7d48b2ee76eb7e09caa8ce0eade09af7d8caa665fbb528013e93b071e9"
+    },
+    {
+      "path": "src/wpc/luckydraw.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f0e569ef793feda1ee272042e33f10e4c54ccd63f93355b7bfeea0c86b3f6408"
+    },
+    {
+      "path": "src/wpc/mac.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "6914a50d254695ffb6bfee71a1fca0e99fa373bacedee3e79818663982db130e"
+    },
+    {
+      "path": "src/wpc/mech.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e5ced154dd2d2aeef01b16afa01712ed067a7e9a47b05c871de0347d916cd21f"
+    },
+    {
+      "path": "src/wpc/mech.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "8df9424940999d10104da4632734a0f1f448fc757e639d82c0d3127d17222e7a"
+    },
+    {
+      "path": "src/wpc/mephisto.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f478656aab6ec25980cf06c013c40c389b795d236cc64844c7c7e6f5ed0a791b"
+    },
+    {
+      "path": "src/wpc/micropin.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "57ee3a8e612f0c6e1ca5b79cadea1f8c9787bb9d483c993038d01235f688d7f0"
+    },
+    {
+      "path": "src/wpc/mrgame.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1622efb3bb21024566fa2c68ca9fba09ccd3ae4ae64323232408cc76238049ad"
+    },
+    {
+      "path": "src/wpc/mrgame.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "51c5248e6f98e16d497767d68104a84bdbfe7494b9b5eb3d489aa6c6b10fece1"
+    },
+    {
+      "path": "src/wpc/mrgamegames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "9e6b67bbbe36504e8f79cd70193a4996b4c0671d9acd1f3a4f41fabf66af8fce"
+    },
+    {
+      "path": "src/wpc/nsm.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "bb2e7c19f3969d8546eabada92571d8a21fff10dd513175e7840f68e4cc858f8"
+    },
+    {
+      "path": "src/wpc/nuova.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f992c445d7cec7e8972e41c94578e92e5cd0f09f79c885cdf5bea7c220a2aa29"
+    },
+    {
+      "path": "src/wpc/p2k.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5d1c6ef4c18d7d8eed808df290199671ad4532fa727d9d7652a4f30dfc262c22"
+    },
+    {
+      "path": "src/wpc/p2k_names.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4961ebea84361759dd3b161e63a7e0b2aaa09629dc9942bedb94c3c205fddd70"
+    },
+    {
+      "path": "src/wpc/peyper.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e853c9dfff6ce8dd8ce247a98e7e7bf1b3f823846296ffd0e223c530f793e3a9"
+    },
+    {
+      "path": "src/wpc/peyper.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "65a9cb0fb926d3c33f0b4cd4152850fbd27dd92e811f82c2f4ff7a794db63274"
+    },
+    {
+      "path": "src/wpc/peypergames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "b67829c3deeabdd6173a6a0777231d5de36fd63921da08409aefcde183987cbd"
+    },
+    {
+      "path": "src/wpc/pinheck.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "0a197fb0359e26a6b757c7579567ff4913feff06622338bff068f3343b127eaa"
+    },
+    {
+      "path": "src/wpc/pinheck.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e767f976b1f8fccec8268b9d75fe68a46885045e38a67655b10303e47665ed8c"
+    },
+    {
+      "path": "src/wpc/pinheck/audio.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4cc470e3687531480eda091ccfe62d5a9885a1b41b00cb2a095513877e57d4c2"
+    },
+    {
+      "path": "src/wpc/pinheck/audio.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "610ed8896d6182646d32948c36fa2b990289ae989496828b95a84c8a96a61d8b"
+    },
+    {
+      "path": "src/wpc/pinheck/board.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "7f46c9a93a9a2fbb51816d510ccb5cee28c46a23324531c35484f97c42e93b5b"
+    },
+    {
+      "path": "src/wpc/pinheck/board.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f11f2bc5714a71e0092b6fa478344821689e550dc2116182eab03c5c5ba6f366"
+    },
+    {
+      "path": "src/wpc/pinheck/bootldr.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3ae99ef8dcfc2b355f5f683b413591444c1d8c6c44df633ac7d7f5cff69edf40"
+    },
+    {
+      "path": "src/wpc/pinheck/bootldr.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "63ec3d338ccb482ece6c9739d07a75c1f61102f610945551e489afa4ca587750"
+    },
+    {
+      "path": "src/wpc/pinheck/display.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "edd9095f1b5a4f0d168706f3b30faf87a7e0f84037fbadae5ab5464e8ec929d1"
+    },
+    {
+      "path": "src/wpc/pinheck/display.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "bb54b2097d57ecfa414ac1fbf2ed12e6d07c5539752445d6b6f4bf647c9fcdd9"
+    },
+    {
+      "path": "src/wpc/pinheck/dmd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1b9111327584ade76e980ff5e41bb1b1f5839635dbfe954c50d8cd9bd0d02ff2"
+    },
+    {
+      "path": "src/wpc/pinheck/dmd.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a45e7a8d721f358384c1cc8f64a250e3a0e38d73e7ce526de3a6229f740b842b"
+    },
+    {
+      "path": "src/wpc/pinheck/eeprom.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "c3dc52487081671c95289f74cc4357c030fb635d5f187550cefa3b230dc6fec6"
+    },
+    {
+      "path": "src/wpc/pinheck/eeprom.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "00a76701f74d388722ee4d88acedae0f41e7a0e03904baef315ef7b63af0993e"
+    },
+    {
+      "path": "src/wpc/pinheck/hexload.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5c9d85c214ca2a875c132f687b10a51013d9c0a4b8f6458ff1e16877d62ab832"
+    },
+    {
+      "path": "src/wpc/pinheck/hexload.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "c2041800a2199fdaf1daa4c1f49df7eacc33c9f14d0d630d670c80bb346ec771"
+    },
+    {
+      "path": "src/wpc/pinheck/prop.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a498e26b49febcdeceefb5ea7ae62e67ebf45548691b7d3ad3797005e48bbfc9"
+    },
+    {
+      "path": "src/wpc/pinheck/prop.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "0bff6acd6dcd0e7d8b3d93b33fe981886e4a16942053a0c3050fe13307e5f8ed"
+    },
+    {
+      "path": "src/wpc/pinheck/rtc.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "ffb3fbed9a97f27df2d25112027cb37095600aaab9cb80ed7057878dcfc4ac14"
+    },
+    {
+      "path": "src/wpc/pinheck/rtc.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "786d69df46663986d4601ca2f111d9cc34eabbce6fb389de2612c3f66afe5b10"
+    },
+    {
+      "path": "src/wpc/pinheck/sd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "06323462b5756756e47f84c99e2f1eaa101acce491e843b05e4553af54c078c6"
+    },
+    {
+      "path": "src/wpc/pinheck/sd.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "ae2fc312ebb3354823c7db19805fd879290f96178d3e5d835d7eab2711831864"
+    },
+    {
+      "path": "src/wpc/pinheck/vfat.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "78dc90077d082192ca04ee80f56c4019e8bc981d83a404c7885a9b7935c5537e"
+    },
+    {
+      "path": "src/wpc/pinheck/vfat.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3e90df520c3d471270a001c6ac984e72ff2f0f0714e140516ed55f106512e526"
+    },
+    {
+      "path": "src/wpc/pinheck/zipsrc.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8153b315a5370b68f0de7110c8e7a4d5612260c18912b4bb79c73d9e0dbe274b"
+    },
+    {
+      "path": "src/wpc/pinheck/zipsrc.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "01ff1c805ed7c72b290af0b00644293977825d78a25c11ddec5ea7b7ad17a4c4"
+    },
+    {
+      "path": "src/wpc/pinheckgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "744c3e3c3b5bb710e1ed9bbe5da8a771893f79cc89b0bb45a7c5fd999f3c18e9"
+    },
+    {
+      "path": "src/wpc/play.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "70aa05a113c8e5b28d052b318fc43d2c51ba1cf62906edff96aaabfd6ee2fa41"
+    },
+    {
+      "path": "src/wpc/play.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "83d88e50ff388010a6068e0c56b6ffced55b95822e9fd39354ac456e21cfb20c"
+    },
+    {
+      "path": "src/wpc/playgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8dd37ead9d58b3da5e3651003c352f873630e996cc993e6f4458a989d5cf685d"
+    },
+    {
+      "path": "src/wpc/playsnd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3a2f375e7893236f5d35a00cbf00b277e4018e5e1f6a303c4c4dbcf51d21addb"
+    },
+    {
+      "path": "src/wpc/recel.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "ef6073a436551b39a87ee80a9d8bebc7a8d9e23ac8304ae53e4314cb6591857d"
+    },
+    {
+      "path": "src/wpc/recel.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f6d3df8980cad014cd7101bcd3ab8c63734c329dc5149a6596867ad913f386e9"
+    },
+    {
+      "path": "src/wpc/recelgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "6d0e2687ae469a294bccf38b53e5ac57182f92c5e4ded0740c47f6c37dbecbb9"
+    },
+    {
+      "path": "src/wpc/recelsnd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "916b35644f6bff56891d3ed6b5c08e3790b2a5acf38e875595b8e9cbe70a91f1"
+    },
+    {
+      "path": "src/wpc/regama.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "26a842fd34377089caf4dc7e24a31f5ede0b4315d4a55ebf51bff633fb619f3b"
+    },
+    {
+      "path": "src/wpc/rfranco.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "adaa0d4cd000e1e6773b5cda99bc99eac065db00645ac4e4af696caa91912c82"
+    },
+    {
+      "path": "src/wpc/rfranco.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f5551a615bbb3522cb2aaf64445e0babf65b890c8029821c08171c143fd08c9a"
+    },
+    {
+      "path": "src/wpc/rfrancogames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "2f8cf224ccdd97254a399f6567652ff2b572a126389b95f9d3d0f9a1b00f0599"
+    },
+    {
+      "path": "src/wpc/rotation.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "2e2c0c0affb895b07a31ac64230b2218ea7cdd6841b94ac8b9bcb45505454840"
+    },
+    {
+      "path": "src/wpc/rowamet.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1a4f590d9ab05a3cfa74389ef3187e878f56088f3343223b8e5b840eaaa5ef97"
+    },
+    {
+      "path": "src/wpc/s11.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "03784af9fe444b3da56f72192a5b04da1aa72938435f3d902d94ab47c0f8bd9e"
+    },
+    {
+      "path": "src/wpc/s11.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "743b0836cc84e41e793d65786a964a595fb403c4fdba29b2961e8a36a937f614"
+    },
+    {
+      "path": "src/wpc/s11games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f7c45dafbb63cee75e485cf64ea9fff8452cb3531f68df89fad9e8ff71848b5f"
+    },
+    {
+      "path": "src/wpc/s3games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "869baac9a5ebabb8847dd039dbc8bdbfd600c0d9c601c7e2ee188da6012bd75b"
+    },
+    {
+      "path": "src/wpc/s4.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "b8112b90fec1b22b1f1aab176aa2b13aa40955ef6158401f81244b73fe49edcc"
+    },
+    {
+      "path": "src/wpc/s4.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "d5ada8c82cc4a0607871e2ff83358324805da6d63532f17067532fd8da262222"
+    },
+    {
+      "path": "src/wpc/s4games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5f0af50102be2783af8f30713be7757544680e3f218d8ec1da850483cebf5e0c"
+    },
+    {
+      "path": "src/wpc/s6.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8a409aed0d8b9eadb47f81875644fd8a4c1bec6c998afd1597cf7c427ae953f2"
+    },
+    {
+      "path": "src/wpc/s6.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "7b40c0264c280b7a8b6dec081e01e498c9afdf39ca234e5d30cb557b062af30a"
+    },
+    {
+      "path": "src/wpc/s6games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f46e6ab0b1c6ce9dd184849b9dd70d3908f7c92236e44a904fce02c526725d82"
+    },
+    {
+      "path": "src/wpc/s7.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "908c575b40483e47fe0296943b69f74506c10081d3fea8ee361611ef7f6a9f85"
+    },
+    {
+      "path": "src/wpc/s7.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "00849d86671f0cfc3e2ce3bed12a2e2023c5df0dc81ee50123433514d70379ae"
+    },
+    {
+      "path": "src/wpc/s7games.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "cc9cf65dc56416331b537f4595b8f6ce6415e018d2bcf502a74d3b974377e6d7"
+    },
+    {
+      "path": "src/wpc/sam.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "088a7893db9c756812a3fb2c672507d2241161581e331315319fde8f900e6f5b"
+    },
+    {
+      "path": "src/wpc/sam_original.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1dc3f5fd18060ce45672bd27db44107d8d77748f08a4090739b707153df6712c"
+    },
+    {
+      "path": "src/wpc/se.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "62a75510b900b98ae3d22b2c1e1eb41e7bcf582721375955a3cb5a6b24aef751"
+    },
+    {
+      "path": "src/wpc/se.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "0d07e682c628e3c28b5df1a73e2c89a2f8d3db566602de8d50ec6746fb16877a"
+    },
+    {
+      "path": "src/wpc/segames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "205dca0bd34d32c711aa99ac9c40dc02e91a0caaf3d3ccb1108f98aee03d69d4"
+    },
+    {
+      "path": "src/wpc/sim.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e85dd8b7ae6b1940e6b0f87899bf045256cb507d9c136e147b04b7957b1d3522"
+    },
+    {
+      "path": "src/wpc/sim.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "1b9511bf5c4cc05b64ae2177ea5575f02a51de4e58b35325859e71ee183c0a65"
+    },
+    {
+      "path": "src/wpc/sims/atari/prelim/fourx4.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "31319380ef926bfc3c96d57991f747278ac7eaa1a9c5ed8f1fd9cd56c24d4d47"
+    },
+    {
+      "path": "src/wpc/sims/pinheck/amh.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5ebda60e700db7854674befe4ed3693057f0cffa8c3651be22402b29b4599972"
+    },
+    {
+      "path": "src/wpc/sims/pinheck/dominos.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "f2b3873549fa834e3536f875fe49d1a6e0dc0b659dbc01f51741fe7d6cb3e799"
+    },
+    {
+      "path": "src/wpc/sims/pinheck/jetsons.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "505e8e426f5b8a9303fbf75f2646760ba6e6897bd54afdc1825b25fc37bf9db5"
+    },
+    {
+      "path": "src/wpc/sims/pinheck/rzspook.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1421a3ab5a69b978dbe9b19668d92c3b14e84ecb139b3140fcd95f5f41d21b07"
+    },
+    {
+      "path": "src/wpc/sims/s11/full/dd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "079cf81e29b54cf923f486b221dfdc570231cefa63320efc2ee8a70b9bf88b02"
+    },
+    {
+      "path": "src/wpc/sims/s11/full/milln.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "895b1d135120deb6aacf6d06b295ef1ebeeee7721cc9490bf216f5f5105064e4"
+    },
+    {
+      "path": "src/wpc/sims/s11/prelim/eatpm.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "c3bbc1a34a837267e87351b6d66a26d7d5dc16187fdc66eb103f9dcb8e5eefac"
+    },
+    {
+      "path": "src/wpc/sims/s7/full/bk.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "de1235750ac0bd7cf2f8a7148cadf0870481707c87296b84426f38ffe3052c02"
+    },
+    {
+      "path": "src/wpc/sims/s7/full/tmfnt.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "000bd38dc7c161a6cab9dc2b5a3b07a892f248fb318d14da457a36da1b459038"
+    },
+    {
+      "path": "src/wpc/sims/se/prelim/elvis.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "9d36797b3426ec02c87bc6b879744f13e736744db9b8dd83fe7a2513d9dc2b15"
+    },
+    {
+      "path": "src/wpc/sims/se/prelim/harley.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "070ee2efff5af57872edd5ec1c60c63b91fa24d58e41370f740035f3673d7f14"
+    },
+    {
+      "path": "src/wpc/sims/se/prelim/monopoly.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "94018024566c0f6d01feccdc9dcdb14f27c4f2d36020644005683c2fca5776d3"
+    },
+    {
+      "path": "src/wpc/sims/sleic/iomoon.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4b26539f450e40821e43fbdf8151f5b863b00db04c57926a61d52897a4bc761d"
+    },
+    {
+      "path": "src/wpc/sims/template/pscode.txt",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "daecb136b1ff0c5476061b9b0639769a272e4e5a22c2219b2f89608445804d75"
+    },
+    {
+      "path": "src/wpc/sims/template/psst.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "8e3e9fbfb937d28d8677091f37739249b848fff52cf019edee9ec8cb6407b64d"
+    },
+    {
+      "path": "src/wpc/sims/template/pstm.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "033432d7fe617c200dc89d02bebc1215c3f560de3a628945d6ea9b70b8adb8db"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/afm.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "c2ba6a3d0ffd7d250eb672f99c91909ac739856eb83a1fc07219b39a6726f23f"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/bop.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "83b39e4b22678ba9ca5dc1a64d2132394f4d7ec68403f95d659f68697c41aacc"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/br.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "d97b025a678352a64eb8dc62cae41faf5e09881f761787ba42f293a7e8a2b369"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/cftbl.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "d2b8429067550aac24bd84c1474a1bcc8793bc1bd418c7680e1fd2997127b2d0"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/dd_wpc.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "6d9797d7dd408d06a926c4a32345a935e5730f2f9a3e2fc2e5315e7028c47c46"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/dm.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "421c2bb369750eecf8c9abc404bfc202b68e65c140bb7c947aa998f3165b7eb7"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/drac.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "2d30ad05eef47a3290f29bca0d66b2bfe90444221c7ae32ac3eac983372e2785"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/fh.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "e69052ffe26f083ff037b60e7bb23f8a6d34bfd275c918f05100744b658bd407"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/ft.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "debf7604584df994f47c7d19b76ffc2dd606b186eb98ccfa64966de3e5560637"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/gi.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "f6dc439455590fa8055b695fcb35c0eea17a1d96b20981c9cf843929ad397974"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/gw.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "1af08b9b251d2f714d48df8d00827195471e7a6569212e8c34a0a6554b14ffc4"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/hd.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "a367ae7e7dc2ea941ba9a6e19b144608cccf06f388e75115f898ff411aae8fdf"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/hurr.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "87faa9d9ea4e2a959a66c9747f951faf02a44d592ada1202fcdc40462377636e"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/ij.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "b3355aebf9b6218ea5219044e527784fc6aa9c92ee9811685b4afdd2f6b3eb31"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/jd.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "939b9a9e706dc2135fa0ccc6c436e95e0b1e4c2d2ef38c64734009d20c5ed0de"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/mm.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "f7c967a33d9a1c2187026019f663e5e1a1bb765e1140cf623a51bf18ad583bf7"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/nbaf.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "8e97d3ee436aae4da7852f34a1cc0c3fbd68b4452725d749998103628dc4d472"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/ngg.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "12a96806435a612ca98a8d8c0dd7bd4eb9218ffe2606e81aa4216b12a3352e6f"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/pz.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "ebd8693b75dd771cdfceb074fc0303f2e77f4d9be659351a7565c327b7629034"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/rs.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "8f1f26d4d5840ca27137e2fb55d311f9776179852a3e5c86872ce152f8283f4b"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/ss.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "6ee094b2bb08f9418261ed129090026a3908f91d893ac238136507fb7d1a348f"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/sttng.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "a45a66439fa9176677feb1d8e31c94526440553f13721a5fd1c8ebd2f5e79757"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/t2.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "e894868e68958d1343abfd89dcd229ff7c7d629effb364026b57d8aedb6924e7"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/taf.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "7fc3551f27f4786f5dc3c83440fe7dd3b6e90377e786daeb616ff3480d187113"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/tom.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "d70780ed19f8f996b96d52fcfc899b74ce06c6e5bfac98e7bcfbd47cbd82abbc"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/tz.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "fbb18cbe618e2e43380d450abd4bdb8fcea29e3ff95bdc3d649023f35ae8e3e4"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/wcs.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "6f890a1ae1855fcee40360ad93d54a8cca714b1cf8548799af99cbabc6b45a5a"
+    },
+    {
+      "path": "src/wpc/sims/wpc/full/ww.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "5709a0a4910f202855fd22534f587897993cc68dec023036c7c0dfe77454f0be"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/cc.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "fa7fa279ab44f6f0a9a7789a25568db20e501c45f1687a47016b1b8eec03291e"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/congo.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "1ba3f17bbbe38ab1998475be0a252dd26926c8301b2e30b7cddd5171fd94673e"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/corv.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "c529579cc01eac50b70647feaaf6f33add0c082f4ab8aabe79fe1dcee095afe4"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/cp.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "dd58a4a7c3b783a32eb8444194919fdb598fbcf2e21f88b338e90a35b55998d6"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/cv.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "c7710f1fac2fb8a188eac9362c7fd834e3ecad7356aff563ea185f4eabcd3fd4"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/dh.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "409ac33cf9fad07457f84c8d9a644004c7c9ae8310f4f5b7e87d56461af91658"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/dw.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "347ce7c9027c02c03d961c955587bb41e4e1536b1aa93acffe70a886a013103b"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/fs.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "05c4c63628f0bd7203d3f19505168ddaf67bf1eda1602df5f1a5b2b20d0d5b3d"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/i500.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "ae51d6e488de21c18c4d0f45cc26a68d8edab1eff94ed2a9afe3463a1276d5c0"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/jb.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "756c78a54132df55831dfa51263922d2d7efe919efc7f836416df8da980fd614"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/jm.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "5e3a4c7450354f5620e2393ae3257f2b3864a82e93285a0f735c04f39ccfadf5"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/jy.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "d5c7ee157f486c2e65835aa3b09b4c7efe8923a0aacf6576c6649bdcb55fe359"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/mb.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "c4f9e4453a42fb70be977d528ccc39126bbb8f9178371e685c5bad96b70d762a"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/nf.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "e5d85cdf42969d8815299be5cd755b8ef462f6ce9b4c073bf05520c7635f73b1"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/pop.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "2b52e8698a12dfbafe56bcbc078bc87a840060e5b1d631ab5ff73bdc9f650dfb"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/sc.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "e8f18c6c1508a930e728cba340d5f7e997fd1abc6869248018bae02109f065d1"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/totan.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "ce1352c0f86bafce49bb0bdcba7b7fffab5f4ad28adb7d275cbaec818c610c7f"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/ts.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "8fe28f42228e87cc8fb7e3d971a53b94f44b0d945692551d0b2cb1cba76aa611"
+    },
+    {
+      "path": "src/wpc/sims/wpc/prelim/wd.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "ef33ac1bdae145166c00d4dadcb95e5b10f883cc88da01c7577b5ee09775f6e1"
+    },
+    {
+      "path": "src/wpc/slalom.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "909659c748b41f5c71c5ab9244f60121fc9e4b03e0b17563ff25a78842f1a972"
+    },
+    {
+      "path": "src/wpc/sleic.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "8360b04f489e25e817d714fcf838f2142573c450b24f2f74151f727c51cf2289"
+    },
+    {
+      "path": "src/wpc/sleic.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "625c552b5f02a1efccf3c7203164f1ea628078026a9cf8e639c31bf38e01353e"
+    },
+    {
+      "path": "src/wpc/sleicgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "041a8138340fdbb736a0ed88a761cf6f64e055e91604eef421501c1f8de4b3d5"
+    },
+    {
+      "path": "src/wpc/snd_cmd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "888cb19d63e8aaadee0bb5a50968bb3381fdd157b77a5017643c8ee46bb722ea"
+    },
+    {
+      "path": "src/wpc/snd_cmd.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "41a1281c762b5f918beb65bce4dfc98cd51ae514446f230ef871f3320eb362fe"
+    },
+    {
+      "path": "src/wpc/sndbrd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "c563706921b04ef9574503c5d4552176bfa7d5af1f07eb0a60f86a7e5df32194"
+    },
+    {
+      "path": "src/wpc/sndbrd.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "df4900b299ed1a2ba00b05f548be432647436e920933618af131e3b3e6f755b7"
+    },
+    {
+      "path": "src/wpc/spectra.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a69a9d64e386c2a0556e322c16db47e84bad90261ec1a44b68ffe886352c0b28"
+    },
+    {
+      "path": "src/wpc/spike1.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "18d4768696793b348e72b501a350ef2add27af1ff4fccfcffc1d1b7694b896f8"
+    },
+    {
+      "path": "src/wpc/spike1.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "fdcfcf6935717c502a97c8a5c1390a239f60e62bd2bcfdcdee070ce8806d4b8e"
+    },
+    {
+      "path": "src/wpc/spinb.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4dfdb20a6a7a7993056ae80f236d5215e3a7c6eda4d91b528960fdb2e031c019"
+    },
+    {
+      "path": "src/wpc/spinb.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "4d1471cbe68bfa6d911bcbf647df62e6facf92125ab1aa672180cd02d1a17739"
+    },
+    {
+      "path": "src/wpc/spinbgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "d2368b1436216837535eb90fb028328ff99dc256d16c719f941fd869dd4df301"
+    },
+    {
+      "path": "src/wpc/spiritof76.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "214475beadb658a260888a9993482b934e01b448a0b3432f9c9381f538baf719"
+    },
+    {
+      "path": "src/wpc/stargame.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "78d0724339881c4e8f981bc7ee872d28e8ba357b95d46dcf1d15aa560539abe3"
+    },
+    {
+      "path": "src/wpc/stgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "b88d811d51801cbc969ca2909644157ef0ed2720a0e82fb5655fb733c22b38e2"
+    },
+    {
+      "path": "src/wpc/stsnd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1fdd8d61ba96a1a572bd90c32ab2dc18b21eb09e28405df157c39497d39e7eb4"
+    },
+    {
+      "path": "src/wpc/stsnd.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "1c27f0a217e7ece5505c9c0cbbd1ed3d32a8c49ae4f64b14390d7a54fd91505a"
+    },
+    {
+      "path": "src/wpc/tabart.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "2c7bcbac46a64ab65bc0b965e58f53b971b1cdfbf07bd8d50040fc2d08544256"
+    },
+    {
+      "path": "src/wpc/taito.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "21e9dbe1cd7e5d7875e062cb911d4632691ec61e7f79e621337ae2dc3dc938c6"
+    },
+    {
+      "path": "src/wpc/taito.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "419a932c65902ac3ecc13bd510e9553c7b11a79a70a557b5b28a53c14099253b"
+    },
+    {
+      "path": "src/wpc/taitogames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "fbb3c99d78a2f94bba5406f2ad99b593dfa143136d6031450e21bf9be35aba19"
+    },
+    {
+      "path": "src/wpc/taitos.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "5b7d0bdc11b6102c7889b17b53f8901f1cd82559398fe2c6c8406cdfecd968d4"
+    },
+    {
+      "path": "src/wpc/taitos.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "76856aa07d28c00cad9c6d1d42a73eeecfe8a42093d0023890c478a7ea836799"
+    },
+    {
+      "path": "src/wpc/techno.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "e4bca51e1003cd18cb16e5beb7bf394c5e72eb80d43acea2d14057cedb36d1a7"
+    },
+    {
+      "path": "src/wpc/uart_16c450.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3ae6e916bfe56f0f85cf07df53891b28b640b842f6881d06df7f854edb26efd5"
+    },
+    {
+      "path": "src/wpc/uart_16c450.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "9f67b92e7dd8ef1d15e0fa138cd8a2a904a0918c3f42145ff26f8fecda16ada8"
+    },
+    {
+      "path": "src/wpc/uart_8251.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "0e03e26fddeae631ee8cf84f134d28c9acd4f82883f8003bf565ce06af1988ce"
+    },
+    {
+      "path": "src/wpc/uart_8251.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "7785a7bc97cf0795c610667d77f58d3d0e7b6541d4f70654ecfda1d2c55c08f4"
+    },
+    {
+      "path": "src/wpc/uart_host.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "de754c8adc186348be42ff3142e84f429b36f1e119d4bc93521f4878b7bb43ad"
+    },
+    {
+      "path": "src/wpc/vd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "c44c044a03eac07ead8b3f31c5106fefb956aca218c22aa45bf91a86368ab32a"
+    },
+    {
+      "path": "src/wpc/vpintf.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "a17a8a6f25a72c0fb0f2cab1babe2f4906814e2278a652368d2e97e093b2ddc5"
+    },
+    {
+      "path": "src/wpc/vpintf.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "6cbd50605e9acbac6d7e5de94f5805dc247447ba1306b2b1a1fdfc2154d1491a"
+    },
+    {
+      "path": "src/wpc/wico.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "d3c54086fbc451928aca29c52738d93e9c739f0623ce36b3696395abd18f4dfd"
+    },
+    {
+      "path": "src/wpc/wmssnd.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "5d9d431416150e22fddf850b59e377d7f923fa7bda067e830729891670eff82f"
+    },
+    {
+      "path": "src/wpc/wmssnd.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "d289d1f247f19920186a5bfcd9ff7ad69004292be1f7be833282161f781a56e5"
+    },
+    {
+      "path": "src/wpc/wpc.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "a3005e72121adebd81efb622bc3e59c380ae70a4148700b2329a9310f9761176"
+    },
+    {
+      "path": "src/wpc/wpc.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "0a401cdecd0518c60fe84cb2a33b2ca9a11393ee7827003aa11447557a398119"
+    },
+    {
+      "path": "src/wpc/wpcgames.c",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "7c39ce938db117cc207a5f89056e4c3b2d026ae143326adbaeea62bd748d9c3a"
+    },
+    {
+      "path": "src/wpc/wpcsam.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "64545d428e7a6e2be3449efc2192c2f1ba96412473fb8681f8d5b485571baa81"
+    },
+    {
+      "path": "src/wpc/wpcsam.h",
+      "roles": [
+        "parsed",
+        "scanned"
+      ],
+      "sha256": "513848ca72ee6b995aa385d700d51008aa9b5137068a40d60f2a6162f038bd10"
+    },
+    {
+      "path": "src/wpc/zac.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "57353a2001259264ffebc2c1cf7a0891494f99ca85585bb61d5cd3c9c554e21b"
+    },
+    {
+      "path": "src/wpc/zac.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "c35813abfb3c4937b53b8949cee2b04f1da9dee280d42867f24ae800882ff515"
+    },
+    {
+      "path": "src/wpc/zacgames.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "c8a825eb83ff291be8435d2dea7302d4a4e375c7f8a3cbd3bb8ce10093a46108"
+    },
+    {
+      "path": "src/wpc/zacproto.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "3f5f554cfba0488338a25b097f6249ed176af5a8b1203d66a1e62a64c8007b71"
+    },
+    {
+      "path": "src/wpc/zacsnd.c",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "92afdf4fe791c78bc331d17bfa94dd2af9ac52e50aadd68b2dcac0fd1f59f8e2"
+    },
+    {
+      "path": "src/wpc/zacsnd.h",
+      "roles": [
+        "scanned"
+      ],
+      "sha256": "316b89f4bdf30209fde5b199ee6c2ab0df1a0ad7765f4b36228b94c85b166868"
+    }
+  ],
+  "inputs": {
+    "evidence_status": "evidence-status.json",
+    "evidence_status_sha256": "9d190499cde09aec4858ccd1a9fb9e3a91b41116f4fb2cb2e11f33620ff64a5e",
+    "manual_revisions": "manual-revisions.json",
+    "manual_revisions_sha256": "4dacde632cc4aed5b8570fe1ee5d97215c53463dea0567876ea674bdd17a7986"
+  },
+  "kind": "build-manifest",
+  "outputs": {
+    "configurations.json": "95e62339bb6b37fe9d9de300d67cc7918bc754ef5b8b2906f0da68f5fa81501f",
+    "coverage.md": "59572d76eb5ed163d0a10c7bbff7efd8f4e6194074559916eff3391e3f415f5b",
+    "exceptions.json": "e04d980856a07043c368fe14494cf1db7cda787f35a067cf0049f93e783c5088",
+    "exclusions.json": "f986d0f7dd06ec66fb773c538fe9a00326b76acf129a78debdfe160d1f34e4f0",
+    "qualifications.json": "7da822b0ab5c2ccbdefb69509127b7bc4f14c7fddc36f84f8c838da0828cd353",
+    "review-queue.json": "a95b4d983922d12d81055146651ad39bd4e5b3a626d853f232297e250e80606f",
+    "revisions.json": "259ba708bb01aa70c7c7a3c827a60e045f47292246287fbe32d3e203b97e65ed",
+    "romsets.json": "bb735f6403e8c8c1c15c4e3e2c2cd34dc55836427a6ecd14401881c11949cdf7",
+    "scenes.json": "5fc1d2dbb92a1f59c7dd43c2f03f68ac12fa8aa68e409c83eb6fe9f03006f520",
+    "summary.json": "3fd3b4972c2097e9786640e21f7ea2efec4e52a30d1c928793d36b9fe1ddd0c9",
+    "titles.json": "6cc8439bbec1f1008ae530467b796dd24e7fdacf60fc830f873534c7936cb2a4"
+  },
+  "schema": "wpc-catalogue/0.1",
+  "snapshot_label": "pinmame-3c645a7",
+  "source": {
+    "commit": "3c645a73e4747703af85516939927577fa52d113",
+    "commit_source": "git",
+    "files_read": 301,
+    "repository": "https://github.com/vpinball/pinmame",
+    "scope": "src/wpc"
+  },
+  "tool": {
+    "name": "wpcmask.inventory",
+    "version": "0.2.0"
+  },
+  "unresolved_includes": [
+    "../../ext/dmddevice/usbalphanumeric.h",
+    "cpu/adsp2100/adsp2100.h",
+    "cpu/m6800/m6800.h",
+    "cpu/m6809/m6809.h",
+    "driver.h",
+    "machine/4094.h",
+    "machine/6821pia.h",
+    "osdepend.h",
+    "p-roc/p-roc.h",
+    "p-roc/proc_shift_reg.h",
+    "pinmame.h",
+    "remote_debug/remote_debug.h",
+    "sound/2151intf.h",
+    "sound/dac.h",
+    "sound/filter.h",
+    "sound/hc55516.h",
+    "video.h",
+    "wpcsim.h",
+    "wpcsound.h"
+  ]
+}

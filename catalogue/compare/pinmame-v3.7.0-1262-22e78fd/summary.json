@@ -1,0 +1,525 @@
+{
+  "catalogue_date": "2026-12-21",
+  "counts": {
+    "alias_groups": 11,
+    "exceptions": {
+      "by_kind": {
+        "commented-out-rom-definition": 18,
+        "macro-definition": 2,
+        "template-placeholder": 2
+      },
+      "total": 22
+    },
+    "exclusions": {
+      "platforms": 136,
+      "romsets": 55,
+      "titles": 15
+    },
+    "program_images": {
+      "by_scope": {
+        "excluded": 54,
+        "qualify-first": 172,
+        "review": 2,
+        "tracked-separately": 257
+      },
+      "total": 485
+    },
+    "review_queue": {
+      "by_category": {
+        "chip-digest-incomplete": 1,
+        "commented-program-image-differs": 9,
+        "display-equivalence-unreviewed": 11,
+        "documented-without-simulator-entry": 13,
+        "generation-date-conflict": 3,
+        "generation-differs-within-title": 2,
+        "label-needs-review": 20,
+        "multiple-roots": 1,
+        "parent-outside-catalogue": 1,
+        "release-class-low-confidence": 46,
+        "release-class-unknown": 203,
+        "title-scope-review": 2,
+        "year-unknown": 4
+      },
+      "total": 316
+    },
+    "revisions": {
+      "by_origin": {
+        "community": 212,
+        "official": 285
+      },
+      "by_release_class": {
+        "community-modification": 203,
+        "competition": 2,
+        "home": 13,
+        "prototype": 52,
+        "regional": 24,
+        "unknown": 203
+      },
+      "by_release_class_confidence": {
+        "low": 46,
+        "medium": 248,
+        "none": 203
+      },
+      "by_scope": {
+        "excluded": 55,
+        "qualify-first": 173,
+        "review": 2,
+        "tracked-separately": 267
+      },
+      "by_source_kind": {
+        "simulator": 497
+      },
+      "total": 497
+    },
+    "romsets": {
+      "by_group": {
+        "wpc-alphanumeric": 42,
+        "wpc-dcs": 75,
+        "wpc-dmd": 32,
+        "wpc-fliptronics": 150,
+        "wpc-security": 100,
+        "wpc95": 82,
+        "wpc95-dcs": 16
+      },
+      "by_scope": {
+        "excluded": 55,
+        "qualify-first": 173,
+        "review": 2,
+        "tracked-separately": 267
+      },
+      "registered": 497,
+      "total": 497
+    },
+    "romstart_occurrences": {
+      "catalogued": 497,
+      "exceptions": 22,
+      "total": 519
+    },
+    "titles": {
+      "by_group": {
+        "none": 15,
+        "wpc-dcs": 5,
+        "wpc-dmd": 2,
+        "wpc-fliptronics": 13,
+        "wpc-security": 10,
+        "wpc95": 14,
+        "wpc95-dcs": 2
+      },
+      "by_origin": {
+        "community": 2,
+        "official": 59
+      },
+      "by_scope": {
+        "excluded": 15,
+        "qualify-first": 14,
+        "review": 2,
+        "tracked-separately": 30
+      },
+      "total": 61
+    }
+  },
+  "coverage": {
+    "catalogue_date": "2026-12-21",
+    "rows": [
+      {
+        "emulator_sets": 79,
+        "identified_local_sets": {
+          "count": 47,
+          "denominator": 79
+        },
+        "known_program_revisions": 78,
+        "origin": "official",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 79,
+        "revisions_captured": {
+          "count": 11,
+          "denominator": 79
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 15
+        },
+        "scope": "qualify-first",
+        "titles": 14
+      },
+      {
+        "emulator_sets": 94,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 94
+        },
+        "known_program_revisions": 94,
+        "origin": "community",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 94,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 94
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "qualify-first",
+        "titles": 0
+      },
+      {
+        "emulator_sets": 173,
+        "identified_local_sets": {
+          "count": 47,
+          "denominator": 173
+        },
+        "known_program_revisions": 172,
+        "origin": "all",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 173,
+        "revisions_captured": {
+          "count": 11,
+          "denominator": 173
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 15
+        },
+        "scope": "qualify-first",
+        "titles": 14
+      },
+      {
+        "emulator_sets": 176,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 176
+        },
+        "known_program_revisions": 168,
+        "origin": "official",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 176,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 176
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "tracked-separately",
+        "titles": 30
+      },
+      {
+        "emulator_sets": 91,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 91
+        },
+        "known_program_revisions": 89,
+        "origin": "community",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 91,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 91
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "tracked-separately",
+        "titles": 0
+      },
+      {
+        "emulator_sets": 267,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 267
+        },
+        "known_program_revisions": 257,
+        "origin": "all",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 267,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 267
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "tracked-separately",
+        "titles": 30
+      },
+      {
+        "emulator_sets": 1,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 1
+        },
+        "known_program_revisions": 1,
+        "origin": "official",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 1,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 1
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "review",
+        "titles": 1
+      },
+      {
+        "emulator_sets": 1,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 1
+        },
+        "known_program_revisions": 1,
+        "origin": "community",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 1,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 1
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "review",
+        "titles": 1
+      },
+      {
+        "emulator_sets": 2,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 2
+        },
+        "known_program_revisions": 2,
+        "origin": "all",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 2,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 2
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "review",
+        "titles": 2
+      },
+      {
+        "emulator_sets": 29,
+        "identified_local_sets": {
+          "count": 2,
+          "denominator": 29
+        },
+        "known_program_revisions": 28,
+        "origin": "official",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 29,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 29
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "excluded",
+        "titles": 14
+      },
+      {
+        "emulator_sets": 26,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 26
+        },
+        "known_program_revisions": 26,
+        "origin": "community",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 26,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 26
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "excluded",
+        "titles": 1
+      },
+      {
+        "emulator_sets": 55,
+        "identified_local_sets": {
+          "count": 2,
+          "denominator": 55
+        },
+        "known_program_revisions": 54,
+        "origin": "all",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 55,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 55
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "excluded",
+        "titles": 15
+      },
+      {
+        "emulator_sets": 285,
+        "identified_local_sets": {
+          "count": 49,
+          "denominator": 285
+        },
+        "known_program_revisions": 275,
+        "origin": "official",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 285,
+        "revisions_captured": {
+          "count": 11,
+          "denominator": 285
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 15
+        },
+        "scope": "all",
+        "titles": 59
+      },
+      {
+        "emulator_sets": 212,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 212
+        },
+        "known_program_revisions": 210,
+        "origin": "community",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 212,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 212
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "all",
+        "titles": 2
+      },
+      {
+        "emulator_sets": 0,
+        "identified_local_sets": {
+          "count": 0,
+          "denominator": 0
+        },
+        "known_program_revisions": 0,
+        "origin": "unknown",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 0,
+        "revisions_captured": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 0
+        },
+        "scope": "all",
+        "titles": 0
+      },
+      {
+        "emulator_sets": 497,
+        "identified_local_sets": {
+          "count": 49,
+          "denominator": 497
+        },
+        "known_program_revisions": 485,
+        "origin": "all",
+        "recipes_verified_by_target": {
+          "counts": {},
+          "denominator": 0
+        },
+        "revisions": 497,
+        "revisions_captured": {
+          "count": 11,
+          "denominator": 497
+        },
+        "scenes_labelled": {
+          "count": 0,
+          "denominator": 15
+        },
+        "scope": "all",
+        "titles": 61
+      }
+    ]
+  },
+  "evidence_status": {
+    "identified_local_sets": 49,
+    "note": "ROM sets tz_92 and tz_94h were identified by the size and checksums of their program chips. Revisions 9.2 and 9.4H were captured in 84 new emulated runs of known configuration, recorded 2026-12-22 with this project's capture build, all accepted by the integrity checks (decision D-020), and earlier in imported previous-lab emulated runs (development data only, decision D-005). The other 47 ROM sets that the mask maps cover (decision D-033) were identified the same way. One revision each of eight other Fliptronics titles was captured in 16 emulated development runs recorded 2026-12-22 for the timebase tolerance (decisions D-027, D-028, D-029), with a second revision of The Getaway in 2 more (decision D-030), all accepted by the integrity checks; no scene is defined for those titles. The defined scenes are draft pilot definitions; none is labelled and no recipe is verified",
+    "provided": true,
+    "recipes_recorded": 0,
+    "recipes_verified": 0,
+    "revisions_captured": 11,
+    "scenes_labelled": 0,
+    "scenes_recorded": 15,
+    "unmatched_ids": []
+  },
+  "kind": "summary",
+  "schema": "wpc-catalogue/0.1",
+  "snapshot_label": "pinmame-v3.7.0-1262-22e78fd",
+  "source_commit": "22e78fd5d1a800ca4e12eb5caccbc47fc257d6b3"
+}

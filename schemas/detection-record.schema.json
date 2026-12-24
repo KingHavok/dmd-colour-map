@@ -1,0 +1,387 @@
+{
+  "$defs": {
+    "evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "report_version": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "tests": {
+          "additionalProperties": false,
+          "description": "Per compatibility column. An absent column means unknown, never passed.",
+          "properties": {
+            "device": {
+              "enum": [
+                "failed",
+                "passed",
+                "untested"
+              ]
+            },
+            "editor": {
+              "enum": [
+                "failed",
+                "passed",
+                "untested"
+              ]
+            },
+            "replay": {
+              "enum": [
+                "failed",
+                "passed",
+                "untested"
+              ]
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "report_id",
+        "status"
+      ],
+      "type": "object"
+    },
+    "geometry": {
+      "additionalProperties": false,
+      "description": "Canonical mask geometry (convention wpc-spans/v1): top-left origin, zero-based, x right, y down. Spans [y, x_start, x_end_exclusive] sorted by (y, x_start), in bounds, non-empty, no duplicates, no overlaps and no adjacent spans on one row (merge them). Ordering and overlap rules are enforced by the Python validator, not by this schema.",
+      "properties": {
+        "convention": {
+          "const": "wpc-spans/v1"
+        },
+        "height": {
+          "maximum": 4096,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "keep_spans": {
+          "items": {
+            "$ref": "#/$defs/span"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "width": {
+          "maximum": 4096,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "height",
+        "keep_spans",
+        "width"
+      ],
+      "type": "object"
+    },
+    "span": {
+      "description": "[y, x_start, x_end_exclusive]",
+      "items": {
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    }
+  },
+  "$id": "wpc-detection-0.1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "else": {
+        "properties": {
+          "evidence": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "experimental",
+                  "provisional",
+                  "unresolved",
+                  "withdrawn"
+                ]
+              }
+            },
+            "required": [
+              "report_id",
+              "report_version",
+              "status"
+            ]
+          },
+          "revision_ids": {
+            "description": "Real records name catalogue revision IDs: <title_id>@<release-label slug>, with ~<set> only when two sets of one title share a label (catalogue schema $defs/revision_id). Synthetic records may name synthetic IDs.",
+            "items": {
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*@[a-z0-9]+([.-][a-z0-9]+)*(~[a-z0-9_]+)?$",
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "adapter_version",
+          "alternatives",
+          "capture_representation",
+          "confusers",
+          "dependencies",
+          "excluded_conditions",
+          "plane_numbering",
+          "provenance_id",
+          "record_version",
+          "retrigger",
+          "review_status",
+          "romset_ids",
+          "supersedes",
+          "target_build",
+          "trigger_role"
+        ]
+      },
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "synthetic"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "conditions": {
+            "contains": {
+              "const": "synthetic-only"
+            }
+          },
+          "evidence": {
+            "properties": {
+              "status": {
+                "const": "synthetic-only"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "description": "Interchange documentation for detection records. Synthetic records follow the handover fixture; every other kind is a real record and must carry the mandatory evidence fields. Unknown schemas, kinds and keys are invalid. A record naming a target or revision this build cannot resolve is reported unknown and never matched. Validator: wpcmask.records.check_record. Real-record fields are type-checked whenever present, on any kind. The Python validator also refuses self-supersession, conditions both supported and excluded, and real records naming a synthetic-only target, and with a catalogue view checks titles and ROM sets against revisions.",
+  "properties": {
+    "adapter_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "alternatives": {
+      "items": {
+        "pattern": "^[a-z0-9][a-z0-9._-]*$",
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "capture_representation": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "conditions": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "confusers": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "result": {
+            "enum": [
+              "checksum-collision",
+              "distinct",
+              "indistinguishable-under-mask",
+              "untested"
+            ]
+          },
+          "scene_id": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "result",
+          "scene_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "dependencies": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "multi-field",
+              "previous-scene",
+              "priority",
+              "timing"
+            ]
+          }
+        },
+        "required": [
+          "description",
+          "kind"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "evidence": {
+      "$ref": "#/$defs/evidence"
+    },
+    "excluded_conditions": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "geometry": {
+      "$ref": "#/$defs/geometry"
+    },
+    "id": {
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "type": "string"
+    },
+    "keys_hex": {
+      "description": "Target-specific keys; for the reference targets 8 lowercase hex digits.",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "kind": {
+      "enum": [
+        "synthetic",
+        "candidate",
+        "recommendation"
+      ]
+    },
+    "layout_id": {
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    },
+    "plane": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "plane_numbering": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "provenance_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "record_version": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "retrigger": {
+      "enum": [
+        "allowed",
+        "forbidden"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "disputed",
+        "reviewed",
+        "unreviewed"
+      ]
+    },
+    "revision_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "romset_ids": {
+      "items": {
+        "pattern": "^pinmame:[a-z0-9_]+$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "scene_id": {
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "type": "string"
+    },
+    "schema": {
+      "const": "wpc-detection/0.1"
+    },
+    "supersedes": {
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "target": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "target_build": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "title_id": {
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "type": "string"
+    },
+    "trigger_role": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "conditions",
+    "evidence",
+    "geometry",
+    "id",
+    "keys_hex",
+    "kind",
+    "layout_id",
+    "plane",
+    "revision_ids",
+    "scene_id",
+    "schema",
+    "target",
+    "title_id"
+  ],
+  "title": "wpc-detection/0.1 detection record",
+  "type": "object"
+}

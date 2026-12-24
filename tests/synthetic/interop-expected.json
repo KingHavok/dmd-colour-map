@@ -1,0 +1,1825 @@
+{
+  "capture_id": "synthetic.interop.v1",
+  "fields": [
+    {
+      "changes_from_reference": null,
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "base",
+      "reference": null,
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 0,
+      "t": 1000,
+      "text_dump_frame": 0
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "0da8e091",
+          "bit1": "7a47636e",
+          "lit": "0da8e091"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "06a8799d",
+          "bit1": "7147fa62",
+          "lit": "06a8799d"
+        }
+      },
+      "label": "corner-tl",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 1,
+      "t": 1020,
+      "text_dump_frame": 1
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "011d2c40",
+          "bit1": "76f2afbf",
+          "lit": "011d2c40"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "0172ddcf",
+          "bit1": "769d5e30",
+          "lit": "0172ddcf"
+        }
+      },
+      "label": "corner-tr",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 2,
+      "t": 1040,
+      "text_dump_frame": 2
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "b3b2aa28",
+          "bit1": "c45d29d7",
+          "lit": "b3b2aa28"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "0e052d24",
+          "bit1": "79eaaedb",
+          "lit": "0e052d24"
+        }
+      },
+      "label": "corner-bl",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 3,
+      "t": 1060,
+      "text_dump_frame": 3
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "f062b899",
+          "bit1": "878d3b66",
+          "lit": "f062b899"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "25fff046",
+          "bit1": "521073b9",
+          "lit": "25fff046"
+        }
+      },
+      "label": "corner-br",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 4,
+      "t": 1080,
+      "text_dump_frame": 4
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "498a82f4",
+          "bit1": "3e65010b",
+          "lit": "498a82f4"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "428a1bf8",
+          "bit1": "35659807",
+          "lit": "428a1bf8"
+        }
+      },
+      "label": "top-boundary-x7",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 5,
+      "t": 1100,
+      "text_dump_frame": 5
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "b57b4923",
+          "bit1": "c294cadc",
+          "lit": "b57b4923"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "dc16a426",
+          "bit1": "abf927d9",
+          "lit": "dc16a426"
+        }
+      },
+      "label": "top-boundary-x8",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 6,
+      "t": 1120,
+      "text_dump_frame": 6
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "93345f4f",
+          "bit1": "e4dbdcb0",
+          "lit": "93345f4f"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "fa59b24a",
+          "bit1": "8db631b5",
+          "lit": "fa59b24a"
+        }
+      },
+      "label": "top-boundary-x15",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 7,
+      "t": 1140,
+      "text_dump_frame": 7
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "db77f414",
+          "bit1": "ac9877eb",
+          "lit": "db77f414"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "0273cf4d",
+          "bit1": "759c4cb2",
+          "lit": "0273cf4d"
+        }
+      },
+      "label": "top-boundary-x16",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 8,
+      "t": 1160,
+      "text_dump_frame": 8
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "d9a7b616",
+          "bit1": "ae4835e9",
+          "lit": "d9a7b616"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "dfa34738",
+          "bit1": "a84cc4c7",
+          "lit": "dfa34738"
+        }
+      },
+      "label": "top-boundary-x119",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 9,
+      "t": 1180,
+      "text_dump_frame": 9
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "4e5026a6",
+          "bit1": "39bfa559",
+          "lit": "4e5026a6"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "4e3fd729",
+          "bit1": "39d054d6",
+          "lit": "4e3fd729"
+        }
+      },
+      "label": "top-boundary-x120",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 10,
+      "t": 1200,
+      "text_dump_frame": 10
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "011d2c40",
+          "bit1": "76f2afbf",
+          "lit": "011d2c40"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "0172ddcf",
+          "bit1": "769d5e30",
+          "lit": "0172ddcf"
+        }
+      },
+      "label": "top-boundary-x127",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 11,
+      "t": 1220,
+      "text_dump_frame": 11
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "4127d64d",
+          "bit1": "36c855b2",
+          "lit": "4127d64d"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "fc905141",
+          "bit1": "8b7fd2be",
+          "lit": "fc905141"
+        }
+      },
+      "label": "last-row-boundary-x7",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 12,
+      "t": 1240,
+      "text_dump_frame": 12
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "a421e051",
+          "bit1": "d3ce63ae",
+          "lit": "a421e051"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "1c7f306b",
+          "bit1": "6b90b394",
+          "lit": "1c7f306b"
+        }
+      },
+      "label": "last-row-boundary-x8",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 13,
+      "t": 1260,
+      "text_dump_frame": 13
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "535dcb02",
+          "bit1": "24b248fd",
+          "lit": "535dcb02"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "eb031b38",
+          "bit1": "9cec98c7",
+          "lit": "eb031b38"
+        }
+      },
+      "label": "last-row-boundary-x15",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 14,
+      "t": 1280,
+      "text_dump_frame": 14
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "80d5dacf",
+          "bit1": "f73a5930",
+          "lit": "80d5dacf"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "d18b2f32",
+          "bit1": "a664accd",
+          "lit": "d18b2f32"
+        }
+      },
+      "label": "last-row-boundary-x16",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 15,
+      "t": 1300,
+      "text_dump_frame": 15
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "2659a3f2",
+          "bit1": "51b6200d",
+          "lit": "2659a3f2"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "4be3f191",
+          "bit1": "3c0c726e",
+          "lit": "4be3f191"
+        }
+      },
+      "label": "last-row-boundary-x119",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 16,
+      "t": 1320,
+      "text_dump_frame": 16
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "6add0b2f",
+          "bit1": "1d3288d0",
+          "lit": "6add0b2f"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "bf4043f0",
+          "bit1": "c8afc00f",
+          "lit": "bf4043f0"
+        }
+      },
+      "label": "last-row-boundary-x120",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 17,
+      "t": 1340,
+      "text_dump_frame": 17
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "f062b899",
+          "bit1": "878d3b66",
+          "lit": "f062b899"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "25fff046",
+          "bit1": "521073b9",
+          "lit": "25fff046"
+        }
+      },
+      "label": "last-row-boundary-x127",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 18,
+      "t": 1360,
+      "text_dump_frame": 18
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-boundary-x7",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 19,
+      "t": 1380,
+      "text_dump_frame": 19
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-boundary-x8",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 20,
+      "t": 1400,
+      "text_dump_frame": 20
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-boundary-x15",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 21,
+      "t": 1420,
+      "text_dump_frame": 21
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-boundary-x16",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 22,
+      "t": 1440,
+      "text_dump_frame": 22
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-boundary-x119",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 23,
+      "t": 1460,
+      "text_dump_frame": 23
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-boundary-x120",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 24,
+      "t": 1480,
+      "text_dump_frame": 24
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-boundary-x127",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 25,
+      "t": 1500,
+      "text_dump_frame": 25
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 15,
+        "bit1": 0,
+        "excluded_pixels": 15,
+        "included_pixels": 0,
+        "lit": 15
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-001",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 26,
+      "t": 1520,
+      "text_dump_frame": 26
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 9,
+        "bit1": 0,
+        "excluded_pixels": 9,
+        "included_pixels": 0,
+        "lit": 9
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-002",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 27,
+      "t": 1540,
+      "text_dump_frame": 27
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 9,
+        "bit1": 0,
+        "excluded_pixels": 9,
+        "included_pixels": 0,
+        "lit": 9
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-003",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 28,
+      "t": 1560,
+      "text_dump_frame": 28
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 11,
+        "bit1": 0,
+        "excluded_pixels": 11,
+        "included_pixels": 0,
+        "lit": 11
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-004",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 29,
+      "t": 1580,
+      "text_dump_frame": 29
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 9,
+        "bit1": 0,
+        "excluded_pixels": 9,
+        "included_pixels": 0,
+        "lit": 9
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-005",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 30,
+      "t": 1600,
+      "text_dump_frame": 30
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 4,
+        "bit1": 0,
+        "excluded_pixels": 4,
+        "included_pixels": 0,
+        "lit": 4
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-006",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 31,
+      "t": 1620,
+      "text_dump_frame": 31
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 13,
+        "bit1": 0,
+        "excluded_pixels": 13,
+        "included_pixels": 0,
+        "lit": 13
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-007",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 32,
+      "t": 1640,
+      "text_dump_frame": 32
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 4,
+        "bit1": 0,
+        "excluded_pixels": 4,
+        "included_pixels": 0,
+        "lit": 4
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-008",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 33,
+      "t": 1660,
+      "text_dump_frame": 33
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 4,
+        "bit1": 0,
+        "excluded_pixels": 4,
+        "included_pixels": 0,
+        "lit": 4
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-009",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 34,
+      "t": 1680,
+      "text_dump_frame": 34
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 15,
+        "bit1": 0,
+        "excluded_pixels": 15,
+        "included_pixels": 0,
+        "lit": 15
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-010",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 35,
+      "t": 1700,
+      "text_dump_frame": 35
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 30,
+        "bit1": 0,
+        "excluded_pixels": 30,
+        "included_pixels": 0,
+        "lit": 30
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-011",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 36,
+      "t": 1720,
+      "text_dump_frame": 36
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 24,
+        "bit1": 0,
+        "excluded_pixels": 24,
+        "included_pixels": 0,
+        "lit": 24
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "counter-012",
+      "reference": "base",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 37,
+      "t": 1740,
+      "text_dump_frame": 37
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 0,
+        "bit1": 0,
+        "excluded_pixels": 0,
+        "included_pixels": 0,
+        "lit": 0
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "repeat-of-counter-012",
+      "reference": "counter-012",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 38,
+      "t": 1760,
+      "text_dump_frame": null
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 0,
+        "bit1": 16,
+        "excluded_pixels": 0,
+        "included_pixels": 16,
+        "lit": 0
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "1dda3bb9",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "52f8c0d0",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "patch-level-3",
+      "reference": "repeat-of-counter-012",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": false,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": false,
+          "lit": true
+        }
+      },
+      "seq": 39,
+      "t": 1780,
+      "text_dump_frame": 38
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 16,
+        "bit1": 0,
+        "excluded_pixels": 0,
+        "included_pixels": 16,
+        "lit": 0
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "6a35b846",
+          "bit1": "1dda3bb9",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "2517432f",
+          "bit1": "52f8c0d0",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "patch-level-2",
+      "reference": "patch-level-3",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": true
+        }
+      },
+      "seq": 40,
+      "t": 1800,
+      "text_dump_frame": 39
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 0,
+        "bit1": 16,
+        "excluded_pixels": 0,
+        "included_pixels": 16,
+        "lit": 16
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "6a35b846",
+          "bit1": "6a35b846",
+          "lit": "6a35b846"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "2517432f",
+          "bit1": "2517432f",
+          "lit": "2517432f"
+        }
+      },
+      "label": "patch-level-0",
+      "reference": "patch-level-2",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": true,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": true,
+          "lit": false
+        }
+      },
+      "seq": 41,
+      "t": 1820,
+      "text_dump_frame": 40
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 16,
+        "bit1": 0,
+        "excluded_pixels": 0,
+        "included_pixels": 16,
+        "lit": 16
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "patch-level-1",
+      "reference": "patch-level-0",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 42,
+      "t": 1840,
+      "text_dump_frame": 41
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 0,
+        "included_pixels": 1,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "66a0cec5",
+          "bit1": "114f4d3a",
+          "lit": "66a0cec5"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "3d5f5b19",
+          "bit1": "4ab0d8e6",
+          "lit": "3d5f5b19"
+        }
+      },
+      "label": "included-dot",
+      "reference": "patch-level-1",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": false,
+          "bit1": false,
+          "lit": false
+        }
+      },
+      "seq": 43,
+      "t": 1860,
+      "text_dump_frame": 42
+    },
+    {
+      "changes_from_reference": {
+        "bit0": 1,
+        "bit1": 1,
+        "excluded_pixels": 1,
+        "included_pixels": 0,
+        "lit": 1
+      },
+      "keys": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": "1dda3bb9",
+          "bit1": "6a35b846",
+          "lit": "1dda3bb9"
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": "52f8c0d0",
+          "bit1": "2517432f",
+          "lit": "52f8c0d0"
+        }
+      },
+      "label": "excluded-dot",
+      "reference": "patch-level-1",
+      "same_key_as_base": {
+        "reference-binary-lsb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        },
+        "reference-binary-msb0-crc32-v1": {
+          "bit0": true,
+          "bit1": true,
+          "lit": true
+        }
+      },
+      "seq": 44,
+      "t": 1880,
+      "text_dump_frame": 43
+    }
+  ],
+  "files": {
+    "interop.capture.jsonl": "842694016f0215c220000807934866f7e43d6d1a51040c16e86b6328209219c0",
+    "interop.dmd.txt": "3caf342f5fe4b3155e3bebb6c8e56d44bd663bba320a401480b60cc080f1e1af"
+  },
+  "glyph_set": "interop-glyphs-4x6-v1",
+  "mask": {
+    "description": "corner and byte-boundary dots on rows 0 and 31, marker box x 2..9 y 2..8, plane patch x 40..47 y 20..21; counter excluded",
+    "geometry": {
+      "height": 32,
+      "keep_spans": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          9
+        ],
+        [
+          0,
+          15,
+          17
+        ],
+        [
+          0,
+          119,
+          121
+        ],
+        [
+          0,
+          127,
+          128
+        ],
+        [
+          2,
+          2,
+          10
+        ],
+        [
+          3,
+          2,
+          10
+        ],
+        [
+          4,
+          2,
+          10
+        ],
+        [
+          5,
+          2,
+          10
+        ],
+        [
+          6,
+          2,
+          10
+        ],
+        [
+          7,
+          2,
+          10
+        ],
+        [
+          8,
+          2,
+          10
+        ],
+        [
+          20,
+          40,
+          48
+        ],
+        [
+          21,
+          40,
+          48
+        ],
+        [
+          31,
+          0,
+          1
+        ],
+        [
+          31,
+          7,
+          9
+        ],
+        [
+          31,
+          15,
+          17
+        ],
+        [
+          31,
+          119,
+          121
+        ],
+        [
+          31,
+          127,
+          128
+        ]
+      ],
+      "width": 128
+    },
+    "mask_id": "mask-v1-4f70b54f385586a2"
+  },
+  "notes": [
+    "Invented reference targets only; no claim about PIN2DMD, ColorPrism or any device.",
+    "The text dump omits the repeated field because that format writes changes only."
+  ],
+  "schema": "wpc-synth-interop/1",
+  "text_dump_frames": 44
+}

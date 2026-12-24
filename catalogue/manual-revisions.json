@@ -1,0 +1,6 @@
+{
+  "items": [],
+  "kind": "manual-revisions",
+  "note": "Revisions documented by manufacturer records, manuals or operator reports with no simulator entry. Empty: none of those sources has been consulted yet. Each item needs at least one citation.",
+  "schema": "wpc-manual-revisions/0.1"
+}

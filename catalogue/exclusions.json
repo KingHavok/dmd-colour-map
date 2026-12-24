@@ -1,0 +1,1704 @@
+{
+  "catalogue_date": "2026-12-21",
+  "items": [
+    {
+      "id": "addams-family-values-coin-dropper",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        },
+        {
+          "reason": "name or driver comment says 'Redemption'",
+          "rule": "non-pinball-word"
+        },
+        {
+          "reason": "name or driver comment says 'Coin Dropper'",
+          "rule": "non-pinball-word"
+        }
+      ]
+    },
+    {
+      "id": "cheech-and-chong-road-trippin",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ]
+    },
+    {
+      "id": "dr-dude",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_1)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disp16oneline has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ]
+    },
+    {
+      "id": "funhouse",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ]
+    },
+    {
+      "id": "hot-shot-basketball",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ]
+    },
+    {
+      "id": "league-champ",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        },
+        {
+          "reason": "name or driver comment says 'Shuffle Alley'",
+          "rule": "non-pinball-word"
+        }
+      ]
+    },
+    {
+      "id": "phantom-haus",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "display layout wpc_dispDMD64 is 128x64, not 128x32",
+          "rule": "other-display-size"
+        }
+      ]
+    },
+    {
+      "id": "slugfest",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ]
+    },
+    {
+      "id": "strike-master",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ]
+    },
+    {
+      "id": "the-machine-bride-of-pinbot",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ]
+    },
+    {
+      "id": "wpc-test-fixture-alphanumeric",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        },
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ]
+    },
+    {
+      "id": "wpc-test-fixture-dmd",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ]
+    },
+    {
+      "id": "wpc-test-fixture-security",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ]
+    },
+    {
+      "id": "wpc-test-fixture-wpc-95",
+      "kind": "title",
+      "reasons": [
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ]
+    },
+    {
+      "id": "pinmame:afv_d4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        },
+        {
+          "reason": "name or driver comment says 'Redemption'",
+          "rule": "non-pinball-word"
+        },
+        {
+          "reason": "name or driver comment says 'Coin Dropper'",
+          "rule": "non-pinball-word"
+        }
+      ],
+      "title_id": "addams-family-values-coin-dropper"
+    },
+    {
+      "id": "pinmame:afv_l4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        },
+        {
+          "reason": "name or driver comment says 'Redemption'",
+          "rule": "non-pinball-word"
+        },
+        {
+          "reason": "name or driver comment says 'Coin Dropper'",
+          "rule": "non-pinball-word"
+        }
+      ],
+      "title_id": "addams-family-values-coin-dropper"
+    },
+    {
+      "id": "pinmame:bop_d2",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_d3",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_d4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_d5",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_d6",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_d7",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_d8",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_l2",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_l3",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_l4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_l5",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_l6",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_l7",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:bop_l8",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "id": "pinmame:che_cho",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "cheech-and-chong-road-trippin"
+    },
+    {
+      "id": "pinmame:dd_p06",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_1)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disp16oneline has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "dr-dude"
+    },
+    {
+      "id": "pinmame:dd_p7",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_1)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disp16oneline has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "dr-dude"
+    },
+    {
+      "id": "pinmame:fh_905h",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_905hbs",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_906h",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_907h",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_d3",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_d4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_d5",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_d9",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_d9b",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_f91",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_l2",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_l3",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_l4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_l5",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_l9",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_l9b",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:fh_pa1",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_1)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "id": "pinmame:hd_d1",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "harley-davidson"
+    },
+    {
+      "id": "pinmame:hd_d2",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "harley-davidson"
+    },
+    {
+      "id": "pinmame:hd_d3",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "harley-davidson"
+    },
+    {
+      "id": "pinmame:hd_l1",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "harley-davidson"
+    },
+    {
+      "id": "pinmame:hd_l2",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "harley-davidson"
+    },
+    {
+      "id": "pinmame:hd_l3",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout disphd has no dot matrix",
+          "rule": "no-dot-matrix"
+        }
+      ],
+      "title_id": "harley-davidson"
+    },
+    {
+      "id": "pinmame:hshot_p8",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ],
+      "title_id": "hot-shot-basketball"
+    },
+    {
+      "id": "pinmame:hshot_p9",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ],
+      "title_id": "hot-shot-basketball"
+    },
+    {
+      "id": "pinmame:lc_11",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        },
+        {
+          "reason": "name or driver comment says 'Shuffle Alley'",
+          "rule": "non-pinball-word"
+        }
+      ],
+      "title_id": "league-champ"
+    },
+    {
+      "id": "pinmame:ph_04",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "display layout wpc_dispDMD64 is 128x64, not 128x32",
+          "rule": "other-display-size"
+        }
+      ],
+      "title_id": "phantom-haus"
+    },
+    {
+      "id": "pinmame:sf_d1",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ],
+      "title_id": "slugfest"
+    },
+    {
+      "id": "pinmame:sf_l1",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ],
+      "title_id": "slugfest"
+    },
+    {
+      "id": "pinmame:strik_d4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ],
+      "title_id": "strike-master"
+    },
+    {
+      "id": "pinmame:strik_l4",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+          "rule": "non-pinball-file"
+        }
+      ],
+      "title_id": "strike-master"
+    },
+    {
+      "id": "pinmame:tf95_12",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ],
+      "title_id": "wpc-test-fixture-wpc-95"
+    },
+    {
+      "id": "pinmame:tfa_13",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+          "rule": "alphanumeric-generation"
+        },
+        {
+          "reason": "display layout wpc_dispAlpha has no dot matrix",
+          "rule": "no-dot-matrix"
+        },
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ],
+      "title_id": "wpc-test-fixture-alphanumeric"
+    },
+    {
+      "id": "pinmame:tfdmd_l3",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ],
+      "title_id": "wpc-test-fixture-dmd"
+    },
+    {
+      "id": "pinmame:tfs_12",
+      "kind": "romset",
+      "reasons": [
+        {
+          "reason": "name or driver comment states a test fixture",
+          "rule": "test-fixture"
+        }
+      ],
+      "title_id": "wpc-test-fixture-security"
+    }
+  ],
+  "kind": "exclusions",
+  "platforms": [
+    {
+      "id": "GEN_ALLBY35",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:75"
+    },
+    {
+      "id": "GEN_ALLS11",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:74"
+    },
+    {
+      "id": "GEN_ALLS80",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:76"
+    },
+    {
+      "id": "GEN_ALLWS",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:77"
+    },
+    {
+      "id": "GEN_ALVG",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:60"
+    },
+    {
+      "id": "GEN_ALVG_DMD2",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:61"
+    },
+    {
+      "id": "GEN_ASTRO",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:38"
+    },
+    {
+      "id": "GEN_BOWLING",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:43"
+    },
+    {
+      "id": "GEN_BY17",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:34"
+    },
+    {
+      "id": "GEN_BY35",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:35"
+    },
+    {
+      "id": "GEN_BY6803",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:41"
+    },
+    {
+      "id": "GEN_BY6803A",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:42"
+    },
+    {
+      "id": "GEN_BYPROTO",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:40"
+    },
+    {
+      "id": "GEN_CAPCOM",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:70"
+    },
+    {
+      "id": "GEN_DE",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:25"
+    },
+    {
+      "id": "GEN_DEDMD16",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:26"
+    },
+    {
+      "id": "GEN_DEDMD32",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:27"
+    },
+    {
+      "id": "GEN_DEDMD64",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:28"
+    },
+    {
+      "id": "GEN_GTS1",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:45"
+    },
+    {
+      "id": "GEN_GTS3",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:53"
+    },
+    {
+      "id": "GEN_GTS80",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:46"
+    },
+    {
+      "id": "GEN_GTS80A",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:47"
+    },
+    {
+      "id": "GEN_GTS80B",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:48"
+    },
+    {
+      "id": "GEN_HNK",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:39"
+    },
+    {
+      "id": "GEN_MRGAME",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:62"
+    },
+    {
+      "id": "GEN_P2K",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:68"
+    },
+    {
+      "id": "GEN_PINHECK",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:69"
+    },
+    {
+      "id": "GEN_RECEL",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:49"
+    },
+    {
+      "id": "GEN_S11",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:18"
+    },
+    {
+      "id": "GEN_S11A",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:20"
+    },
+    {
+      "id": "GEN_S11B",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:21"
+    },
+    {
+      "id": "GEN_S11B2",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:22"
+    },
+    {
+      "id": "GEN_S11C",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:23"
+    },
+    {
+      "id": "GEN_S11X",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:19"
+    },
+    {
+      "id": "GEN_S3",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:33"
+    },
+    {
+      "id": "GEN_S3C",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:32"
+    },
+    {
+      "id": "GEN_S4",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:31"
+    },
+    {
+      "id": "GEN_S6",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:30"
+    },
+    {
+      "id": "GEN_S7",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:29"
+    },
+    {
+      "id": "GEN_S9",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:24"
+    },
+    {
+      "id": "GEN_SAM",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:58"
+    },
+    {
+      "id": "GEN_SLEIC",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:63"
+    },
+    {
+      "id": "GEN_SPA",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:66"
+    },
+    {
+      "id": "GEN_SPIKE1",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:71"
+    },
+    {
+      "id": "GEN_STMPU100",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:36"
+    },
+    {
+      "id": "GEN_STMPU200",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:37"
+    },
+    {
+      "id": "GEN_WICO",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:64"
+    },
+    {
+      "id": "GEN_WS",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:50"
+    },
+    {
+      "id": "GEN_WS_1",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:51"
+    },
+    {
+      "id": "GEN_WS_2",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:52"
+    },
+    {
+      "id": "GEN_ZAC1",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:55"
+    },
+    {
+      "id": "GEN_ZAC2",
+      "kind": "generation-flag",
+      "reason": "not WPC",
+      "ref": "src/wpc/gen.h:56"
+    },
+    {
+      "id": "src/wpc/allied.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/alvggames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/atarigames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/barni.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/bingo.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/boomerang.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/bowarrow.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/by35games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/by6803games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/by68701.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/byvidgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/capgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/degames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/desound.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/efo.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/flicker.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/gpgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/gts1games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/gts3games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/gts80games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/hnkgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/icecoldbeer.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/idsa.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/indergames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/inderp.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/jeutel.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/joctronic.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/jpgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/jvh.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/kissproto.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/lancelot.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/ltdgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/luckydraw.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/mac.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/mephisto.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/micropin.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/mrgamegames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/nsm.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/nuova.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/p2k.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/peypergames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/pinheckgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/playgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/recelgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/regama.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/rfrancogames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/rotation.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/rowamet.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/s11games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/s3games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/s4games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/s6games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/s7games.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sam.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sam_original.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/segames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/atari/prelim/fourx4.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/s11/full/dd.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/s11/full/milln.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/s11/prelim/eatpm.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/s7/full/bk.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/s7/full/tmfnt.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/se/prelim/elvis.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/se/prelim/harley.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/se/prelim/monopoly.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sims/sleic/iomoon.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/slalom.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/sleicgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/spectra.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/spike1.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/spinbgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/spiritof76.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/stargame.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/stgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/taito.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/taitogames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/techno.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/vd.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/wico.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/wmssnd.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/zacgames.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    },
+    {
+      "id": "src/wpc/zacproto.c",
+      "kind": "source-file",
+      "reason": "not WPC"
+    }
+  ],
+  "schema": "wpc-catalogue/0.1",
+  "snapshot_label": "pinmame-3c645a7"
+}

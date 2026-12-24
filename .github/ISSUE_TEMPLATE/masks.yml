@@ -1,0 +1,75 @@
+name: Send in masks
+description: Masks that recognise a screen, for any pinball game with a dot matrix display
+title: "Masks for "
+labels: ["masks"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Please do not attach ROMs, dumps, recordings, screenshots, videos, artwork or pack files. Words and numbers are enough.
+  - type: input
+    id: game
+    attributes:
+      label: Game and maker
+      placeholder: Example Game, Example Maker
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: ROM version or versions
+      description: Those you saw the masks work on.
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: Size of the display in dots
+      description: Mostly 128 x 32. Some early Data East games have 128 x 16, some Sega games 192 x 64.
+      placeholder: 128 x 32
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Made with
+      options:
+        - A Serum editor
+        - The PIN2DMD editor
+        - Something else, or by hand
+    validations:
+      required: true
+  - type: textarea
+    id: masks
+    attributes:
+      label: The masks
+      description: For each one, the dots it compares, the screen it recognises, and the code your tool shows, if you have it. A mask in a Serum editor marks the dots to ignore, so if you give those, write IGNORED beside them. With a PIN2DMD code, say which bit plane it is from, the first being the low one.
+      placeholder: |
+        1. left 4, top 2, 40 wide, 8 high. Screen: score, one player. Serum code 1A2B3C4D
+        2. IGNORED: left 0, top 20, 128 wide, 12 high. Screen: jackpot. PIN2DMD code 5E6F7081, first plane
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How did you find them, and what did you try them on?
+    validations:
+      required: true
+  - type: input
+    id: by
+    attributes:
+      label: Name or nickname to thank you by
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreed
+    attributes:
+      label: What you agree to
+      description: The same as in [CONTRIBUTING.md](https://github.com/KingHavok/dmd-colour-map/blob/HEAD/CONTRIBUTING.md#what-you-agree-to). You keep your rights in what you send, but you cannot take these licences back later.
+      options:
+        - label: I made these masks myself and am free to share them on these terms, or their author agreed to these terms.
+          required: true
+        - label: They go out under [CC BY 4.0 with the extra permission for colourisation packs](https://github.com/KingHavok/dmd-colour-map/blob/HEAD/LICENSING.md). Anyone may use, change and sell them with credit, and packs that name the project may be locked and have terms of their own.
+          required: true
+        - label: Naming the project, with its link, is enough credit for me.
+          required: true

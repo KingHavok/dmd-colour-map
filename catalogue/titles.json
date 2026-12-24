@@ -1,0 +1,4866 @@
+{
+  "catalogue_date": "2026-12-21",
+  "items": [
+    {
+      "aliases": [
+        {
+          "alias": "afv",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1993,
+      "game_prefix": "afv",
+      "generation": {
+        "flags": [
+          "GEN_WPCDCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDCS"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-622",
+      "model_numbers": [
+        {
+          "model_number": "WPC-622",
+          "refs": [
+            "src/wpc/driver.c:3141"
+          ]
+        }
+      ],
+      "name": "Addams Family Values (Coin Dropper)",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Addams Family Values (Coin Dropper)",
+      "revisions": [
+        "addams-family-values-coin-dropper@d-4-led-ghost-fix",
+        "addams-family-values-coin-dropper@l-4"
+      ],
+      "romsets": [
+        "pinmame:afv_d4",
+        "pinmame:afv_l4"
+      ],
+      "root_romset": "pinmame:afv_l4",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+            "rule": "non-pinball-file"
+          },
+          {
+            "reason": "name or driver comment says 'Redemption'",
+            "rule": "non-pinball-word"
+          },
+          {
+            "reason": "name or driver comment says 'Coin Dropper'",
+            "rule": "non-pinball-word"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/bowlgames.c:624",
+        "src/wpc/bowlgames.c:576"
+      ],
+      "title_id": "addams-family-values-coin-dropper"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "afm",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1999,
+      "game_prefix": "afm",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-541",
+      "model_numbers": [
+        {
+          "model_number": "WPC-541",
+          "refs": [
+            "src/wpc/driver.c:3324"
+          ]
+        }
+      ],
+      "name": "Attack From Mars",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Attack From Mars",
+      "revisions": [
+        "attack-from-mars@0.3-s0.6-prototype",
+        "attack-from-mars@1.0-s1.0",
+        "attack-from-mars@1.1-pinball-fx-s1.1",
+        "attack-from-mars@1.1-s1.0",
+        "attack-from-mars@1.1-ultrapin-s1.1",
+        "attack-from-mars@1.13-s1.1",
+        "attack-from-mars@1.13b-s1.1",
+        "attack-from-mars@freewpc-0.10",
+        "attack-from-mars@freewpc-0.20",
+        "attack-from-mars@freewpc-0.32"
+      ],
+      "romsets": [
+        "pinmame:afm_03",
+        "pinmame:afm_10",
+        "pinmame:afm_11",
+        "pinmame:afm_113",
+        "pinmame:afm_113b",
+        "pinmame:afm_11pfx",
+        "pinmame:afm_11u",
+        "pinmame:afm_f10",
+        "pinmame:afm_f20",
+        "pinmame:afm_f32"
+      ],
+      "root_romset": "pinmame:afm_113",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/afm.c:398",
+        "src/wpc/sims/wpc/full/afm.c:365"
+      ],
+      "title_id": "attack-from-mars"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "br",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1993,
+      "game_prefix": "br",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-213",
+      "model_numbers": [
+        {
+          "model_number": "WPC-213",
+          "refs": [
+            "src/wpc/driver.c:3023"
+          ]
+        }
+      ],
+      "name": "Black Rose",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Black Rose",
+      "revisions": [
+        "black-rose@d-1-led-ghost-fix",
+        "black-rose@d-3-led-ghost-fix",
+        "black-rose@d-4-led-ghost-fix",
+        "black-rose@l-1",
+        "black-rose@l-3",
+        "black-rose@l-4",
+        "black-rose@p-17-prototype-sp-1",
+        "black-rose@p-18-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:br_d1",
+        "pinmame:br_d3",
+        "pinmame:br_d4",
+        "pinmame:br_l1",
+        "pinmame:br_l3",
+        "pinmame:br_l4",
+        "pinmame:br_p17",
+        "pinmame:br_p18"
+      ],
+      "root_romset": "pinmame:br_l4",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/br.c:468",
+        "src/wpc/sims/wpc/full/br.c:417"
+      ],
+      "title_id": "black-rose"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "drac",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1993,
+      "game_prefix": "drac",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-501",
+      "model_numbers": [
+        {
+          "model_number": "WPC-501",
+          "refs": [
+            "src/wpc/driver.c:3077"
+          ]
+        }
+      ],
+      "name": "Bram Stoker's Dracula",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Bram Stoker's Dracula",
+      "revisions": [
+        "bram-stokers-dracula@d-1-led-ghost-fix",
+        "bram-stokers-dracula@l-1",
+        "bram-stokers-dracula@l-2c-competition-mod",
+        "bram-stokers-dracula@p-11-prototype",
+        "bram-stokers-dracula@p-12-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:drac_d1",
+        "pinmame:drac_l1",
+        "pinmame:drac_l2c",
+        "pinmame:drac_p11",
+        "pinmame:drac_p12"
+      ],
+      "root_romset": "pinmame:drac_l1",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/drac.c:516",
+        "src/wpc/sims/wpc/full/drac.c:483"
+      ],
+      "title_id": "bram-stokers-dracula"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "cc",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1998,
+      "game_prefix": "cc",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-566",
+      "model_numbers": [
+        {
+          "model_number": "WPC-566",
+          "refs": [
+            "src/wpc/driver.c:3400"
+          ]
+        }
+      ],
+      "name": "Cactus Canyon",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Cactus Canyon",
+      "revisions": [
+        "cactus-canyon@1.0",
+        "cactus-canyon@1.04-test-0.2",
+        "cactus-canyon@1.2",
+        "cactus-canyon@1.3",
+        "cactus-canyon@1.3-real-knocker-patch"
+      ],
+      "romsets": [
+        "pinmame:cc_10",
+        "pinmame:cc_104",
+        "pinmame:cc_12",
+        "pinmame:cc_13",
+        "pinmame:cc_13k"
+      ],
+      "root_romset": "pinmame:cc_13",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/cc.c:326",
+        "src/wpc/sims/wpc/prelim/cc.c:296"
+      ],
+      "title_id": "cactus-canyon"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "che_cho",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": null,
+        "kind": "segment",
+        "layout": "disphd",
+        "layouts_in_title": [
+          "disphd"
+        ],
+        "width": null
+      },
+      "first_year": 2021,
+      "game_prefix": "che_cho",
+      "generation": {
+        "flags": [
+          "GEN_WPCALPHA_2"
+        ],
+        "flags_in_title": [
+          "GEN_WPCALPHA_2"
+        ]
+      },
+      "manufacturer": "Bally/watacaractr",
+      "manufacturer_letter": null,
+      "model_number": null,
+      "model_numbers": [],
+      "name": "Cheech & Chong: Road-Trip'pin",
+      "origin": "community",
+      "origin_basis": "manufacturer field 'Bally/watacaractr' is not an official WPC manufacturer name",
+      "pinmame_name": "Cheech & Chong: Road-Trip'pin",
+      "revisions": [
+        "cheech-and-chong-road-trippin@harley-davidson-unofficial-mod"
+      ],
+      "romsets": [
+        "pinmame:che_cho"
+      ],
+      "root_romset": "pinmame:che_cho",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+            "rule": "alphanumeric-generation"
+          },
+          {
+            "reason": "display layout disphd has no dot matrix",
+            "rule": "no-dot-matrix"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/hd.c:411",
+        "src/wpc/sims/wpc/full/hd.c:388"
+      ],
+      "title_id": "cheech-and-chong-road-trippin"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "cv",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1997,
+      "game_prefix": "cv",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-562",
+      "model_numbers": [
+        {
+          "model_number": "WPC-562",
+          "refs": [
+            "src/wpc/driver.c:3382"
+          ]
+        }
+      ],
+      "name": "Cirqus Voltaire",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Cirqus Voltaire",
+      "revisions": [
+        "cirqus-voltaire@1.0",
+        "cirqus-voltaire@1.1",
+        "cirqus-voltaire@1.3",
+        "cirqus-voltaire@1.4",
+        "cirqus-voltaire@2.0h",
+        "cirqus-voltaire@2.0h-coin-play",
+        "cirqus-voltaire@d.52-prototype"
+      ],
+      "romsets": [
+        "pinmame:cv_10",
+        "pinmame:cv_11",
+        "pinmame:cv_13",
+        "pinmame:cv_14",
+        "pinmame:cv_20h",
+        "pinmame:cv_20hc",
+        "pinmame:cv_d52"
+      ],
+      "root_romset": "pinmame:cv_14",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/cv.c:336",
+        "src/wpc/sims/wpc/prelim/cv.c:277"
+      ],
+      "title_id": "cirqus-voltaire"
+    },
+    {
+      "aliases": [],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "congo",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95",
+          "GEN_WPC95DCS"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-550",
+      "model_numbers": [
+        {
+          "model_number": "WPC-550",
+          "refs": [
+            "src/wpc/driver.c:3319"
+          ]
+        }
+      ],
+      "name": "Congo",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Congo",
+      "revisions": [
+        "congo@1.1-dcs95-s1.1",
+        "congo@1.3-dcs95-s1.1",
+        "congo@2.0-dcs95-s1.1",
+        "congo@2.0-wpc-s-s1.0-kit",
+        "congo@2.1-dcs95-s1.1"
+      ],
+      "romsets": [
+        "pinmame:congo_11",
+        "pinmame:congo_13",
+        "pinmame:congo_20",
+        "pinmame:congo_20s10k",
+        "pinmame:congo_21"
+      ],
+      "root_romset": "pinmame:congo_21",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/congo.c:295",
+        "src/wpc/sims/wpc/prelim/congo.c:254"
+      ],
+      "title_id": "congo"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "corv",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "corv",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-536",
+      "model_numbers": [
+        {
+          "model_number": "WPC-536",
+          "refs": [
+            "src/wpc/driver.c:3226"
+          ]
+        }
+      ],
+      "name": "Corvette",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Corvette",
+      "revisions": [
+        "corvette@2.1",
+        "corvette@dx-1-led-ghost-fix",
+        "corvette@freewpc-0.61",
+        "corvette@la-1",
+        "corvette@la-2",
+        "corvette@lx-1",
+        "corvette@lx-2",
+        "corvette@px-3-prototype",
+        "corvette@px-4-prototype",
+        "corvette@px-5-prototype-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:corv_21",
+        "pinmame:corv_dx1",
+        "pinmame:corv_f61",
+        "pinmame:corv_la1",
+        "pinmame:corv_la2",
+        "pinmame:corv_lx1",
+        "pinmame:corv_lx2",
+        "pinmame:corv_px3",
+        "pinmame:corv_px4",
+        "pinmame:corv_px5"
+      ],
+      "root_romset": "pinmame:corv_21",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/corv.c:405",
+        "src/wpc/sims/wpc/prelim/corv.c:312"
+      ],
+      "title_id": "corvette"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "cftbl",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1993,
+      "game_prefix": "cftbl",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-218",
+      "model_numbers": [
+        {
+          "model_number": "WPC-218",
+          "refs": [
+            "src/wpc/driver.c:3046"
+          ]
+        }
+      ],
+      "name": "Creature from the Black Lagoon",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Creature from the Black Lagoon",
+      "revisions": [
+        "creature-from-the-black-lagoon@d-2-led-ghost-fix",
+        "creature-from-the-black-lagoon@d-3-led-ghost-fix",
+        "creature-from-the-black-lagoon@d-4-led-ghost-fix",
+        "creature-from-the-black-lagoon@l-2",
+        "creature-from-the-black-lagoon@l-3",
+        "creature-from-the-black-lagoon@l-4",
+        "creature-from-the-black-lagoon@l-4c-competition-led-ghost-mod",
+        "creature-from-the-black-lagoon@p-3-prototype-sp-1"
+      ],
+      "romsets": [
+        "pinmame:cftbl_d2",
+        "pinmame:cftbl_d3",
+        "pinmame:cftbl_d4",
+        "pinmame:cftbl_l2",
+        "pinmame:cftbl_l3",
+        "pinmame:cftbl_l4",
+        "pinmame:cftbl_l4c",
+        "pinmame:cftbl_p3"
+      ],
+      "root_romset": "pinmame:cftbl_l4",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/cftbl.c:434",
+        "src/wpc/sims/wpc/full/cftbl.c:381"
+      ],
+      "title_id": "creature-from-the-black-lagoon"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "dm",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "dm",
+      "generation": {
+        "flags": [
+          "GEN_WPCDCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDCS"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-528",
+      "model_numbers": [
+        {
+          "model_number": "WPC-528",
+          "refs": [
+            "src/wpc/driver.c:3169"
+          ]
+        }
+      ],
+      "name": "Demolition Man",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Demolition Man",
+      "revisions": [
+        "demolition-man@da-1-led-ghost-fix",
+        "demolition-man@dh-5-led-ghost-fix",
+        "demolition-man@dh-5b-coin-play-led-ghost-fix",
+        "demolition-man@dx-3-led-ghost-fix",
+        "demolition-man@dx-4-led-ghost-fix",
+        "demolition-man@freewpc-demolition-time-0.99",
+        "demolition-man@freewpc-demolition-time-1.01",
+        "demolition-man@h-5",
+        "demolition-man@h-5b-coin-play",
+        "demolition-man@h-6",
+        "demolition-man@h-6b-coin-play",
+        "demolition-man@h-6c-competition-mod",
+        "demolition-man@la-1",
+        "demolition-man@lx-3",
+        "demolition-man@lx-4",
+        "demolition-man@lx-4c-competition-led-ghost-mod",
+        "demolition-man@pa-2-prototype",
+        "demolition-man@pa-3-led-ghost-fix",
+        "demolition-man@px-5-prototype",
+        "demolition-man@px-6-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:dm_da1",
+        "pinmame:dm_dh5",
+        "pinmame:dm_dh5b",
+        "pinmame:dm_dt099",
+        "pinmame:dm_dt101",
+        "pinmame:dm_dx3",
+        "pinmame:dm_dx4",
+        "pinmame:dm_h5",
+        "pinmame:dm_h5b",
+        "pinmame:dm_h6",
+        "pinmame:dm_h6b",
+        "pinmame:dm_h6c",
+        "pinmame:dm_la1",
+        "pinmame:dm_lx3",
+        "pinmame:dm_lx4",
+        "pinmame:dm_lx4c",
+        "pinmame:dm_pa2",
+        "pinmame:dm_pa3",
+        "pinmame:dm_px5",
+        "pinmame:dm_px6"
+      ],
+      "root_romset": "pinmame:dm_lx4",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-dcs",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCDCS with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/dm.c:519",
+        "src/wpc/sims/wpc/full/dm.c:498"
+      ],
+      "title_id": "demolition-man"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "dh",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "dh",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-530",
+      "model_numbers": [
+        {
+          "model_number": "WPC-530",
+          "refs": [
+            "src/wpc/driver.c:3272"
+          ]
+        }
+      ],
+      "name": "Dirty Harry",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Dirty Harry",
+      "revisions": [
+        "dirty-harry@dx-2-led-ghost-fix",
+        "dirty-harry@lf-2-french",
+        "dirty-harry@lx-2"
+      ],
+      "romsets": [
+        "pinmame:dh_dx2",
+        "pinmame:dh_lf2",
+        "pinmame:dh_lx2"
+      ],
+      "root_romset": "pinmame:dh_lx2",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/dh.c:277",
+        "src/wpc/sims/wpc/prelim/dh.c:250"
+      ],
+      "title_id": "dirty-harry"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "dw",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1992,
+      "game_prefix": "dw",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-206",
+      "model_numbers": [
+        {
+          "model_number": "WPC-206",
+          "refs": [
+            "src/wpc/driver.c:3040"
+          ]
+        }
+      ],
+      "name": "Doctor Who",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Doctor Who",
+      "revisions": [
+        "doctor-who@d-1-led-ghost-fix",
+        "doctor-who@d-2-led-ghost-fix",
+        "doctor-who@l-1",
+        "doctor-who@l-2",
+        "doctor-who@p-5-prototype",
+        "doctor-who@p-6-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:dw_d1",
+        "pinmame:dw_d2",
+        "pinmame:dw_l1",
+        "pinmame:dw_l2",
+        "pinmame:dw_p5",
+        "pinmame:dw_p6"
+      ],
+      "root_romset": "pinmame:dw_l2",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/dw.c:340",
+        "src/wpc/sims/wpc/prelim/dw.c:304"
+      ],
+      "title_id": "doctor-who"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "dd",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": null,
+        "kind": "segment",
+        "layout": "disp16oneline",
+        "layouts_in_title": [
+          "disp16oneline"
+        ],
+        "width": null
+      },
+      "first_year": 1990,
+      "game_prefix": "dd",
+      "generation": {
+        "flags": [
+          "GEN_WPCALPHA_1"
+        ],
+        "flags_in_title": [
+          "GEN_WPCALPHA_1"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-2016",
+      "model_numbers": [
+        {
+          "model_number": "WPC-2016",
+          "refs": [
+            "src/wpc/driver.c:2903"
+          ]
+        }
+      ],
+      "name": "Dr. Dude",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Dr. Dude",
+      "revisions": [
+        "dr-dude@pa-6-wpc-prototype",
+        "dr-dude@pa-7-wpc-prototype"
+      ],
+      "romsets": [
+        "pinmame:dd_p06",
+        "pinmame:dd_p7"
+      ],
+      "root_romset": "pinmame:dd_p06",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "alphanumeric display generation (GEN_WPCALPHA_1)",
+            "rule": "alphanumeric-generation"
+          },
+          {
+            "reason": "display layout disp16oneline has no dot matrix",
+            "rule": "no-dot-matrix"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/dd_wpc.c:418",
+        "src/wpc/sims/wpc/full/dd_wpc.c:403"
+      ],
+      "title_id": "dr-dude"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ft",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1992,
+      "game_prefix": "ft",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-505",
+      "model_numbers": [
+        {
+          "model_number": "WPC-505",
+          "refs": [
+            "src/wpc/driver.c:3031"
+          ]
+        }
+      ],
+      "name": "Fish Tales",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Fish Tales",
+      "revisions": [
+        "fish-tales@d-5-led-ghost-fix",
+        "fish-tales@d-6-text-size-patch-led-ghost-fix",
+        "fish-tales@l-3",
+        "fish-tales@l-4",
+        "fish-tales@l-5",
+        "fish-tales@l-5-text-size-patch",
+        "fish-tales@p-2-prototype",
+        "fish-tales@p-4-prototype",
+        "fish-tales@p-5-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:ft_d5",
+        "pinmame:ft_d6",
+        "pinmame:ft_l3",
+        "pinmame:ft_l4",
+        "pinmame:ft_l5",
+        "pinmame:ft_l5p",
+        "pinmame:ft_p2",
+        "pinmame:ft_p4",
+        "pinmame:ft_p5"
+      ],
+      "root_romset": "pinmame:ft_l5",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/ft.c:491",
+        "src/wpc/sims/wpc/full/ft.c:451"
+      ],
+      "title_id": "fish-tales"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "fh",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": null,
+        "kind": "segment",
+        "layout": "wpc_dispAlpha",
+        "layouts_in_title": [
+          "wpc_dispAlpha"
+        ],
+        "width": null
+      },
+      "first_year": 1992,
+      "game_prefix": "fh",
+      "generation": {
+        "flags": [
+          "GEN_WPCALPHA_2"
+        ],
+        "flags_in_title": [
+          "GEN_WPCALPHA_1",
+          "GEN_WPCALPHA_2"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-503",
+      "model_numbers": [
+        {
+          "model_number": "WPC-503",
+          "refs": [
+            "src/wpc/driver.c:2905"
+          ]
+        }
+      ],
+      "name": "Funhouse",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Funhouse",
+      "revisions": [
+        "funhouse@9.05h",
+        "funhouse@9.05h-ballsaver-mod",
+        "funhouse@9.06h-coin-play",
+        "funhouse@9.07h-ballsaver-mod",
+        "funhouse@d-3-led-ghost-fix",
+        "funhouse@d-4-led-ghost-fix",
+        "funhouse@d-5-led-ghost-fix",
+        "funhouse@d-9-sl-3-improved-german-translation-mod-led-ghost-fix",
+        "funhouse@d-9-sl-3-led-ghost-fix",
+        "funhouse@freewpc-0.91",
+        "funhouse@l-2",
+        "funhouse@l-2-prototype-pa-1-system-11-sound",
+        "funhouse@l-3",
+        "funhouse@l-4",
+        "funhouse@l-5",
+        "funhouse@l-9-sl-3",
+        "funhouse@l-9-sl-3-improved-german-translation-mod"
+      ],
+      "romsets": [
+        "pinmame:fh_905h",
+        "pinmame:fh_905hbs",
+        "pinmame:fh_906h",
+        "pinmame:fh_907h",
+        "pinmame:fh_d3",
+        "pinmame:fh_d4",
+        "pinmame:fh_d5",
+        "pinmame:fh_d9",
+        "pinmame:fh_d9b",
+        "pinmame:fh_f91",
+        "pinmame:fh_l2",
+        "pinmame:fh_l3",
+        "pinmame:fh_l4",
+        "pinmame:fh_l5",
+        "pinmame:fh_l9",
+        "pinmame:fh_l9b",
+        "pinmame:fh_pa1"
+      ],
+      "root_romset": "pinmame:fh_l9",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+            "rule": "alphanumeric-generation"
+          },
+          {
+            "reason": "display layout wpc_dispAlpha has no dot matrix",
+            "rule": "no-dot-matrix"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/fh.c:691",
+        "src/wpc/sims/wpc/full/fh.c:640"
+      ],
+      "title_id": "funhouse"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "gi",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1992,
+      "game_prefix": "gi",
+      "generation": {
+        "flags": [
+          "GEN_WPCDMD"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDMD"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-203",
+      "model_numbers": [
+        {
+          "model_number": "WPC-203",
+          "refs": [
+            "src/wpc/driver.c:2968"
+          ]
+        }
+      ],
+      "name": "Gilligan's Island",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Gilligan's Island",
+      "revisions": [
+        "gilligans-island@d-3-led-ghost-fix",
+        "gilligans-island@d-4-led-ghost-fix",
+        "gilligans-island@d-6-led-ghost-fix",
+        "gilligans-island@d-9-led-ghost-fix",
+        "gilligans-island@l-3",
+        "gilligans-island@l-4",
+        "gilligans-island@l-6",
+        "gilligans-island@l-8",
+        "gilligans-island@l-9"
+      ],
+      "romsets": [
+        "pinmame:gi_d3",
+        "pinmame:gi_d4",
+        "pinmame:gi_d6",
+        "pinmame:gi_d9",
+        "pinmame:gi_l3",
+        "pinmame:gi_l4",
+        "pinmame:gi_l6",
+        "pinmame:gi_l8",
+        "pinmame:gi_l9"
+      ],
+      "root_romset": "pinmame:gi_l9",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-dmd",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCDMD with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/gi.c:481",
+        "src/wpc/sims/wpc/full/gi.c:468"
+      ],
+      "title_id": "gilligans-island"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "hd",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": null,
+        "kind": "segment",
+        "layout": "disphd",
+        "layouts_in_title": [
+          "disphd"
+        ],
+        "width": null
+      },
+      "first_year": 1991,
+      "game_prefix": "hd",
+      "generation": {
+        "flags": [
+          "GEN_WPCALPHA_2"
+        ],
+        "flags_in_title": [
+          "GEN_WPCALPHA_2"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-201",
+      "model_numbers": [
+        {
+          "model_number": "WPC-201",
+          "refs": [
+            "src/wpc/driver.c:2936"
+          ]
+        }
+      ],
+      "name": "Harley-Davidson",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Harley-Davidson",
+      "revisions": [
+        "harley-davidson@d-1-led-ghost-fix",
+        "harley-davidson@d-2-led-ghost-fix",
+        "harley-davidson@d-3-led-ghost-fix",
+        "harley-davidson@l-1",
+        "harley-davidson@l-2",
+        "harley-davidson@l-3"
+      ],
+      "romsets": [
+        "pinmame:hd_d1",
+        "pinmame:hd_d2",
+        "pinmame:hd_d3",
+        "pinmame:hd_l1",
+        "pinmame:hd_l2",
+        "pinmame:hd_l3"
+      ],
+      "root_romset": "pinmame:hd_l3",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+            "rule": "alphanumeric-generation"
+          },
+          {
+            "reason": "display layout disphd has no dot matrix",
+            "rule": "no-dot-matrix"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/hd.c:402",
+        "src/wpc/sims/wpc/full/hd.c:358"
+      ],
+      "title_id": "harley-davidson"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "hshot",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1992,
+      "game_prefix": "hshot",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Midway",
+      "manufacturer_letter": "M",
+      "model_number": "WPC-617",
+      "model_numbers": [
+        {
+          "model_number": "WPC-617",
+          "refs": [
+            "src/wpc/driver.c:3056"
+          ]
+        }
+      ],
+      "name": "Hot Shot Basketball",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Midway' is an official WPC manufacturer name",
+      "pinmame_name": "Hot Shot Basketball",
+      "revisions": [
+        "hot-shot-basketball@p-8-prototype",
+        "hot-shot-basketball@p-9-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:hshot_p8",
+        "pinmame:hshot_p9"
+      ],
+      "root_romset": "pinmame:hshot_p8",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+            "rule": "non-pinball-file"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/bowlgames.c:552",
+        "src/wpc/bowlgames.c:547"
+      ],
+      "title_id": "hot-shot-basketball"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "hurr",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1991,
+      "game_prefix": "hurr",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-512",
+      "model_numbers": [
+        {
+          "model_number": "WPC-512",
+          "refs": [
+            "src/wpc/driver.c:2945"
+          ]
+        }
+      ],
+      "name": "Hurricane",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Hurricane",
+      "revisions": [
+        "hurricane@d-2-led-ghost-fix",
+        "hurricane@d-2-led-ghost-fix-ball-saver-mod",
+        "hurricane@l-2"
+      ],
+      "romsets": [
+        "pinmame:hurr_d2",
+        "pinmame:hurr_d2bs",
+        "pinmame:hurr_l2"
+      ],
+      "root_romset": "pinmame:hurr_l2",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/hurr.c:353",
+        "src/wpc/sims/wpc/full/hurr.c:327"
+      ],
+      "title_id": "hurricane"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ij",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1993,
+      "game_prefix": "ij",
+      "generation": {
+        "flags": [
+          "GEN_WPCDCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDCS"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-517",
+      "model_numbers": [
+        {
+          "model_number": "WPC-517",
+          "refs": [
+            "src/wpc/driver.c:3114"
+          ]
+        }
+      ],
+      "name": "Indiana Jones: The Pinball Adventure",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Indiana Jones: The Pinball Adventure",
+      "revisions": [
+        "indiana-jones-the-pinball-adventure@d-3-led-ghost-fix",
+        "indiana-jones-the-pinball-adventure@d-4-led-ghost-fix",
+        "indiana-jones-the-pinball-adventure@d-5-led-ghost-fix",
+        "indiana-jones-the-pinball-adventure@d-6-led-ghost-fix",
+        "indiana-jones-the-pinball-adventure@d-7-led-ghost-fix",
+        "indiana-jones-the-pinball-adventure@dg-7-led-ghost-fix",
+        "indiana-jones-the-pinball-adventure@hk-1-no-hate-speech",
+        "indiana-jones-the-pinball-adventure@i-1-no-hate-speech-led-ghost-fix",
+        "indiana-jones-the-pinball-adventure@l-3",
+        "indiana-jones-the-pinball-adventure@l-4",
+        "indiana-jones-the-pinball-adventure@l-5",
+        "indiana-jones-the-pinball-adventure@l-6",
+        "indiana-jones-the-pinball-adventure@l-7",
+        "indiana-jones-the-pinball-adventure@lg-7-german",
+        "indiana-jones-the-pinball-adventure@p-2-prototype"
+      ],
+      "romsets": [
+        "pinmame:ij_d3",
+        "pinmame:ij_d4",
+        "pinmame:ij_d5",
+        "pinmame:ij_d6",
+        "pinmame:ij_d7",
+        "pinmame:ij_dg7",
+        "pinmame:ij_h1",
+        "pinmame:ij_i1",
+        "pinmame:ij_l3",
+        "pinmame:ij_l4",
+        "pinmame:ij_l5",
+        "pinmame:ij_l6",
+        "pinmame:ij_l7",
+        "pinmame:ij_lg7",
+        "pinmame:ij_p2"
+      ],
+      "root_romset": "pinmame:ij_l7",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-dcs",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCDCS with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/ij.c:751",
+        "src/wpc/sims/wpc/full/ij.c:598"
+      ],
+      "title_id": "indiana-jones-the-pinball-adventure"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "i500",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "i500",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-526",
+      "model_numbers": [
+        {
+          "model_number": "WPC-526",
+          "refs": [
+            "src/wpc/driver.c:3298"
+          ]
+        }
+      ],
+      "name": "Indianapolis 500",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Indianapolis 500",
+      "revisions": [
+        "indianapolis-500@1.0r",
+        "indianapolis-500@1.1-belgian",
+        "indianapolis-500@1.1r"
+      ],
+      "romsets": [
+        "pinmame:i500_10r",
+        "pinmame:i500_11b",
+        "pinmame:i500_11r"
+      ],
+      "root_romset": "pinmame:i500_11r",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/i500.c:303",
+        "src/wpc/sims/wpc/prelim/i500.c:273"
+      ],
+      "title_id": "indianapolis-500"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "jb",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "jb",
+      "generation": {
+        "flags": [
+          "GEN_WPC95DCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95DCS"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-551",
+      "model_numbers": [
+        {
+          "model_number": "WPC-551",
+          "refs": [
+            "src/wpc/driver.c:3301"
+          ]
+        }
+      ],
+      "name": "Jack*Bot",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Jack*Bot",
+      "revisions": [
+        "jack-bot@0.4a-prototype",
+        "jack-bot@1.01b-belgian-canadian-led-ghost-fix",
+        "jack-bot@1.01r-led-ghost-fix",
+        "jack-bot@1.0b-belgian-canadian",
+        "jack-bot@1.0r"
+      ],
+      "romsets": [
+        "pinmame:jb_04a",
+        "pinmame:jb_101b",
+        "pinmame:jb_101r",
+        "pinmame:jb_10b",
+        "pinmame:jb_10r"
+      ],
+      "root_romset": "pinmame:jb_10r",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95-dcs",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95DCS with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/jb.c:299",
+        "src/wpc/sims/wpc/prelim/jb.c:256"
+      ],
+      "title_id": "jack-bot"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "jm",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "jm",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-542",
+      "model_numbers": [
+        {
+          "model_number": "WPC-542",
+          "refs": [
+            "src/wpc/driver.c:3306"
+          ]
+        }
+      ],
+      "name": "Johnny Mnemonic",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Johnny Mnemonic",
+      "revisions": [
+        "johnny-mnemonic@0.5r-prototype",
+        "johnny-mnemonic@1.2b-belgian",
+        "johnny-mnemonic@1.2r"
+      ],
+      "romsets": [
+        "pinmame:jm_05r",
+        "pinmame:jm_12b",
+        "pinmame:jm_12r"
+      ],
+      "root_romset": "pinmame:jm_12r",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/jm.c:284",
+        "src/wpc/sims/wpc/prelim/jm.c:251"
+      ],
+      "title_id": "johnny-mnemonic"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "jd",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1993,
+      "game_prefix": "jd",
+      "generation": {
+        "flags": [
+          "GEN_WPCDCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDCS"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-220",
+      "model_numbers": [
+        {
+          "model_number": "WPC-220",
+          "refs": [
+            "src/wpc/driver.c:3129"
+          ]
+        }
+      ],
+      "name": "Judge Dredd",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Judge Dredd",
+      "revisions": [
+        "judge-dredd@d-1-led-ghost-fix",
+        "judge-dredd@d-4-led-ghost-fix",
+        "judge-dredd@d-5-led-ghost-fix",
+        "judge-dredd@d-6-led-ghost-fix",
+        "judge-dredd@d-7-led-ghost-fix",
+        "judge-dredd@l-1",
+        "judge-dredd@l-1at-mod",
+        "judge-dredd@l-1d-mod",
+        "judge-dredd@l-4",
+        "judge-dredd@l-5",
+        "judge-dredd@l-6",
+        "judge-dredd@l-7"
+      ],
+      "romsets": [
+        "pinmame:jd_d1",
+        "pinmame:jd_d4",
+        "pinmame:jd_d5",
+        "pinmame:jd_d6",
+        "pinmame:jd_d7",
+        "pinmame:jd_l1",
+        "pinmame:jd_l1at",
+        "pinmame:jd_l1d",
+        "pinmame:jd_l4",
+        "pinmame:jd_l5",
+        "pinmame:jd_l6",
+        "pinmame:jd_l7"
+      ],
+      "root_romset": "pinmame:jd_l7",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-dcs",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCDCS with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/jd.c:481",
+        "src/wpc/sims/wpc/full/jd.c:464"
+      ],
+      "title_id": "judge-dredd"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "jy",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1996,
+      "game_prefix": "jy",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-552",
+      "model_numbers": [
+        {
+          "model_number": "WPC-552",
+          "refs": [
+            "src/wpc/driver.c:3361"
+          ]
+        }
+      ],
+      "name": "Junk Yard",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Junk Yard",
+      "revisions": [
+        "junk-yard@0.3-prototype",
+        "junk-yard@1.1",
+        "junk-yard@1.2",
+        "junk-yard@1.2c-competition-mod"
+      ],
+      "romsets": [
+        "pinmame:jy_03",
+        "pinmame:jy_11",
+        "pinmame:jy_12",
+        "pinmame:jy_12c"
+      ],
+      "root_romset": "pinmame:jy_12",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/jy.c:280",
+        "src/wpc/sims/wpc/prelim/jy.c:248"
+      ],
+      "title_id": "junk-yard"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "lc",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1996,
+      "game_prefix": "lc",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-107",
+      "model_numbers": [
+        {
+          "model_number": "WPC-107",
+          "refs": [
+            "src/wpc/driver.c:3334"
+          ]
+        }
+      ],
+      "name": "League Champ",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "League Champ",
+      "revisions": [
+        "league-champ@1.1"
+      ],
+      "romsets": [
+        "pinmame:lc_11"
+      ],
+      "root_romset": "pinmame:lc_11",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+            "rule": "non-pinball-file"
+          },
+          {
+            "reason": "name or driver comment says 'Shuffle Alley'",
+            "rule": "non-pinball-word"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/bowlgames.c:683",
+        "src/wpc/bowlgames.c:677"
+      ],
+      "title_id": "league-champ"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "mm",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1997,
+      "game_prefix": "mm",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-559",
+      "model_numbers": [
+        {
+          "model_number": "WPC-559",
+          "refs": [
+            "src/wpc/driver.c:3375"
+          ]
+        }
+      ],
+      "name": "Medieval Madness",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Medieval Madness",
+      "revisions": [
+        "medieval-madness@0.50-prototype",
+        "medieval-madness@1.0",
+        "medieval-madness@1.0-pinball-fx",
+        "medieval-madness@1.0-ultrapin",
+        "medieval-madness@1.09",
+        "medieval-madness@1.09b",
+        "medieval-madness@1.09c-profanity"
+      ],
+      "romsets": [
+        "pinmame:mm_05",
+        "pinmame:mm_10",
+        "pinmame:mm_109",
+        "pinmame:mm_109b",
+        "pinmame:mm_109c",
+        "pinmame:mm_10pfx",
+        "pinmame:mm_10u"
+      ],
+      "root_romset": "pinmame:mm_10",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/mm.c:480",
+        "src/wpc/sims/wpc/full/mm.c:465"
+      ],
+      "title_id": "medieval-madness"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "mb",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1998,
+      "game_prefix": "mb",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-565",
+      "model_numbers": [
+        {
+          "model_number": "WPC-565",
+          "refs": [
+            "src/wpc/driver.c:3396"
+          ]
+        }
+      ],
+      "name": "Monster Bash",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Monster Bash",
+      "revisions": [
+        "monster-bash@0.5-prototype",
+        "monster-bash@1.0",
+        "monster-bash@1.06",
+        "monster-bash@1.06b"
+      ],
+      "romsets": [
+        "pinmame:mb_05",
+        "pinmame:mb_10",
+        "pinmame:mb_106",
+        "pinmame:mb_106b"
+      ],
+      "root_romset": "pinmame:mb_10",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/mb.c:298",
+        "src/wpc/sims/wpc/prelim/mb.c:277"
+      ],
+      "title_id": "monster-bash"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "nbaf",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "nbaf_dispDMD",
+        "layouts_in_title": [
+          "nbaf_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1997,
+      "game_prefix": "nbaf",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-553",
+      "model_numbers": [
+        {
+          "model_number": "WPC-553",
+          "refs": [
+            "src/wpc/driver.c:3367"
+          ]
+        }
+      ],
+      "name": "NBA Fastbreak",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "NBA Fastbreak",
+      "revisions": [
+        "nba-fastbreak@1.1-s0.4",
+        "nba-fastbreak@1.1-s1.0",
+        "nba-fastbreak@1.1-s2.0-german",
+        "nba-fastbreak@1.15-s1.0",
+        "nba-fastbreak@2.1-s3.0-english-german",
+        "nba-fastbreak@2.2-s3.0-english-german",
+        "nba-fastbreak@2.3-s3.0-english-german",
+        "nba-fastbreak@3.1-s3.0-english-german"
+      ],
+      "romsets": [
+        "pinmame:nbaf_11",
+        "pinmame:nbaf_115",
+        "pinmame:nbaf_11a",
+        "pinmame:nbaf_11s",
+        "pinmame:nbaf_21",
+        "pinmame:nbaf_22",
+        "pinmame:nbaf_23",
+        "pinmame:nbaf_31"
+      ],
+      "root_romset": "pinmame:nbaf_31",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/nbaf.c:514",
+        "src/wpc/sims/wpc/full/nbaf.c:483"
+      ],
+      "title_id": "nba-fastbreak"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "nf",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "nf",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-525",
+      "model_numbers": [
+        {
+          "model_number": "WPC-525",
+          "refs": [
+            "src/wpc/driver.c:3289"
+          ]
+        }
+      ],
+      "name": "No Fear: Dangerous Sports",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "No Fear: Dangerous Sports",
+      "revisions": [
+        "no-fear-dangerous-sports@0.8x-export-prototype-s1.0",
+        "no-fear-dangerous-sports@1.01f-led-ghost-fix-s1.0",
+        "no-fear-dangerous-sports@1.0f-french-s1.0",
+        "no-fear-dangerous-sports@1.1x-export-s1.1",
+        "no-fear-dangerous-sports@2.0-s1.1",
+        "no-fear-dangerous-sports@2.2-s1.1",
+        "no-fear-dangerous-sports@2.3-s1.1",
+        "no-fear-dangerous-sports@2.3f-french-s1.1",
+        "no-fear-dangerous-sports@2.3x-export-s1.1"
+      ],
+      "romsets": [
+        "pinmame:nf_08x",
+        "pinmame:nf_101",
+        "pinmame:nf_10f",
+        "pinmame:nf_11x",
+        "pinmame:nf_20",
+        "pinmame:nf_22",
+        "pinmame:nf_23",
+        "pinmame:nf_23f",
+        "pinmame:nf_23x"
+      ],
+      "root_romset": "pinmame:nf_23x",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/nf.c:336",
+        "src/wpc/sims/wpc/prelim/nf.c:249"
+      ],
+      "title_id": "no-fear-dangerous-sports"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ngg",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1997,
+      "game_prefix": "ngg",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-561",
+      "model_numbers": [
+        {
+          "model_number": "WPC-561",
+          "refs": [
+            "src/wpc/driver.c:3389"
+          ]
+        }
+      ],
+      "name": "No Good Gofers",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "No Good Gofers",
+      "revisions": [
+        "no-good-gofers@1.0",
+        "no-good-gofers@1.2",
+        "no-good-gofers@1.3",
+        "no-good-gofers@p0.6-prototype"
+      ],
+      "romsets": [
+        "pinmame:ngg_10",
+        "pinmame:ngg_12",
+        "pinmame:ngg_13",
+        "pinmame:ngg_p06"
+      ],
+      "root_romset": "pinmame:ngg_13",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/ngg.c:597",
+        "src/wpc/sims/wpc/full/ngg.c:559"
+      ],
+      "title_id": "no-good-gofers"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ph",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 64,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD64",
+        "layouts_in_title": [
+          "wpc_dispDMD64"
+        ],
+        "width": 128
+      },
+      "first_year": 1996,
+      "game_prefix": "ph",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-901",
+      "model_numbers": [
+        {
+          "model_number": "WPC-901",
+          "refs": [
+            "src/wpc/driver.c:3366"
+          ]
+        }
+      ],
+      "name": "Phantom Haus",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Phantom Haus",
+      "revisions": [
+        "phantom-haus@0.4-prototype"
+      ],
+      "romsets": [
+        "pinmame:ph_04"
+      ],
+      "root_romset": "pinmame:ph_04",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "display layout wpc_dispDMD64 is 128x64, not 128x32",
+            "rule": "other-display-size"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/wpcgames.c:132",
+        "src/wpc/wpcgames.c:79"
+      ],
+      "title_id": "phantom-haus"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "pop",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "pop",
+      "generation": {
+        "flags": [
+          "GEN_WPCDCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDCS"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-522",
+      "model_numbers": [
+        {
+          "model_number": "WPC-522",
+          "refs": [
+            "src/wpc/driver.c:3163"
+          ]
+        }
+      ],
+      "name": "Popeye Saves The Earth",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Popeye Saves The Earth",
+      "revisions": [
+        "popeye-saves-the-earth@dx-5-led-ghost-fix",
+        "popeye-saves-the-earth@la-4",
+        "popeye-saves-the-earth@lx-4",
+        "popeye-saves-the-earth@lx-5",
+        "popeye-saves-the-earth@pa-3-prototype",
+        "popeye-saves-the-earth@pa-4-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:pop_dx5",
+        "pinmame:pop_la4",
+        "pinmame:pop_lx4",
+        "pinmame:pop_lx5",
+        "pinmame:pop_pa3",
+        "pinmame:pop_pa4"
+      ],
+      "root_romset": "pinmame:pop_lx5",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-dcs",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCDCS with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/pop.c:280",
+        "src/wpc/sims/wpc/prelim/pop.c:270"
+      ],
+      "title_id": "popeye-saves-the-earth"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "rs",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "rs",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-524",
+      "model_numbers": [
+        {
+          "model_number": "WPC-524",
+          "refs": [
+            "src/wpc/driver.c:3236"
+          ]
+        }
+      ],
+      "name": "Red and Ted's Road Show",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Red and Ted's Road Show",
+      "revisions": [
+        "red-and-teds-road-show@da-4-led-ghost-fix",
+        "red-and-teds-road-show@da-5-led-ghost-fix",
+        "red-and-teds-road-show@dx-2-led-ghost-fix",
+        "red-and-teds-road-show@dx-3-led-ghost-fix",
+        "red-and-teds-road-show@dx-4-led-ghost-fix",
+        "red-and-teds-road-show@dx-5-led-ghost-fix",
+        "red-and-teds-road-show@l-6",
+        "red-and-teds-road-show@l-6c-competition-mod",
+        "red-and-teds-road-show@la-4",
+        "red-and-teds-road-show@la-5",
+        "red-and-teds-road-show@lx-2",
+        "red-and-teds-road-show@lx-3",
+        "red-and-teds-road-show@lx-4",
+        "red-and-teds-road-show@lx-5",
+        "red-and-teds-road-show@pa-2-prototype"
+      ],
+      "romsets": [
+        "pinmame:rs_da4",
+        "pinmame:rs_da5",
+        "pinmame:rs_dx2",
+        "pinmame:rs_dx3",
+        "pinmame:rs_dx4",
+        "pinmame:rs_dx5",
+        "pinmame:rs_l6",
+        "pinmame:rs_l6c",
+        "pinmame:rs_la4",
+        "pinmame:rs_la5",
+        "pinmame:rs_lx2",
+        "pinmame:rs_lx3",
+        "pinmame:rs_lx4",
+        "pinmame:rs_lx5",
+        "pinmame:rs_pa2"
+      ],
+      "root_romset": "pinmame:rs_l6",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/rs.c:629",
+        "src/wpc/sims/wpc/full/rs.c:555"
+      ],
+      "title_id": "red-and-teds-road-show"
+    },
+    {
+      "aliases": [],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": null,
+      "game_prefix": "rush",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Astill Entertainment",
+      "manufacturer_letter": null,
+      "model_number": null,
+      "model_numbers": [],
+      "name": "Rush",
+      "origin": "community",
+      "origin_basis": "manufacturer field 'Astill Entertainment' is not an official WPC manufacturer name",
+      "pinmame_name": "Rush",
+      "revisions": [
+        "rush@1.0"
+      ],
+      "romsets": [
+        "pinmame:rush_10"
+      ],
+      "root_romset": "pinmame:rush_10",
+      "scope": {
+        "decision": "review",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "title manufacturer is not an official WPC manufacturer (Astill Entertainment)",
+            "rule": "community-or-homebrew-title"
+          },
+          {
+            "reason": "root set year is '20??'",
+            "rule": "year-unknown"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/wpcgames.c:241",
+        "src/wpc/wpcgames.c:238"
+      ],
+      "title_id": "rush"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "sc",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1998,
+      "game_prefix": "sc",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-903",
+      "model_numbers": [
+        {
+          "model_number": "WPC-903",
+          "refs": [
+            "src/wpc/driver.c:3336"
+          ]
+        }
+      ],
+      "name": "Safe Cracker",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Safe Cracker",
+      "revisions": [
+        "safe-cracker@0.91-prototype-s1.0",
+        "safe-cracker@1.0-s1.0",
+        "safe-cracker@1.4-s1.0",
+        "safe-cracker@1.7-no-percentaging-s1.0",
+        "safe-cracker@1.7-s1.0",
+        "safe-cracker@1.8-no-percentaging-s1.1",
+        "safe-cracker@1.8-no-percentaging-s2.4-german",
+        "safe-cracker@1.8-pinball-fx-s1.0",
+        "safe-cracker@1.8-s1.1",
+        "safe-cracker@1.8-s2.4-german"
+      ],
+      "romsets": [
+        "pinmame:sc_091",
+        "pinmame:sc_10",
+        "pinmame:sc_14",
+        "pinmame:sc_17",
+        "pinmame:sc_17n",
+        "pinmame:sc_18n11",
+        "pinmame:sc_18ns2",
+        "pinmame:sc_18pfx",
+        "pinmame:sc_18s11",
+        "pinmame:sc_18s2"
+      ],
+      "root_romset": "pinmame:sc_18s11",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/sc.c:288",
+        "src/wpc/sims/wpc/prelim/sc.c:268"
+      ],
+      "title_id": "safe-cracker"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ss",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1996,
+      "game_prefix": "ss",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-548",
+      "model_numbers": [
+        {
+          "model_number": "WPC-548",
+          "refs": [
+            "src/wpc/driver.c:3351"
+          ]
+        }
+      ],
+      "name": "Scared Stiff",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Scared Stiff",
+      "revisions": [
+        "scared-stiff@0.3-prototype",
+        "scared-stiff@1.1",
+        "scared-stiff@1.1-sound-1.0",
+        "scared-stiff@1.2",
+        "scared-stiff@1.4",
+        "scared-stiff@1.5",
+        "scared-stiff@d.01r-prototype-coin-play-sound-0.25",
+        "scared-stiff@d.01r-prototype-sound-0.25"
+      ],
+      "romsets": [
+        "pinmame:ss_01",
+        "pinmame:ss_01b",
+        "pinmame:ss_03",
+        "pinmame:ss_11",
+        "pinmame:ss_11s10",
+        "pinmame:ss_12",
+        "pinmame:ss_14",
+        "pinmame:ss_15"
+      ],
+      "root_romset": "pinmame:ss_15",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/ss.c:415",
+        "src/wpc/sims/wpc/full/ss.c:368"
+      ],
+      "title_id": "scared-stiff"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "sf",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1991,
+      "game_prefix": "sf",
+      "generation": {
+        "flags": [
+          "GEN_WPCDMD"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDMD"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-601",
+      "model_numbers": [
+        {
+          "model_number": "WPC-601",
+          "refs": [
+            "src/wpc/driver.c:2943"
+          ]
+        }
+      ],
+      "name": "Slugfest",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Slugfest",
+      "revisions": [
+        "slugfest@d-1-led-ghost-fix",
+        "slugfest@l-1"
+      ],
+      "romsets": [
+        "pinmame:sf_d1",
+        "pinmame:sf_l1"
+      ],
+      "root_romset": "pinmame:sf_l1",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+            "rule": "non-pinball-file"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/bowlgames.c:501",
+        "src/wpc/bowlgames.c:490"
+      ],
+      "title_id": "slugfest"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "sttng",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "sttng",
+      "generation": {
+        "flags": [
+          "GEN_WPCDCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDCS"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-523",
+      "model_numbers": [
+        {
+          "model_number": "WPC-523",
+          "refs": [
+            "src/wpc/driver.c:3143"
+          ]
+        }
+      ],
+      "name": "Star Trek: The Next Generation",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Star Trek: The Next Generation",
+      "revisions": [
+        "star-trek-the-next-generation@dx-1-led-ghost-fix",
+        "star-trek-the-next-generation@dx-2-led-ghost-fix",
+        "star-trek-the-next-generation@dx-7-led-ghost-fix-sound-l-1",
+        "star-trek-the-next-generation@dx-7-led-ghost-fix-special-sound-l-1",
+        "star-trek-the-next-generation@hg-7-led-ghost-fix",
+        "star-trek-the-next-generation@la-7-sound-l-1",
+        "star-trek-the-next-generation@lg-7-german",
+        "star-trek-the-next-generation@lx-1",
+        "star-trek-the-next-generation@lx-2",
+        "star-trek-the-next-generation@lx-3",
+        "star-trek-the-next-generation@lx-5",
+        "star-trek-the-next-generation@lx-7-sound-l-1",
+        "star-trek-the-next-generation@lx-7-special-sound-l-1",
+        "star-trek-the-next-generation@lx-7c-competition-mod",
+        "star-trek-the-next-generation@lx-8-mod-special-sound-l-1",
+        "star-trek-the-next-generation@lx-9-mod-special-sound-l-1",
+        "star-trek-the-next-generation@p-4-prototype",
+        "star-trek-the-next-generation@p-5-prototype",
+        "star-trek-the-next-generation@p-6-led-ghost-fix",
+        "star-trek-the-next-generation@p-8-prototype"
+      ],
+      "romsets": [
+        "pinmame:sttng_d1",
+        "pinmame:sttng_d2",
+        "pinmame:sttng_d7",
+        "pinmame:sttng_dx",
+        "pinmame:sttng_g7",
+        "pinmame:sttng_h7",
+        "pinmame:sttng_l1",
+        "pinmame:sttng_l2",
+        "pinmame:sttng_l3",
+        "pinmame:sttng_l5",
+        "pinmame:sttng_l7",
+        "pinmame:sttng_l7c",
+        "pinmame:sttng_la7",
+        "pinmame:sttng_p4",
+        "pinmame:sttng_p5",
+        "pinmame:sttng_p6",
+        "pinmame:sttng_p8",
+        "pinmame:sttng_x7",
+        "pinmame:sttng_x8",
+        "pinmame:sttng_x9"
+      ],
+      "root_romset": "pinmame:sttng_l7",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-dcs",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCDCS with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/sttng.c:639",
+        "src/wpc/sims/wpc/full/sttng.c:600"
+      ],
+      "title_id": "star-trek-the-next-generation"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "strik",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1992,
+      "game_prefix": "strik",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-102",
+      "model_numbers": [
+        {
+          "model_number": "WPC-102",
+          "refs": [
+            "src/wpc/driver.c:2986"
+          ]
+        }
+      ],
+      "name": "Strike Master",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Strike Master",
+      "revisions": [
+        "strike-master@d-4-led-ghost-fix",
+        "strike-master@l-4"
+      ],
+      "romsets": [
+        "pinmame:strik_d4",
+        "pinmame:strik_l4"
+      ],
+      "root_romset": "pinmame:strik_l4",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "file header states it collects bowlers, shuffle alleys, pitch-and-bat and other non-pinball games",
+            "rule": "non-pinball-file"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/bowlgames.c:528",
+        "src/wpc/bowlgames.c:517"
+      ],
+      "title_id": "strike-master"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "totan",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1996,
+      "game_prefix": "totan",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-547",
+      "model_numbers": [
+        {
+          "model_number": "WPC-547",
+          "refs": [
+            "src/wpc/driver.c:3346"
+          ]
+        }
+      ],
+      "name": "Tales of the Arabian Nights",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Tales of the Arabian Nights",
+      "revisions": [
+        "tales-of-the-arabian-nights@0.4-prototype-s1.0",
+        "tales-of-the-arabian-nights@1.2-s1.0",
+        "tales-of-the-arabian-nights@1.3-s1.0",
+        "tales-of-the-arabian-nights@1.4-s1.1",
+        "tales-of-the-arabian-nights@1.5c-competition-mod-s1.1"
+      ],
+      "romsets": [
+        "pinmame:totan_04",
+        "pinmame:totan_12",
+        "pinmame:totan_13",
+        "pinmame:totan_14",
+        "pinmame:totan_15c"
+      ],
+      "root_romset": "pinmame:totan_14",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/totan.c:305",
+        "src/wpc/sims/wpc/prelim/totan.c:267"
+      ],
+      "title_id": "tales-of-the-arabian-nights"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "t2",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1991,
+      "game_prefix": "t2",
+      "generation": {
+        "flags": [
+          "GEN_WPCDMD"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDMD"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-513",
+      "model_numbers": [
+        {
+          "model_number": "WPC-513",
+          "refs": [
+            "src/wpc/driver.c:2948"
+          ]
+        }
+      ],
+      "name": "Terminator 2: Judgment Day",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Terminator 2: Judgment Day",
+      "revisions": [
+        "terminator-2-judgment-day@d-2-led-ghost-fix",
+        "terminator-2-judgment-day@d-3-led-ghost-fix",
+        "terminator-2-judgment-day@d-4-led-ghost-fix",
+        "terminator-2-judgment-day@d-6-led-ghost-fix",
+        "terminator-2-judgment-day@d-8-led-ghost-fix",
+        "terminator-2-judgment-day@freewpc-0.19",
+        "terminator-2-judgment-day@freewpc-0.20",
+        "terminator-2-judgment-day@freewpc-0.32",
+        "terminator-2-judgment-day@l-2-l-3-sound",
+        "terminator-2-judgment-day@l-2-p-1-sound",
+        "terminator-2-judgment-day@l-3",
+        "terminator-2-judgment-day@l-4",
+        "terminator-2-judgment-day@l-6",
+        "terminator-2-judgment-day@l-8",
+        "terminator-2-judgment-day@l-81-attract-sound-patch",
+        "terminator-2-judgment-day@l-82-attract-score-patch",
+        "terminator-2-judgment-day@l-83-profanity-bugfix-mod-led-ghost-fix",
+        "terminator-2-judgment-day@l-84-profanity-bugfix-mod-led-ghost-fix",
+        "terminator-2-judgment-day@p-2f-profanity",
+        "terminator-2-judgment-day@p-2g-profanity-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:t2_d2",
+        "pinmame:t2_d3",
+        "pinmame:t2_d4",
+        "pinmame:t2_d6",
+        "pinmame:t2_d8",
+        "pinmame:t2_f19",
+        "pinmame:t2_f20",
+        "pinmame:t2_f32",
+        "pinmame:t2_l2",
+        "pinmame:t2_l2sp1",
+        "pinmame:t2_l3",
+        "pinmame:t2_l4",
+        "pinmame:t2_l6",
+        "pinmame:t2_l8",
+        "pinmame:t2_l81",
+        "pinmame:t2_l82",
+        "pinmame:t2_l83",
+        "pinmame:t2_l84",
+        "pinmame:t2_p2f",
+        "pinmame:t2_p2g"
+      ],
+      "root_romset": "pinmame:t2_l8",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-dmd",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCDMD with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/t2.c:649",
+        "src/wpc/sims/wpc/full/t2.c:529"
+      ],
+      "title_id": "terminator-2-judgment-day"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "taf",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Addams Family, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Addams Family",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1992,
+      "game_prefix": "taf",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-217",
+      "model_numbers": [
+        {
+          "model_number": "WPC-217",
+          "refs": [
+            "src/wpc/driver.c:2988"
+          ]
+        }
+      ],
+      "name": "The Addams Family",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Addams Family, The",
+      "revisions": [
+        "the-addams-family@d-1-led-ghost-fix",
+        "the-addams-family@d-2-led-ghost-fix",
+        "the-addams-family@d-3-led-ghost-fix",
+        "the-addams-family@d-4-led-ghost-fix",
+        "the-addams-family@d-5-led-ghost-fix",
+        "the-addams-family@d-6-led-ghost-fix",
+        "the-addams-family@h-4",
+        "the-addams-family@i-4-led-ghost-fix",
+        "the-addams-family@i-4-led-ghost-fix-ballsaver-mod",
+        "the-addams-family@l-1",
+        "the-addams-family@l-2",
+        "the-addams-family@l-3",
+        "the-addams-family@l-4",
+        "the-addams-family@l-5",
+        "the-addams-family@l-5-prototype-d-7-led-ghost-fix",
+        "the-addams-family@l-5-prototype-d-7-led-ghost-fix-ballsaver-mod",
+        "the-addams-family@l-5-prototype-l-7",
+        "the-addams-family@l-5c-competition-led-ghost-mod",
+        "the-addams-family@l-6",
+        "the-addams-family@p-2-prototype",
+        "the-addams-family@p-3-prototype-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:taf_d1",
+        "pinmame:taf_d2",
+        "pinmame:taf_d3",
+        "pinmame:taf_d4",
+        "pinmame:taf_d5",
+        "pinmame:taf_d6",
+        "pinmame:taf_d7",
+        "pinmame:taf_d7bs",
+        "pinmame:taf_h4",
+        "pinmame:taf_i4",
+        "pinmame:taf_i4bs",
+        "pinmame:taf_l1",
+        "pinmame:taf_l2",
+        "pinmame:taf_l3",
+        "pinmame:taf_l4",
+        "pinmame:taf_l5",
+        "pinmame:taf_l5c",
+        "pinmame:taf_l6",
+        "pinmame:taf_l7",
+        "pinmame:taf_p2",
+        "pinmame:taf_p3"
+      ],
+      "root_romset": "pinmame:taf_l5",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/taf.c:529",
+        "src/wpc/sims/wpc/full/taf.c:441"
+      ],
+      "title_id": "the-addams-family"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "tafg",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Addams Family Special Collectors Edition / Gold, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Addams Family Special Collectors Edition / Gold",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "tafg",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-538",
+      "model_numbers": [
+        {
+          "model_number": "WPC-538",
+          "refs": [
+            "src/wpc/driver.c:3191"
+          ]
+        }
+      ],
+      "name": "The Addams Family Special Collectors Edition / Gold",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Addams Family Special Collectors Edition / Gold, The",
+      "revisions": [
+        "the-addams-family-special-collectors-edition-gold@da-2-led-ghost-fix",
+        "the-addams-family-special-collectors-edition-gold@da-3-led-ghost-fix",
+        "the-addams-family-special-collectors-edition-gold@dx-3-led-ghost-fix",
+        "the-addams-family-special-collectors-edition-gold@h-3",
+        "the-addams-family-special-collectors-edition-gold@i-3-led-ghost-fix",
+        "the-addams-family-special-collectors-edition-gold@i-3-led-ghost-fix-ballsaver-mod",
+        "the-addams-family-special-collectors-edition-gold@la-2",
+        "the-addams-family-special-collectors-edition-gold@la-3",
+        "the-addams-family-special-collectors-edition-gold@lx-3"
+      ],
+      "romsets": [
+        "pinmame:tafg_da2",
+        "pinmame:tafg_da3",
+        "pinmame:tafg_dx3",
+        "pinmame:tafg_h3",
+        "pinmame:tafg_i3",
+        "pinmame:tafg_i3bs",
+        "pinmame:tafg_la2",
+        "pinmame:tafg_la3",
+        "pinmame:tafg_lx3"
+      ],
+      "root_romset": "pinmame:tafg_lx3",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/taf.c:557",
+        "src/wpc/sims/wpc/full/taf.c:481"
+      ],
+      "title_id": "the-addams-family-special-collectors-edition-gold"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "cp",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Champion Pub, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Champion Pub",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1998,
+      "game_prefix": "cp",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-563",
+      "model_numbers": [
+        {
+          "model_number": "WPC-563",
+          "refs": [
+            "src/wpc/driver.c:3393"
+          ]
+        }
+      ],
+      "name": "The Champion Pub",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Champion Pub, The",
+      "revisions": [
+        "the-champion-pub@1.5",
+        "the-champion-pub@1.6",
+        "the-champion-pub@1.6-pinball-fx"
+      ],
+      "romsets": [
+        "pinmame:cp_15",
+        "pinmame:cp_16",
+        "pinmame:cp_16pfx"
+      ],
+      "root_romset": "pinmame:cp_16",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95 with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/cp.c:271",
+        "src/wpc/sims/wpc/prelim/cp.c:241"
+      ],
+      "title_id": "the-champion-pub"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "fs",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Flintstones, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Flintstones",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "fs",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-529",
+      "model_numbers": [
+        {
+          "model_number": "WPC-529",
+          "refs": [
+            "src/wpc/driver.c:3216"
+          ]
+        }
+      ],
+      "name": "The Flintstones",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Flintstones, The",
+      "revisions": [
+        "the-flintstones@dx-2-led-ghost-fix",
+        "the-flintstones@dx-4-led-ghost-fix",
+        "the-flintstones@dx-5-led-ghost-fix",
+        "the-flintstones@dx-5-sp-2-led-ghost-fix",
+        "the-flintstones@la-5",
+        "the-flintstones@lx-2",
+        "the-flintstones@lx-3",
+        "the-flintstones@lx-4",
+        "the-flintstones@lx-5",
+        "the-flintstones@lx-5-sp-2"
+      ],
+      "romsets": [
+        "pinmame:fs_dx2",
+        "pinmame:fs_dx4",
+        "pinmame:fs_dx5",
+        "pinmame:fs_la5",
+        "pinmame:fs_lx2",
+        "pinmame:fs_lx3",
+        "pinmame:fs_lx4",
+        "pinmame:fs_lx5",
+        "pinmame:fs_sp2",
+        "pinmame:fs_sp2d"
+      ],
+      "root_romset": "pinmame:fs_lx5",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/fs.c:284",
+        "src/wpc/sims/wpc/prelim/fs.c:270"
+      ],
+      "title_id": "the-flintstones"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "gw",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Getaway: High Speed II, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Getaway: High Speed II",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1992,
+      "game_prefix": "gw",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-504",
+      "model_numbers": [
+        {
+          "model_number": "WPC-504",
+          "refs": [
+            "src/wpc/driver.c:3009"
+          ]
+        }
+      ],
+      "name": "The Getaway: High Speed II",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Getaway: High Speed II, The",
+      "revisions": [
+        "the-getaway-high-speed-ii@d-1-led-ghost-fix",
+        "the-getaway-high-speed-ii@d-2-led-ghost-fix",
+        "the-getaway-high-speed-ii@d-3-led-ghost-fix",
+        "the-getaway-high-speed-ii@d-5-led-ghost-fix",
+        "the-getaway-high-speed-ii@l-1",
+        "the-getaway-high-speed-ii@l-2",
+        "the-getaway-high-speed-ii@l-3",
+        "the-getaway-high-speed-ii@l-5",
+        "the-getaway-high-speed-ii@l-5c-competition-mod",
+        "the-getaway-high-speed-ii@p-7-prototype",
+        "the-getaway-high-speed-ii@p-8-led-ghost-fix",
+        "the-getaway-high-speed-ii@p-b-prototype",
+        "the-getaway-high-speed-ii@p-c-prototype",
+        "the-getaway-high-speed-ii@p-d-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:gw_d1",
+        "pinmame:gw_d2",
+        "pinmame:gw_d3",
+        "pinmame:gw_d5",
+        "pinmame:gw_l1",
+        "pinmame:gw_l2",
+        "pinmame:gw_l3",
+        "pinmame:gw_l5",
+        "pinmame:gw_l5c",
+        "pinmame:gw_p7",
+        "pinmame:gw_p8",
+        "pinmame:gw_pb",
+        "pinmame:gw_pc",
+        "pinmame:gw_pd"
+      ],
+      "root_romset": "pinmame:gw_l5",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/gw.c:537",
+        "src/wpc/sims/wpc/full/gw.c:485"
+      ],
+      "title_id": "the-getaway-high-speed-ii"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "bop",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Machine: Bride of Pinbot, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Machine: Bride of Pinbot",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": null,
+        "kind": "segment",
+        "layout": "wpc_dispAlpha",
+        "layouts_in_title": [
+          "wpc_dispAlpha"
+        ],
+        "width": null
+      },
+      "first_year": 1992,
+      "game_prefix": "bop",
+      "generation": {
+        "flags": [
+          "GEN_WPCALPHA_2"
+        ],
+        "flags_in_title": [
+          "GEN_WPCALPHA_2"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-502",
+      "model_numbers": [
+        {
+          "model_number": "WPC-502",
+          "refs": [
+            "src/wpc/driver.c:2922"
+          ]
+        }
+      ],
+      "name": "The Machine: Bride of Pinbot",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Machine: Bride of Pinbot, The",
+      "revisions": [
+        "the-machine-bride-of-pinbot@d-2-led-ghost-fix",
+        "the-machine-bride-of-pinbot@d-3-led-ghost-fix",
+        "the-machine-bride-of-pinbot@d-4-led-ghost-fix",
+        "the-machine-bride-of-pinbot@d-5-led-ghost-fix",
+        "the-machine-bride-of-pinbot@d-6-led-ghost-fix",
+        "the-machine-bride-of-pinbot@d-7-led-ghost-fix",
+        "the-machine-bride-of-pinbot@d-8-led-ghost-fix",
+        "the-machine-bride-of-pinbot@l-2",
+        "the-machine-bride-of-pinbot@l-3",
+        "the-machine-bride-of-pinbot@l-4",
+        "the-machine-bride-of-pinbot@l-5",
+        "the-machine-bride-of-pinbot@l-6",
+        "the-machine-bride-of-pinbot@l-7",
+        "the-machine-bride-of-pinbot@l-8-billionaire-multiplayer-patch"
+      ],
+      "romsets": [
+        "pinmame:bop_d2",
+        "pinmame:bop_d3",
+        "pinmame:bop_d4",
+        "pinmame:bop_d5",
+        "pinmame:bop_d6",
+        "pinmame:bop_d7",
+        "pinmame:bop_d8",
+        "pinmame:bop_l2",
+        "pinmame:bop_l3",
+        "pinmame:bop_l4",
+        "pinmame:bop_l5",
+        "pinmame:bop_l6",
+        "pinmame:bop_l7",
+        "pinmame:bop_l8"
+      ],
+      "root_romset": "pinmame:bop_l7",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+            "rule": "alphanumeric-generation"
+          },
+          {
+            "reason": "display layout wpc_dispAlpha has no dot matrix",
+            "rule": "no-dot-matrix"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/bop.c:488",
+        "src/wpc/sims/wpc/full/bop.c:470"
+      ],
+      "title_id": "the-machine-bride-of-pinbot"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "pz",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Party Zone, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Party Zone",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1991,
+      "game_prefix": "pz",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-204",
+      "model_numbers": [
+        {
+          "model_number": "WPC-204",
+          "refs": [
+            "src/wpc/driver.c:2977"
+          ]
+        }
+      ],
+      "name": "The Party Zone",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Party Zone, The",
+      "revisions": [
+        "the-party-zone@d-1-led-ghost-fix",
+        "the-party-zone@d-2-led-ghost-fix",
+        "the-party-zone@d-3-led-ghost-fix",
+        "the-party-zone@f-4-fliptronic",
+        "the-party-zone@f-4-pinball-fx",
+        "the-party-zone@f-5-led-ghost-fix",
+        "the-party-zone@l-1",
+        "the-party-zone@l-2",
+        "the-party-zone@l-3"
+      ],
+      "romsets": [
+        "pinmame:pz_d1",
+        "pinmame:pz_d2",
+        "pinmame:pz_d3",
+        "pinmame:pz_f4",
+        "pinmame:pz_f4pfx",
+        "pinmame:pz_f5",
+        "pinmame:pz_l1",
+        "pinmame:pz_l2",
+        "pinmame:pz_l3"
+      ],
+      "root_romset": "pinmame:pz_f4",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/pz.c:594",
+        "src/wpc/sims/wpc/full/pz.c:532"
+      ],
+      "title_id": "the-party-zone"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ts",
+          "kind": "pinmame-game-prefix"
+        },
+        {
+          "alias": "Shadow, The",
+          "kind": "pinmame-name"
+        },
+        {
+          "alias": "Shadow",
+          "kind": "without-article"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "ts",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-532",
+      "model_numbers": [
+        {
+          "model_number": "WPC-532",
+          "refs": [
+            "src/wpc/driver.c:3252"
+          ]
+        }
+      ],
+      "name": "The Shadow",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Shadow, The",
+      "revisions": [
+        "the-shadow@da-2-led-ghost-fix",
+        "the-shadow@da-4-led-ghost-fix",
+        "the-shadow@da-6-led-ghost-fix",
+        "the-shadow@df-6-french-led-ghost-fix",
+        "the-shadow@dh-6-led-ghost-fix",
+        "the-shadow@dm-6-mild-led-ghost-fix",
+        "the-shadow@dx-4-led-ghost-fix",
+        "the-shadow@dx-5-led-ghost-fix",
+        "the-shadow@la-2",
+        "the-shadow@la-4",
+        "the-shadow@la-6",
+        "the-shadow@lf-4-french",
+        "the-shadow@lf-6-french",
+        "the-shadow@lh-6",
+        "the-shadow@lh-6-text-index-patch",
+        "the-shadow@lm-6-mild",
+        "the-shadow@lx-4",
+        "the-shadow@lx-5",
+        "the-shadow@pa-1-prototype",
+        "the-shadow@pa-2-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:ts_da2",
+        "pinmame:ts_da4",
+        "pinmame:ts_da6",
+        "pinmame:ts_df6",
+        "pinmame:ts_dh6",
+        "pinmame:ts_dm6",
+        "pinmame:ts_dx4",
+        "pinmame:ts_dx5",
+        "pinmame:ts_la2",
+        "pinmame:ts_la4",
+        "pinmame:ts_la6",
+        "pinmame:ts_lf4",
+        "pinmame:ts_lf6",
+        "pinmame:ts_lh6",
+        "pinmame:ts_lh6p",
+        "pinmame:ts_lm6",
+        "pinmame:ts_lx4",
+        "pinmame:ts_lx5",
+        "pinmame:ts_pa1",
+        "pinmame:ts_pa2"
+      ],
+      "root_romset": "pinmame:ts_lx5",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/ts.c:293",
+        "src/wpc/sims/wpc/prelim/ts.c:261"
+      ],
+      "title_id": "the-shadow"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "tom",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "tom",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-539",
+      "model_numbers": [
+        {
+          "model_number": "WPC-539",
+          "refs": [
+            "src/wpc/driver.c:3275"
+          ]
+        }
+      ],
+      "name": "Theatre of Magic",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Theatre of Magic",
+      "revisions": [
+        "theatre-of-magic@0.61a-led-ghost-fix",
+        "theatre-of-magic@0.6a-prototype",
+        "theatre-of-magic@1.0-french",
+        "theatre-of-magic@1.01-french-led-ghost-fix",
+        "theatre-of-magic@1.21x-led-ghost-fix",
+        "theatre-of-magic@1.2a",
+        "theatre-of-magic@1.2x",
+        "theatre-of-magic@1.3-french",
+        "theatre-of-magic@1.3x",
+        "theatre-of-magic@1.3xc-competition-mod",
+        "theatre-of-magic@1.4h",
+        "theatre-of-magic@1.4h-coin-play"
+      ],
+      "romsets": [
+        "pinmame:tom_06",
+        "pinmame:tom_061",
+        "pinmame:tom_101f",
+        "pinmame:tom_10f",
+        "pinmame:tom_12",
+        "pinmame:tom_121",
+        "pinmame:tom_12a",
+        "pinmame:tom_13",
+        "pinmame:tom_13c",
+        "pinmame:tom_13f",
+        "pinmame:tom_14h",
+        "pinmame:tom_14hb"
+      ],
+      "root_romset": "pinmame:tom_13",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/tom.c:571",
+        "src/wpc/sims/wpc/full/tom.c:553"
+      ],
+      "title_id": "theatre-of-magic"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ttt",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1996,
+      "game_prefix": "ttt",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-905",
+      "model_numbers": [
+        {
+          "model_number": "WPC-905",
+          "refs": [
+            "src/wpc/driver.c:3335"
+          ]
+        }
+      ],
+      "name": "Ticket Tac Toe",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "Ticket Tac Toe",
+      "revisions": [
+        "ticket-tac-toe@1.0"
+      ],
+      "romsets": [
+        "pinmame:ttt_10"
+      ],
+      "root_romset": "pinmame:ttt_10",
+      "scope": {
+        "decision": "review",
+        "group": "wpc95",
+        "reasons": [
+          {
+            "reason": "title name contains 'Ticket'; no source text states the machine type",
+            "rule": "possible-non-pinball"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/wpcgames.c:43",
+        "src/wpc/wpcgames.c:38"
+      ],
+      "title_id": "ticket-tac-toe"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "tz",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "tz",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-520",
+      "model_numbers": [
+        {
+          "model_number": "WPC-520",
+          "refs": [
+            "src/wpc/driver.c:3082"
+          ]
+        }
+      ],
+      "name": "Twilight Zone",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "Twilight Zone",
+      "revisions": [
+        "twilight-zone@9.2",
+        "twilight-zone@9.3-led-ghost-fix",
+        "twilight-zone@9.4ch-coin-play",
+        "twilight-zone@9.4h",
+        "twilight-zone@d-1-led-ghost-fix",
+        "twilight-zone@d-2-led-ghost-fix",
+        "twilight-zone@d-3-led-ghost-fix",
+        "twilight-zone@d-4-led-ghost-fix",
+        "twilight-zone@freewpc-0.10",
+        "twilight-zone@freewpc-0.19",
+        "twilight-zone@freewpc-0.50",
+        "twilight-zone@freewpc-0.86",
+        "twilight-zone@freewpc-0.97",
+        "twilight-zone@freewpc-1.00",
+        "twilight-zone@h-7",
+        "twilight-zone@h-8",
+        "twilight-zone@i-7-led-ghost-fix",
+        "twilight-zone@i-8-led-ghost-fix",
+        "twilight-zone@ifpa-rules",
+        "twilight-zone@ifpa-rules-led-ghost-fix",
+        "twilight-zone@l-1",
+        "twilight-zone@l-2",
+        "twilight-zone@l-3",
+        "twilight-zone@l-4",
+        "twilight-zone@l-5",
+        "twilight-zone@la-9-papa-tournament-version-9.0",
+        "twilight-zone@p-3-led-ghost-fix",
+        "twilight-zone@p-3-prototype",
+        "twilight-zone@p-4-prototype",
+        "twilight-zone@p-5-led-ghost-fix",
+        "twilight-zone@pa-1-prototype",
+        "twilight-zone@pa-2-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:tz_92",
+        "pinmame:tz_93",
+        "pinmame:tz_94ch",
+        "pinmame:tz_94h",
+        "pinmame:tz_d1",
+        "pinmame:tz_d2",
+        "pinmame:tz_d3",
+        "pinmame:tz_d4",
+        "pinmame:tz_f10",
+        "pinmame:tz_f100",
+        "pinmame:tz_f19",
+        "pinmame:tz_f50",
+        "pinmame:tz_f86",
+        "pinmame:tz_f97",
+        "pinmame:tz_h7",
+        "pinmame:tz_h8",
+        "pinmame:tz_i7",
+        "pinmame:tz_i8",
+        "pinmame:tz_ifpa",
+        "pinmame:tz_ifpa2",
+        "pinmame:tz_l1",
+        "pinmame:tz_l2",
+        "pinmame:tz_l3",
+        "pinmame:tz_l4",
+        "pinmame:tz_l5",
+        "pinmame:tz_la9",
+        "pinmame:tz_p3",
+        "pinmame:tz_p3d",
+        "pinmame:tz_p4",
+        "pinmame:tz_p5",
+        "pinmame:tz_pa1",
+        "pinmame:tz_pa2"
+      ],
+      "root_romset": "pinmame:tz_92",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/tz.c:513",
+        "src/wpc/sims/wpc/full/tz.c:441"
+      ],
+      "title_id": "twilight-zone"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "ww",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1993,
+      "game_prefix": "ww",
+      "generation": {
+        "flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "flags_in_title": [
+          "GEN_WPCFLIPTRON"
+        ]
+      },
+      "manufacturer": "Williams",
+      "manufacturer_letter": "W",
+      "model_number": "WPC-518",
+      "model_numbers": [
+        {
+          "model_number": "WPC-518",
+          "refs": [
+            "src/wpc/driver.c:3058"
+          ]
+        }
+      ],
+      "name": "White Water",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Williams' is an official WPC manufacturer name",
+      "pinmame_name": "White Water",
+      "revisions": [
+        "white-water@d-2-led-ghost-fix",
+        "white-water@d-3-led-ghost-fix",
+        "white-water@d-4-led-ghost-fix",
+        "white-water@d-5-led-ghost-fix",
+        "white-water@freewpc-bigfoot-r0.1",
+        "white-water@freewpc-bigfoot-r0.1b",
+        "white-water@freewpc-bigfoot-r0.1c",
+        "white-water@freewpc-bigfoot-r0.1d",
+        "white-water@freewpc-bigfoot-r0.1e",
+        "white-water@l-2",
+        "white-water@l-3",
+        "white-water@l-4",
+        "white-water@l-5",
+        "white-water@lh-5",
+        "white-water@lh-6",
+        "white-water@lh-6-coin-play",
+        "white-water@p-6-prototype",
+        "white-water@p-8-prototype",
+        "white-water@p-9-prototype-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:ww_bfr01",
+        "pinmame:ww_bfr01b",
+        "pinmame:ww_bfr01c",
+        "pinmame:ww_bfr01d",
+        "pinmame:ww_bfr01e",
+        "pinmame:ww_d2",
+        "pinmame:ww_d3",
+        "pinmame:ww_d4",
+        "pinmame:ww_d5",
+        "pinmame:ww_l2",
+        "pinmame:ww_l3",
+        "pinmame:ww_l4",
+        "pinmame:ww_l5",
+        "pinmame:ww_lh5",
+        "pinmame:ww_lh6",
+        "pinmame:ww_lh6c",
+        "pinmame:ww_p6",
+        "pinmame:ww_p8",
+        "pinmame:ww_p9"
+      ],
+      "root_romset": "pinmame:ww_l5",
+      "scope": {
+        "decision": "qualify-first",
+        "group": "wpc-fliptronics",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCFLIPTRON with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/ww.c:449",
+        "src/wpc/sims/wpc/full/ww.c:409"
+      ],
+      "title_id": "white-water"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "wd",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1995,
+      "game_prefix": "wd",
+      "generation": {
+        "flags": [
+          "GEN_WPC95DCS"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95DCS"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-544",
+      "model_numbers": [
+        {
+          "model_number": "WPC-544",
+          "refs": [
+            "src/wpc/driver.c:3309"
+          ]
+        }
+      ],
+      "name": "WHO Dunnit",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "WHO Dunnit",
+      "revisions": [
+        "who-dunnit@0.3r-prototype",
+        "who-dunnit@0.48r-prototype",
+        "who-dunnit@1.0-french",
+        "who-dunnit@1.0-german-sound",
+        "who-dunnit@1.0r",
+        "who-dunnit@1.1",
+        "who-dunnit@1.2",
+        "who-dunnit@1.2-elevator-text-fix",
+        "who-dunnit@1.2-german-sound",
+        "who-dunnit@1.2-german-sound-elevator-text-fix"
+      ],
+      "romsets": [
+        "pinmame:wd_03r",
+        "pinmame:wd_048r",
+        "pinmame:wd_10f",
+        "pinmame:wd_10g",
+        "pinmame:wd_10r",
+        "pinmame:wd_11",
+        "pinmame:wd_12",
+        "pinmame:wd_12g",
+        "pinmame:wd_12gp",
+        "pinmame:wd_12p"
+      ],
+      "root_romset": "pinmame:wd_12",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc95-dcs",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPC95DCS with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/prelim/wd.c:327",
+        "src/wpc/sims/wpc/prelim/wd.c:306"
+      ],
+      "title_id": "who-dunnit"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "wcs",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "wcs",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": "B",
+      "model_number": "WPC-531",
+      "model_numbers": [
+        {
+          "model_number": "WPC-531",
+          "refs": [
+            "src/wpc/driver.c:3201"
+          ]
+        }
+      ],
+      "name": "World Cup Soccer",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "World Cup Soccer",
+      "revisions": [
+        "world-cup-soccer@dx-2-led-ghost-fix",
+        "world-cup-soccer@freewpc-0.10",
+        "world-cup-soccer@freewpc-0.50",
+        "world-cup-soccer@freewpc-0.62",
+        "world-cup-soccer@freewpc-0.62b",
+        "world-cup-soccer@la-1",
+        "world-cup-soccer@la-2",
+        "world-cup-soccer@lx-1",
+        "world-cup-soccer@lx-2",
+        "world-cup-soccer@lx-3c-competition-mod",
+        "world-cup-soccer@pa-2-prototype",
+        "world-cup-soccer@pa-5-led-ghost-fix",
+        "world-cup-soccer@px-3-prototype",
+        "world-cup-soccer@px-6-led-ghost-fix"
+      ],
+      "romsets": [
+        "pinmame:wcs_d2",
+        "pinmame:wcs_f10",
+        "pinmame:wcs_f50",
+        "pinmame:wcs_f62",
+        "pinmame:wcs_f62b",
+        "pinmame:wcs_l1",
+        "pinmame:wcs_l2",
+        "pinmame:wcs_l3c",
+        "pinmame:wcs_la1",
+        "pinmame:wcs_la2",
+        "pinmame:wcs_p2",
+        "pinmame:wcs_p3",
+        "pinmame:wcs_p5",
+        "pinmame:wcs_p6"
+      ],
+      "root_romset": "pinmame:wcs_l2",
+      "scope": {
+        "decision": "tracked-separately",
+        "group": "wpc-security",
+        "reasons": [
+          {
+            "reason": "generation GEN_WPCSECURITY with a 128x32 dot matrix (decision log D-001)",
+            "rule": "generation-policy"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/sims/wpc/full/wcs.c:454",
+        "src/wpc/sims/wpc/full/wcs.c:398"
+      ],
+      "title_id": "world-cup-soccer"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "tfa",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": null,
+        "kind": "segment",
+        "layout": "wpc_dispAlpha",
+        "layouts_in_title": [
+          "wpc_dispAlpha"
+        ],
+        "width": null
+      },
+      "first_year": 1990,
+      "game_prefix": "tfa",
+      "generation": {
+        "flags": [
+          "GEN_WPCALPHA_2"
+        ],
+        "flags_in_title": [
+          "GEN_WPCALPHA_2"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": null,
+      "model_number": "WPC-584T",
+      "model_numbers": [
+        {
+          "model_number": "WPC-584T",
+          "refs": [
+            "src/wpc/driver.c:3406"
+          ]
+        }
+      ],
+      "name": "WPC Test Fixture: Alphanumeric",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "WPC Test Fixture: Alphanumeric",
+      "revisions": [
+        "wpc-test-fixture-alphanumeric@l-3"
+      ],
+      "romsets": [
+        "pinmame:tfa_13"
+      ],
+      "root_romset": "pinmame:tfa_13",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "alphanumeric display generation (GEN_WPCALPHA_2)",
+            "rule": "alphanumeric-generation"
+          },
+          {
+            "reason": "display layout wpc_dispAlpha has no dot matrix",
+            "rule": "no-dot-matrix"
+          },
+          {
+            "reason": "name or driver comment states a test fixture",
+            "rule": "test-fixture"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/wpcgames.c:217",
+        "src/wpc/wpcgames.c:215"
+      ],
+      "title_id": "wpc-test-fixture-alphanumeric"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "tfdmd",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1991,
+      "game_prefix": "tfdmd",
+      "generation": {
+        "flags": [
+          "GEN_WPCDMD"
+        ],
+        "flags_in_title": [
+          "GEN_WPCDMD"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": null,
+      "model_number": "WPC-584T",
+      "model_numbers": [
+        {
+          "model_number": "WPC-584T",
+          "refs": [
+            "src/wpc/driver.c:3407"
+          ]
+        }
+      ],
+      "name": "WPC Test Fixture: DMD",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "WPC Test Fixture: DMD",
+      "revisions": [
+        "wpc-test-fixture-dmd@l-3"
+      ],
+      "romsets": [
+        "pinmame:tfdmd_l3"
+      ],
+      "root_romset": "pinmame:tfdmd_l3",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "name or driver comment states a test fixture",
+            "rule": "test-fixture"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/wpcgames.c:151",
+        "src/wpc/wpcgames.c:149"
+      ],
+      "title_id": "wpc-test-fixture-dmd"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "tfs",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1994,
+      "game_prefix": "tfs",
+      "generation": {
+        "flags": [
+          "GEN_WPCSECURITY"
+        ],
+        "flags_in_title": [
+          "GEN_WPCSECURITY"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": null,
+      "model_number": "WPC-584S",
+      "model_numbers": [
+        {
+          "model_number": "WPC-584S",
+          "refs": [
+            "src/wpc/driver.c:3408"
+          ]
+        }
+      ],
+      "name": "WPC Test Fixture: Security",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "WPC Test Fixture: Security",
+      "revisions": [
+        "wpc-test-fixture-security@1.2"
+      ],
+      "romsets": [
+        "pinmame:tfs_12"
+      ],
+      "root_romset": "pinmame:tfs_12",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "name or driver comment states a test fixture",
+            "rule": "test-fixture"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/wpcgames.c:174",
+        "src/wpc/wpcgames.c:170"
+      ],
+      "title_id": "wpc-test-fixture-security"
+    },
+    {
+      "aliases": [
+        {
+          "alias": "tf95",
+          "kind": "pinmame-game-prefix"
+        }
+      ],
+      "display": {
+        "height": 32,
+        "kind": "dmd",
+        "layout": "wpc_dispDMD",
+        "layouts_in_title": [
+          "wpc_dispDMD"
+        ],
+        "width": 128
+      },
+      "first_year": 1996,
+      "game_prefix": "tf95",
+      "generation": {
+        "flags": [
+          "GEN_WPC95"
+        ],
+        "flags_in_title": [
+          "GEN_WPC95"
+        ]
+      },
+      "manufacturer": "Bally",
+      "manufacturer_letter": null,
+      "model_number": "WPC-648",
+      "model_numbers": [
+        {
+          "model_number": "WPC-648",
+          "refs": [
+            "src/wpc/driver.c:3409"
+          ]
+        }
+      ],
+      "name": "WPC Test Fixture: WPC-95",
+      "origin": "official",
+      "origin_basis": "manufacturer field 'Bally' is an official WPC manufacturer name",
+      "pinmame_name": "WPC Test Fixture: WPC-95",
+      "revisions": [
+        "wpc-test-fixture-wpc-95@1.2"
+      ],
+      "romsets": [
+        "pinmame:tf95_12"
+      ],
+      "root_romset": "pinmame:tf95_12",
+      "scope": {
+        "decision": "excluded",
+        "group": null,
+        "reasons": [
+          {
+            "reason": "name or driver comment states a test fixture",
+            "rule": "test-fixture"
+          }
+        ]
+      },
+      "source_refs": [
+        "src/wpc/wpcgames.c:197",
+        "src/wpc/wpcgames.c:193"
+      ],
+      "title_id": "wpc-test-fixture-wpc-95"
+    }
+  ],
+  "kind": "titles",
+  "schema": "wpc-catalogue/0.1",
+  "snapshot_label": "pinmame-3c645a7"
+}

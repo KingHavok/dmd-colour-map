@@ -1,0 +1,184 @@
+{
+  "$defs": {
+    "episode": {
+      "additionalProperties": false,
+      "properties": {
+        "confidence": {
+          "enum": [
+            "high",
+            "low",
+            "medium"
+          ]
+        },
+        "eligible": {
+          "type": "boolean"
+        },
+        "entry_field": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "episode_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "exit_field": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "first_safe_field": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "last_acceptable_start_field": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "layout_id": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scene_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "variation": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "confidence",
+        "eligible",
+        "entry_field",
+        "episode_id",
+        "exit_field",
+        "first_safe_field",
+        "last_acceptable_start_field",
+        "layout_id",
+        "scene_id",
+        "variation"
+      ],
+      "type": "object"
+    },
+    "negative": {
+      "additionalProperties": false,
+      "properties": {
+        "actual_scene_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "confusable_with": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "end_field": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "episode_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "start_field": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "actual_scene_id",
+        "confusable_with",
+        "end_field",
+        "episode_id",
+        "start_field"
+      ],
+      "type": "object"
+    },
+    "unknown": {
+      "additionalProperties": false,
+      "properties": {
+        "end_field": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "note": {
+          "type": "string"
+        },
+        "start_field": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "end_field",
+        "note",
+        "start_field"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "wpc-labels-0.1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Field indices are 0-based positions in the capture's field sequence; entry/start inclusive, exit/end exclusive; trigger window [first_safe_field, last_acceptable_start_field] inclusive. Ordering (entry <= first_safe <= last_acceptable_start < exit, start < end), unique episode IDs and capture bounds are enforced by wpcmask.labels.check_labels.",
+  "properties": {
+    "capture_id": {
+      "description": "Must equal the capture header's capture_id. Adapter captures use content-bound IDs ('sha256:' + file digest), so labels apply to exactly one file's bytes.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "episodes": {
+      "items": {
+        "$ref": "#/$defs/episode"
+      },
+      "type": "array"
+    },
+    "labeller": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "negatives": {
+      "items": {
+        "$ref": "#/$defs/negative"
+      },
+      "type": "array"
+    },
+    "representation": {
+      "description": "Must equal the capture header's representation (what the frames were captured as, e.g. pinmame-dmd-txt/v1), not the container format. Checked by wpcmask.labels.check_binding.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "reviewed_by": {
+      "minLength": 1,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schema": {
+      "const": "wpc-labels/0.1"
+    },
+    "unknown": {
+      "items": {
+        "$ref": "#/$defs/unknown"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "capture_id",
+    "episodes",
+    "labeller",
+    "negatives",
+    "representation",
+    "reviewed_by",
+    "schema",
+    "unknown"
+  ],
+  "title": "wpc-labels/0.1 label document",
+  "type": "object"
+}

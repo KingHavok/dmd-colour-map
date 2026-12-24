@@ -1,0 +1,346 @@
+{
+  "count_changes": {
+    "exceptions.by_kind.commented-out-rom-definition": {
+      "delta": 1,
+      "new": 18,
+      "old": 17
+    },
+    "exceptions.total": {
+      "delta": 1,
+      "new": 22,
+      "old": 21
+    },
+    "exclusions.platforms": {
+      "delta": 2,
+      "new": 136,
+      "old": 134
+    },
+    "exclusions.romsets": {
+      "delta": 1,
+      "new": 55,
+      "old": 54
+    },
+    "program_images.by_scope.excluded": {
+      "delta": 1,
+      "new": 54,
+      "old": 53
+    },
+    "program_images.by_scope.qualify-first": {
+      "delta": 1,
+      "new": 172,
+      "old": 171
+    },
+    "program_images.total": {
+      "delta": 2,
+      "new": 485,
+      "old": 483
+    },
+    "review_queue.by_category.documented-without-simulator-entry": {
+      "delta": 1,
+      "new": 13,
+      "old": 12
+    },
+    "review_queue.total": {
+      "delta": 1,
+      "new": 316,
+      "old": 315
+    },
+    "revisions.by_origin.community": {
+      "delta": 2,
+      "new": 212,
+      "old": 210
+    },
+    "revisions.by_release_class.community-modification": {
+      "delta": 2,
+      "new": 203,
+      "old": 201
+    },
+    "revisions.by_release_class_confidence.medium": {
+      "delta": 2,
+      "new": 248,
+      "old": 246
+    },
+    "revisions.by_scope.excluded": {
+      "delta": 1,
+      "new": 55,
+      "old": 54
+    },
+    "revisions.by_scope.qualify-first": {
+      "delta": 1,
+      "new": 173,
+      "old": 172
+    },
+    "revisions.by_source_kind.simulator": {
+      "delta": 2,
+      "new": 497,
+      "old": 495
+    },
+    "revisions.total": {
+      "delta": 2,
+      "new": 497,
+      "old": 495
+    },
+    "romsets.by_group.wpc-alphanumeric": {
+      "delta": 1,
+      "new": 42,
+      "old": 41
+    },
+    "romsets.by_group.wpc-fliptronics": {
+      "delta": 1,
+      "new": 150,
+      "old": 149
+    },
+    "romsets.by_scope.excluded": {
+      "delta": 1,
+      "new": 55,
+      "old": 54
+    },
+    "romsets.by_scope.qualify-first": {
+      "delta": 1,
+      "new": 173,
+      "old": 172
+    },
+    "romsets.registered": {
+      "delta": 2,
+      "new": 497,
+      "old": 495
+    },
+    "romsets.total": {
+      "delta": 2,
+      "new": 497,
+      "old": 495
+    },
+    "romstart_occurrences.catalogued": {
+      "delta": 2,
+      "new": 497,
+      "old": 495
+    },
+    "romstart_occurrences.exceptions": {
+      "delta": 1,
+      "new": 22,
+      "old": 21
+    },
+    "romstart_occurrences.total": {
+      "delta": 3,
+      "new": 519,
+      "old": 516
+    }
+  },
+  "kind": "catalogue-diff",
+  "new": {
+    "catalogue_date": "2026-12-21",
+    "commit": "22e78fd5d1a800ca4e12eb5caccbc47fc257d6b3",
+    "repository": "https://github.com/vpinball/pinmame",
+    "snapshot_label": "pinmame-v3.7.0-1262-22e78fd",
+    "tool_version": "0.2.0"
+  },
+  "old": {
+    "catalogue_date": "2026-12-21",
+    "commit": "3c645a73e4747703af85516939927577fa52d113",
+    "repository": "https://github.com/vpinball/pinmame",
+    "snapshot_label": "pinmame-3c645a7",
+    "tool_version": "0.2.0"
+  },
+  "revisions": {
+    "added": [
+      {
+        "id": "hurricane@l-2c-competition-mod",
+        "release_class": "community-modification",
+        "release_label": "L-2C Competition MOD",
+        "romset_id": "pinmame:hurr_l2c",
+        "title_id": "hurricane"
+      },
+      {
+        "id": "the-machine-bride-of-pinbot@l-8-tournament-mod",
+        "release_class": "community-modification",
+        "release_label": "L-8 Tournament MOD",
+        "romset_id": "pinmame:bop_l8t",
+        "title_id": "the-machine-bride-of-pinbot"
+      }
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "romsets": {
+    "added": [
+      {
+        "generation_flags": [
+          "GEN_WPCALPHA_2"
+        ],
+        "id": "pinmame:bop_l8t",
+        "long_name": "Machine: Bride of Pinbot, The (L-8 Tournament MOD)",
+        "parent_set": "bop_l7",
+        "program_chips": [
+          [
+            "tmbopl_8.rom",
+            262144,
+            "790fecf5",
+            "da9517c38d725ca9294661a1bcea4689ae63abce"
+          ]
+        ],
+        "scope": "excluded",
+        "title_id": "the-machine-bride-of-pinbot"
+      },
+      {
+        "generation_flags": [
+          "GEN_WPCFLIPTRON"
+        ],
+        "id": "pinmame:hurr_l2c",
+        "long_name": "Hurricane (L-2C Competition MOD)",
+        "parent_set": "hurr_l2",
+        "program_chips": [
+          [
+            "hurcnl_2.rom",
+            262144,
+            "cd4aca7d",
+            "1723d8405d3222a5a8a017476833b8212e3952ac"
+          ]
+        ],
+        "scope": "qualify-first",
+        "title_id": "hurricane"
+      }
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "schema": "wpc-catalogue-diff/0.1",
+  "source_files": {
+    "added": [
+      "src/wpc/sims/sleic/bikerace.c",
+      "src/wpc/sims/spinb/vrnwrld.c"
+    ],
+    "changed": [
+      "src/wpc/altsound/altsound_csv_parser.cpp",
+      "src/wpc/altsound/altsound_file_parser.cpp",
+      "src/wpc/altsound/altsound_ini_processor.cpp",
+      "src/wpc/altsound/altsound_ini_processor.hpp",
+      "src/wpc/altsound/altsound_processor.cpp",
+      "src/wpc/altsound/altsound_processor_base.cpp",
+      "src/wpc/altsound/altsound_processor_base.hpp",
+      "src/wpc/altsound/gsound_csv_parser.cpp",
+      "src/wpc/altsound/gsound_processor.cpp",
+      "src/wpc/altsound/miniaudio_bass_compat.cpp",
+      "src/wpc/altsound/miniaudio_bass_compat.hpp",
+      "src/wpc/altsound/miniaudio_private.c",
+      "src/wpc/altsound/miniaudio_private.h",
+      "src/wpc/altsound/snd_alt.cpp",
+      "src/wpc/altsound/snd_alt.h",
+      "src/wpc/atari.c",
+      "src/wpc/barni.c",
+      "src/wpc/by35.c",
+      "src/wpc/by35games.c",
+      "src/wpc/by35snd.c",
+      "src/wpc/by6803.c",
+      "src/wpc/byvidpin.c",
+      "src/wpc/capcoms.c",
+      "src/wpc/core.c",
+      "src/wpc/core.h",
+      "src/wpc/driver.c",
+      "src/wpc/gp.c",
+      "src/wpc/gpsnd.c",
+      "src/wpc/gts3games.c",
+      "src/wpc/inder.c",
+      "src/wpc/joctronic.c",
+      "src/wpc/jvh.c",
+      "src/wpc/ltd.c",
+      "src/wpc/mephisto.c",
+      "src/wpc/mrgame.c",
+      "src/wpc/nuova.c",
+      "src/wpc/p2k.c",
+      "src/wpc/play.c",
+      "src/wpc/rowamet.c",
+      "src/wpc/s11.c",
+      "src/wpc/s11games.c",
+      "src/wpc/sam.c",
+      "src/wpc/sims/wpc/full/bop.c",
+      "src/wpc/sims/wpc/full/dm.c",
+      "src/wpc/sims/wpc/full/hurr.c",
+      "src/wpc/slalom.c",
+      "src/wpc/sleic.c",
+      "src/wpc/sleic.h",
+      "src/wpc/sleicgames.c",
+      "src/wpc/snd_cmd.c",
+      "src/wpc/snd_cmd.h",
+      "src/wpc/sndbrd.c",
+      "src/wpc/sndbrd.h",
+      "src/wpc/spike1.c",
+      "src/wpc/spinb.c",
+      "src/wpc/spinb.h",
+      "src/wpc/spinbgames.c",
+      "src/wpc/stargame.c",
+      "src/wpc/stsnd.c",
+      "src/wpc/stsnd.h",
+      "src/wpc/techno.c",
+      "src/wpc/vpintf.c",
+      "src/wpc/vpintf.h",
+      "src/wpc/wmssnd.c",
+      "src/wpc/zac.c",
+      "src/wpc/zacsnd.c"
+    ],
+    "removed": []
+  },
+  "titles": {
+    "added": [],
+    "changed": [
+      {
+        "changes": {
+          "romsets": {
+            "new": [
+              "pinmame:hurr_d2",
+              "pinmame:hurr_d2bs",
+              "pinmame:hurr_l2",
+              "pinmame:hurr_l2c"
+            ],
+            "old": [
+              "pinmame:hurr_d2",
+              "pinmame:hurr_d2bs",
+              "pinmame:hurr_l2"
+            ]
+          }
+        },
+        "id": "hurricane"
+      },
+      {
+        "changes": {
+          "romsets": {
+            "new": [
+              "pinmame:bop_d2",
+              "pinmame:bop_d3",
+              "pinmame:bop_d4",
+              "pinmame:bop_d5",
+              "pinmame:bop_d6",
+              "pinmame:bop_d7",
+              "pinmame:bop_d8",
+              "pinmame:bop_l2",
+              "pinmame:bop_l3",
+              "pinmame:bop_l4",
+              "pinmame:bop_l5",
+              "pinmame:bop_l6",
+              "pinmame:bop_l7",
+              "pinmame:bop_l8",
+              "pinmame:bop_l8t"
+            ],
+            "old": [
+              "pinmame:bop_d2",
+              "pinmame:bop_d3",
+              "pinmame:bop_d4",
+              "pinmame:bop_d5",
+              "pinmame:bop_d6",
+              "pinmame:bop_d7",
+              "pinmame:bop_d8",
+              "pinmame:bop_l2",
+              "pinmame:bop_l3",
+              "pinmame:bop_l4",
+              "pinmame:bop_l5",
+              "pinmame:bop_l6",
+              "pinmame:bop_l7",
+              "pinmame:bop_l8"
+            ]
+          }
+        },
+        "id": "the-machine-bride-of-pinbot"
+      }
+    ],
+    "removed": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "wpc-detection/0.1",
+  "id": "fixture.two-dots.v1",
+  "kind": "synthetic",
+  "title_id": "fixture",
+  "revision_ids": ["fixture-v1"],
+  "conditions": ["synthetic-only"],
+  "scene_id": "fixture.indicator",
+  "layout_id": "two-dots",
+  "geometry": {"width": 128, "height": 32, "keep_spans": [[0, 0, 1], [0, 7, 8]]},
+  "target": "reference-binary-lsb0-crc32-v1",
+  "plane": "binary",
+  "keys_hex": ["f688171d"],
+  "evidence": {"status": "synthetic-only", "report_id": "fixture-test-1"}
+}

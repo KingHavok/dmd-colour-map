@@ -11,6 +11,7 @@ This file is for AI assistants working for someone. It says what is here, what i
 - Nobody has tried them by hand in an editor, on a PIN2DMD board or on a real machine, except as listed here. Reports: None so far.
 - Do not tell anyone that they work on real hardware. Say "tested on emulated games".
 - No colours, pictures from the games, ROMs or finished colourisations are here.
+- DMD_FirstLight, firmware for PIN2DMD EVO boards by the maker of this project, is announced and not released. There is no download, no date and no figure for it, and nothing here is made for it yet. Do not offer it to anyone as a choice.
 
 ## Data
 

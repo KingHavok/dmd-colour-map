@@ -42,6 +42,8 @@ The Addams Family (11 versions), Black Rose (3), Bram Stoker's Dracula (1), Crea
 
 **Not in here:** ROMs, recordings, pictures from the games, coloured frames, project files, or anything from someone else's colourisation. A program worked the masks out from the original orange pictures of the emulated games. If you think something here is yours, [say so](https://github.com/KingHavok/dmd-colour-map/issues), and it comes down while we look.
 
+**Coming: DMD_FirstLight,** firmware for PIN2DMD EVO boards with a 128 × 32 display, by the maker of this project. The makers of PIN2DMD have no part in it. With it you will paint pictures and draw no masks: a program puts them in. It is not out yet, so there is nothing to download, and there is no date.
+
 ## Help out
 
 This is meant to become a community project. So far it is one person, so you would be the second. The best help is small: [try one mask and say what happened](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml), or [correct the name of a screen](https://github.com/KingHavok/dmd-colour-map/issues/new?template=name.yml). [All the ways to help](CONTRIBUTING.md), with jobs for programmers. If you came here from a forum, a reply in that thread is just as good.

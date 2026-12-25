@@ -28,7 +28,8 @@ Python 3.8 or newer, standard library only. Do not add dependencies.
 | `site/masks.html` | `site/template.html` and `maps/` |
 | `site/names.html` | `site/names.template.html` and `maps/names/` |
 | `site/llms.txt`, `site/games.json`, `site/demo.svg` | `site/llms.template.txt`, `maps/`, `contributed/tried.json`, `tools/demo.py` |
-| the tables in `maps/README.md`, `maps/RESULTS.md` and `docs/try-one-mask.md` | `maps/` |
+| the PIN2DMD projects to download (`pin2dmd/*.zip`), made when the pages go online and not kept here | `maps/`, `tools/pin2dmd_files.py` |
+| the tables in `maps/README.md`, `maps/RESULTS.md`, `docs/try-one-mask.md` and `docs/use-with-pin2dmd.md` | `maps/` |
 | the screen names in `maps/*.json` | `maps/names/` |
 
 Screen names are changed in `maps/names/`. The project's name and address are changed with `tools/set_project.py`.

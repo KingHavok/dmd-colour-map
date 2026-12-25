@@ -25,7 +25,7 @@ Each game has one mask here that was right every time its screen came up in the 
 ## In the PIN2DMD editor
 
 1. [Make a dump](read-your-dump.md#make-a-dump) in which the screen comes up, and load it.
-2. Draw the box as a D-Mask: [how to](use-with-pin2dmd.md#try-one-mask-first). The D-Mask marks the dots to compare. M01 is mask 0 in the editor.
+2. Draw the box as a D-Mask: [how to](use-with-pin2dmd.md#try-one-mask-first). The D-Mask marks the dots to compare. M01 is mask 0 in the editor. If you loaded [our project](use-with-pin2dmd.md#load-the-ready-made-project), the mask is already there: only choose its number, and do not draw.
 3. Go to a frame of that screen that is fully up, not one of its first few, with `D-Mask` ticked. In the first ones the picture before is often still mixed in. Does the editor show the code in the table? The box can cut off the last digit: then seven that agree are enough.
 
 ## In a Serum editor

@@ -127,7 +127,7 @@ footer { color: var(--soft); font-size: 14px; padding: 6px 0 40px; max-width: 74
 <button type="button" id="toscreens">Look up a screen</button>
 </div>
 <p class="lead" id="lead"></p>
-<p class="status"><b>Tested on emulated games only.</b> The codes also agree with <a data-at="/blob/HEAD/maps/RESULTS.md#checked-against-the-real-programs">the Serum player and both editors</a>, which we checked by program. All 13 lists were also loaded into both editors, from test files that are not public yet, and every mask came through exactly as listed. Nobody has coloured a screen with them by hand yet, or tried them on a PIN2DMD board or a real machine. <a data-at="/blob/HEAD/docs/try-one-mask.md">Try one mask</a> and be the first.</p>
+<p class="status"><b>Tested on emulated games only.</b> The codes also agree with <a data-at="/blob/HEAD/maps/RESULTS.md#checked-against-the-real-programs">the Serum player and both editors</a>, which we checked by program. All 13 lists were also loaded into both editors, and every mask came through exactly as listed. Nobody has coloured a screen with them by hand yet, or tried them on a PIN2DMD board or a real machine. <a data-at="/blob/HEAD/docs/try-one-mask.md">Try one mask</a> and be the first.</p>
 <details class="about"><summary>What these figures rest on</summary><p class="note" id="basis"></p><p class="note"><a data-at="/blob/HEAD/maps/RESULTS.md#what-goes-wrong">What goes wrong</a></p></details>
 <section id="how" tabindex="-1">
 <h2>How to use them</h2>
@@ -137,7 +137,7 @@ footer { color: var(--soft); font-size: 14px; padding: 6px 0 40px; max-width: 74
 <li><b>Colour them,</b> and mark as dynamic what can change outside the compared dots. Then test with a recording of another game.</li>
 </ol>
 <ol class="steps" id="steps1" hidden>
-<li><b>Draw the masks in the PIN2DMD editor,</b> in the order shown. There the D-Mask marks the dots to <b>compare</b>: clear it, then draw the lit area. M01 is mask 0. A display board may take only the first 10.</li>
+<li><b>Get the masks into the PIN2DMD editor.</b> The quick way: <a id="download"></a>, unpack it, and load the project with <code>File &gt; Load Project</code>. <a data-at="/blob/HEAD/docs/use-with-pin2dmd.md#load-the-ready-made-project">What to mind</a>. Or draw them, in the order shown. The D-Mask marks the dots to <b>compare</b>: clear it, then draw the lit area. M01 is mask 0.</li>
 <li><b>Make the keyframes:</b> for each code, find a frame of your own recording that gives it, and tick the bit plane that shows the code. <a data-at="/blob/HEAD/docs/read-your-dump.md">A small program finds the frames for you.</a> Never use a plane that is empty inside the mask (code B2AA7578).</li>
 <li><b>Colour them.</b> ColorMask keeps the live picture on screens that change. Then test with a recording of another game.</li>
 </ol>
@@ -277,7 +277,7 @@ function showMasks() {
   const ten = map.masks.filter(m => m.p[1]).slice(0, 10).map(m => m.id), early = shown().filter(s => using(s).some(t => !t.m || ten.includes(t.m))).length;
   const some = map.masks.filter(m => m.p[tool] && shown().some(s => using(s).some(t => t.m === m.id))), whole = shown().flatMap(using).filter(t => !t.m).length;
   const both = some.filter(m => m.p[1]).length;
-  $("limitnote").textContent = (tool ? "PIN2DMD has room for 25 masks in its editor. It counts them from 0, so M01 goes in mask 0. A display board may take only 10: then use the first 10 and the triggers that need no mask. Together they give " + early + " of the " + shown().length + " screens a trigger" + (map.summary.pin2dmd.first_ten_caught == null ? "" : ` and catch ${map.summary.pin2dmd.first_ten_caught}% of the test appearances${version == null ? "" : " over all versions"}, ${map.summary.pin2dmd.first_ten_caught === map.summary.pin2dmd.caught ? "as many as the whole list" : `not ${map.summary.pin2dmd.caught}%`}`) + ". The masks that add the most come first."
+  $("limitnote").textContent = (tool ? "You can pick 25 masks in the PIN2DMD editor. It counts them from 0, so M01 is mask 0. A display board may stop at 10: then use the first 10 and the triggers that need no mask. Together they give " + early + " of the " + shown().length + " screens a trigger" + (map.summary.pin2dmd.first_ten_caught == null ? "" : ` and catch ${map.summary.pin2dmd.first_ten_caught}% of the test appearances${version == null ? "" : " over all versions"}, ${map.summary.pin2dmd.first_ten_caught === map.summary.pin2dmd.caught ? "as many as the whole list" : `not ${map.summary.pin2dmd.caught}%`}`) + ". The masks that add the most come first."
     : `Serum has room for 64 masks. The first ${both} are those chosen for PIN2DMD, in the order that suits PIN2DMD. The rest add what only Serum has room for, and of these the masks that add the most come first.`)
     + (whole ? ` ${plural(whole, "more trigger")} compare${whole === 1 ? "s" : ""} the whole picture and need${whole === 1 ? "s" : ""} no mask.` : "") + " Select a mask to list the screens it recognises.";
   $("masks").replaceChildren(...some.map(m => {
@@ -389,6 +389,7 @@ function show() {
   const a = document.activeElement, box = a && a.closest("#nav, #tool, #masks"), at = box ? [...box.querySelectorAll("a, button")].indexOf(a) : -1;
   showNav(); showTop(); showDifferences(); showMasks(); showList();
   $("steps0").hidden = !!tool; $("steps1").hidden = !tool;
+  $("download").href = PROJECT.page + "pin2dmd/" + map.game + "-pin2dmd.zip"; $("download").textContent = "download the project for " + map.title;
   $("steps").href = $("steps").href.replace(/use-with-\w+/, tool ? "use-with-pin2dmd" : "use-with-serum");
   const again = box && box.querySelectorAll("a, button")[at];      // the buttons are made anew: keep the keyboard where it was
   if (again) again.focus({preventScroll: true});

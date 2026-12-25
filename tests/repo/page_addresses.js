@@ -30,6 +30,7 @@ function check(p, game, address) {
   tried++;
   const rows = p.byId("list").children.filter(k => k.heard.toggle), title = p.world.MAPS.find(m => m.game === game).title;
   if (p.byId("project").text !== "Masks for " + title) bad.push(address + " : heading " + p.byId("project").text);
+  if (!p.byId("download").href.endsWith("/pin2dmd/" + game + "-pin2dmd.zip") || !p.byId("download").text.endsWith(title)) bad.push(address + " : download " + p.byId("download").href);
   if (!rows.length || !p.byId("lead").text || !p.byId("masks").children.length) bad.push(address + " : nothing shown");
   return rows;
 }

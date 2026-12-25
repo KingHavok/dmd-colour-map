@@ -31,6 +31,7 @@ UNTRUE = (
     ("obody has coloured a screen with them", None, lambda tool, where: tool == "serum" or where != "editor"),    # with Serum the first test includes a colour
     ("obody has done this with our masks", None, lambda tool, where: where != "editor"),
     ("obody has tried", None, lambda tool, where: where != "editor"),
+    ("obody has made a colourisation from it", "tools/pin2dmd_files.py", lambda tool, where: tool == "pin2dmd" and where != "editor"),       # the text in each download
     ("We know of no colourisation", None, lambda tool, where: where != "editor"),
     ("No code from our lists", None, lambda tool, where: where in ("board", "machine")),
     ("not tried on a real display", None, lambda tool, where: where in ("board", "machine")),
@@ -49,7 +50,7 @@ def headings(path):
 def texts(root):
     """Every text file that may be published, but for the tests and the programs."""
     for path in stage_public.classify(root)[0]:
-        if not path.startswith(("tests/", "src/", "tools/")):
+        if path == "tools/pin2dmd_files.py" or not path.startswith(("tests/", "src/", "tools/")):
             with open(os.path.join(root, path), encoding="utf-8") as f:
                 yield path, html.unescape(f.read()) if path.endswith(".html") else f.read()
 
@@ -96,12 +97,14 @@ class Project(unittest.TestCase):
 
     def test_every_link_between_the_pages_and_into_the_project_leads_somewhere(self):
         """GitHub shows the files, so the pages link to them by their address there. A link that is wrong would only be noticed online."""
-        ids, made = {}, ("preview.png",)      # made when the pages are published
+        ids, made = {}, ["preview.png"]       # made when the pages are published
         for path in PAGES:
             with open(os.path.join(ROOT, "site", path), encoding="utf-8") as f:
                 ids[path] = set(re.findall(r'\bid="([^"$]+)"', f.read()))
         with open(os.path.join(ROOT, "maps", "settings.json"), encoding="utf-8") as f:
-            ids["masks.html"] |= set(json.load(f)["games"])
+            games = json.load(f)["games"]
+        ids["masks.html"] |= set(games)
+        made += ["pin2dmd/%s-pin2dmd.zip" % g for g in games]
         blob, raw, form, seen = project.LINK + "/blob/HEAD/", project.files(project.LINK) + "/", project.LINK + "/issues/new?template=", 0
         sources = [os.path.join("site", p) for p in PAGES + ("llms.txt", "games.json")] + [p for p, _ in texts(ROOT) if p.endswith((".md", ".yml")) and not p.startswith("docs/decision-log")]
         for path in sources:

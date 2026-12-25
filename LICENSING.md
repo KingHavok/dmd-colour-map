@@ -10,7 +10,7 @@ That one line is all the credit a colourisation needs, even if you changed the m
 
 | What | Licence |
 |---|---|
-| The masks and everything written: `maps/`, `contributed/`, `catalogue/`, `docs/`, `guides/`, `recipes/`, `reports/`, `targets/`, the texts in this folder, the text and lists on the pages in `site/`, and the drawings people send in for them | [CC BY 4.0](LICENSE), with the extra permission below. Copyright (c) 2026 The DMD Colour Map contributors |
+| The masks and everything written: `maps/`, `contributed/`, `catalogue/`, `docs/`, `guides/`, `recipes/`, `reports/`, `targets/`, the texts in this folder, the text and lists on the pages in `site/`, the PIN2DMD projects made from the lists, and the drawings people send in for them | [CC BY 4.0](LICENSE), with the extra permission below. Copyright (c) 2026 The DMD Colour Map contributors |
 | The programs: `src/`, `tools/`, `scripts/`, `tests/`, `schemas/`, `.github/`, the example program in `maps/FORMAT.md`, and the rest of the page: its script, style and layout | [MIT](LICENSE-CODE) |
 
 Neither gives any warranty.

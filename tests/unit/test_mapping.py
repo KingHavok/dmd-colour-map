@@ -1,4 +1,5 @@
 """The mask finder, the map it makes and the published maps."""
+import base64
 import collections
 import concurrent.futures
 import glob
@@ -15,9 +16,11 @@ import tempfile
 import threading
 import time
 import unittest
+import zipfile
 import zlib
 from contextlib import redirect_stderr, redirect_stdout
 from unittest import mock
+from xml.etree import ElementTree
 
 from tests.synthetic import toygame
 from wpcmask import cli, find as F, keys, mapping, mapuse, project
@@ -26,6 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import build_site  # noqa: E402
 import demo  # noqa: E402
+import pin2dmd_files  # noqa: E402
 
 
 class Dots(unittest.TestCase):
@@ -3255,9 +3259,47 @@ class PublishedMaps(unittest.TestCase):
             there = {os.path.relpath(os.path.join(b, n), out).replace(os.sep, "/") for b, _, names in os.walk(out) for n in names}
             with open(os.path.join(ROOT, "maps", "settings.json"), encoding="utf-8") as f:
                 games = json.load(f)["games"]
-            self.assertEqual(there, {"index.html", "masks.html", "start.html", "names.html", "style.css", "games.json", "llms.txt", "demo.svg", "preview.png"} | {"maps/%s.json" % g for g in games})
+            self.assertEqual(there, {"index.html", "masks.html", "start.html", "names.html", "style.css", "games.json", "llms.txt", "demo.svg", "preview.png"} | {"maps/%s.json" % g for g in games}
+                             | {"pin2dmd/%s-pin2dmd.zip" % g for g in games})
             with open(os.path.join(out, "preview.png"), "rb") as f:
                 self.assertEqual(f.read(24)[-8:], struct.pack(">II", 1200, 630))
+
+    def test_the_pin2dmd_projects_hold_the_lists_and_nothing_else(self):
+        for _, m in build_site.load():
+            with self.subTest(m["game"]):
+                packed = pin2dmd_files.pack(m)
+                self.assertEqual(packed, pin2dmd_files.pack(m))
+                with zipfile.ZipFile(io.BytesIO(packed)) as z:
+                    name = m["game"] + "-pin2dmd"
+                    self.assertEqual(z.namelist(), [name + "/" + n for n in (name + ".xml", "stand-in.txt.gz", "README.txt")])
+                    root = ElementTree.fromstring(z.read(z.namelist()[0]))
+                    invented, readme = gzip.decompress(z.read(z.namelist()[1])).decode("ascii"), z.read(z.namelist()[2]).decode("utf-8")
+                got = []
+                for place in root.find("masks"):
+                    data = base64.b64decode(place.findtext("data"))
+                    self.assertEqual((len(data), place.findtext("locked")), (512, "false"))
+                    got.append({(n % 128, n // 128) for n in range(4096) if data[n // 8] & 128 >> n % 8})
+                want = [{(x, y) for a, b, c, d in k["keep"] for x in range(a, c) for y in range(b, d)} for k in m["masks"] if "pin2dmd" in k["for"]]
+                self.assertEqual((len(got), got[:len(want)]), (25, want))
+                self.assertTrue(all(len(rest) == 4096 for rest in got[len(want):]))        # places nobody has drawn in
+                self.assertEqual([len(root.find(part)) for part in ("palMappings", "scenes", "recordingNameMap", "bookmarksMap")], [0] * 4)
+                self.assertEqual([x.text for x in root.find("inputFiles")], ["stand-in.txt.gz"])
+                self.assertEqual(len({tuple(c.text for c in rgb) for rgb in root.iter("rgb")}), 64)
+                rows = [r for r in invented.split("\r\n") if r and not r.startswith("0x")]
+                self.assertEqual(rows, ["".join("3" if x in (0, 127) or y in (0, 31) else "1" if k and (x + y) % 8 == 0 else "0" for x in range(128)) for k in (0, 1) for y in range(32)])
+                self.assertIn(project.CREDIT, readme)
+                self.assertIn("M%02d is mask %d" % (len(want), len(want) - 1), readme)
+                self.assertNotRegex(readme, r"[{}]")
+                self.assertEqual([k["id"] for k in m["masks"] if "pin2dmd" in k["for"]], ["M%02d" % (n + 1) for n in range(len(want))])      # M01 is mask 0, and so on without a gap
+
+    def test_a_project_for_one_list_from_the_command_line(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out, path = os.path.join(tmp, "x.zip"), os.path.join(ROOT, "maps", "doctor-who.json")
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(pin2dmd_files.main([path, out]), 0)
+            self.assertTrue(zipfile.is_zipfile(out))
+            with self.assertRaises(FileExistsError):        # nothing is written over
+                pin2dmd_files.main([path, out])
 
     def test_pictures_never_go_into_the_repository(self):
         with redirect_stderr(io.StringIO()):

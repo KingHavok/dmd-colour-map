@@ -9,13 +9,14 @@
 ``site/games.json``       the index for programs: games, versions, figures, addresses
 ``site/llms.txt``         for AI assistants, from ``site/llms.template.txt``
 ``site/demo.svg``         the picture in the README, drawn by ``tools/demo.py``
-``maps/RESULTS.md``       the tables in it, the short one in ``maps/README.md`` and the one in ``docs/try-one-mask.md``
+``maps/RESULTS.md``       the tables in it, the short one in ``maps/README.md``, those in ``docs/try-one-mask.md`` and ``docs/use-with-pin2dmd.md``
 ========================  ====================================================================================
 
 Screen names come from ``maps/names/`` and the credit line from ``src/wpcmask/project.py``: they are copied into the
 maps first, so a corrected name needs no new recordings. What people report comes from ``contributed/tried.json``. All pages work
 without a network. ``--check`` only reports whether everything is up to date. ``--pictures`` adds game pictures from a private file to the mask
-browser for working copies; the result must stay outside the repository. ``--publish`` puts what goes online into a new folder.
+browser for working copies; the result must stay outside the repository. ``--publish`` puts what goes online into a new folder,
+with a project for the PIN2DMD editor for each game (``tools/pin2dmd_files.py``).
 """
 import argparse
 import collections
@@ -34,6 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import demo  # noqa: E402
+import pin2dmd_files  # noqa: E402
 from wpcmask import mapping, project  # noqa: E402
 
 
@@ -238,6 +240,14 @@ def tries(maps):
     return "\n".join(rows)
 
 
+def downloads(maps):
+    """The PIN2DMD projects, which are made when the pages are published."""
+    rows = ["| Game | Project | Masks |", "|---|---|---|"]
+    for m in maps:
+        rows.append("| %s | [`%s-pin2dmd.zip`](%s) | %d |" % (m["title"], m["game"], pin2dmd_files.address(m["game"]), m["summary"]["pin2dmd"]["masks"]))
+    return "\n".join(rows)
+
+
 def fill(text, values):
     for name, value in values.items():
         slot = "<!--%s-->" % name
@@ -291,7 +301,7 @@ def index(maps, root=ROOT):
     for m in maps:
         s = m["summary"]
         games.append(collections.OrderedDict([
-            ("game", m["game"]), ("title", m["title"]), ("map", project.PAGE + "maps/%s.json" % m["game"]), ("page", project.PAGE + "masks.html#" + m["game"]),
+            ("game", m["game"]), ("title", m["title"]), ("map", project.PAGE + "maps/%s.json" % m["game"]), ("page", project.PAGE + "masks.html#" + m["game"]), ("pin2dmd_project", pin2dmd_files.address(m["game"])),
             ("versions", [collections.OrderedDict([("name", v["revision"]), ("rom_set", v["set"])]) for v in m["versions"]]), ("screens", s["screens"]),
             ("tools", collections.OrderedDict((name, collections.OrderedDict([("masks", s[name]["masks"]), ("screens_with_trigger", s[name]["with_trigger"]), ("emulated_test_caught_percent", s[name]["caught"]),
                                                                               ("emulated_test_right_screen_percent", s[name]["right"])])) for name in PACKS)),
@@ -340,12 +350,15 @@ def preview():
 
 
 def publish(folder, maps):
-    """What goes online: the pages, the index, the file for assistants, the preview picture and the maps themselves."""
+    """What goes online: the pages, the index, the file for assistants, the preview picture, the maps themselves and the PIN2DMD projects."""
     os.makedirs(os.path.join(folder, "maps"))
+    os.makedirs(os.path.join(folder, "pin2dmd"))
     for name in ("index.html", "masks.html", "start.html", "names.html", "style.css", "games.json", "llms.txt", "demo.svg"):
         shutil.copyfile(os.path.join(ROOT, "site", name), os.path.join(folder, name))
-    for path, _ in maps:
+    for path, data in maps:
         shutil.copyfile(path, os.path.join(folder, "maps", os.path.basename(path)))
+        with open(os.path.join(folder, "pin2dmd", pin2dmd_files.name(data["game"]) + ".zip"), "wb") as f:
+            f.write(pin2dmd_files.pack(data))
     with open(os.path.join(folder, "preview.png"), "wb") as f:
         f.write(preview())
 
@@ -360,7 +373,7 @@ def page(maps, root=ROOT, pictures=None):
             raise ValueError("template needs exactly one %s" % slot)
         return html.replace(slot, json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     html = put("DATA", [short(m) for m in maps], "[]")
-    html = put("PROJECT", dict(name=project.NAME if project.chosen(project.NAME) else None, credit=project.CREDIT, link=project.LINK if project.chosen(project.LINK) else None), "{}")
+    html = put("PROJECT", dict(name=project.NAME if project.chosen(project.NAME) else None, credit=project.CREDIT, link=project.LINK if project.chosen(project.LINK) else None, page=project.PAGE), "{}")
     if project.chosen(project.NAME):        # for link previews and search engines, which run no script
         html = html.replace("<title>Masks</title>", "<title>Masks: %s</title>" % escape(project.NAME))
     if html.count("<!--PRIVATE-->") != 1:
@@ -414,7 +427,7 @@ def main(argv):
             print("%s: no picture for %d triggers and %d screens; make the pictures anew from this map" % (game, lost[0], lost[1]), file=sys.stderr)
     files = {out: page(maps, pictures=pictures)}
     if not a.out:
-        for path, text in (("maps/README.md", tables("maps/README.md", list_of(maps))), ("maps/RESULTS.md", tables("maps/RESULTS.md", table(maps))), ("docs/try-one-mask.md", tables("docs/try-one-mask.md", tries(maps))), ("site/index.html", home(maps)), ("site/names.html", names(maps)),
+        for path, text in (("maps/README.md", tables("maps/README.md", list_of(maps))), ("maps/RESULTS.md", tables("maps/RESULTS.md", table(maps))), ("docs/try-one-mask.md", tables("docs/try-one-mask.md", tries(maps))), ("docs/use-with-pin2dmd.md", tables("docs/use-with-pin2dmd.md", downloads(maps))), ("site/index.html", home(maps)), ("site/names.html", names(maps)),
                            ("site/games.json", index(maps)), ("site/llms.txt", assistants(maps)), ("site/demo.svg", demo.picture())):
             files[os.path.join(ROOT, *path.split("/"))] = text
         files.update((path, mapping.text(data)) for path, data in named)

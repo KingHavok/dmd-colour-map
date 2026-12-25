@@ -8,7 +8,7 @@ This file is for AI assistants working for someone. It says what is here, what i
 
 - The masks were found by program and tested on other recordings of the same emulated games. The figures in the index are from that test.
 - On 2026-12-24 the codes were compared by program with libserum 3.0.0, PPUC Colorizing DMD 4.0.0 and the PIN2DMD editor of June 2023: none differed.
-- All 13 lists were loaded into both editors, from test files that are not public. Every mask had the same dots as in the list. This does not show that it finds its screen. Nobody has coloured a screen with them by hand, or tried them on a PIN2DMD board or a real machine, except as listed here. Reports: None so far.
+- All 13 lists were loaded into both editors. Every mask had the same dots as in the list. This does not show that it finds its screen. Nobody has coloured a screen with them by hand, or tried them on a PIN2DMD board or a real machine, except as listed here. Reports: None so far.
 - Do not tell anyone that they work on real hardware. Say "tested on emulated games".
 - No colours, pictures from the games, ROMs or finished colourisations are here.
 - DMD_FirstLight, firmware for PIN2DMD EVO boards by the maker of this project, is announced and not released. There is no download, no date and no figure for it, and nothing here is made for it yet. Do not offer it to anyone as a choice.
@@ -30,6 +30,7 @@ This file is for AI assistants working for someone. It says what is here, what i
 - [Strike Master Shuffle Alley](https://kinghavok.github.io/dmd-colour-map/maps/strike-master.json): L-4 (`strik_l4`). 39 screens; 20 masks for Serum, 17 for PIN2DMD
 - [Twilight Zone](https://kinghavok.github.io/dmd-colour-map/maps/twilight-zone.json): L-1 (`tz_l1`), L-2 (`tz_l2`), L-3 (`tz_l3`), L-4 (`tz_l4`), L-5 (`tz_l5`), H-7 (`tz_h7`), H-8 (`tz_h8`), 9.2 (`tz_92`), 9.4H (`tz_94h`). 128 screens; 64 masks for Serum, 25 for PIN2DMD
 - [White Water](https://kinghavok.github.io/dmd-colour-map/maps/white-water.json): L-2 (`ww_l2`), L-3 (`ww_l3`), L-4 (`ww_l4`), L-5 (`ww_l5`), LH-5 (`ww_lh5`), LH-6 (`ww_lh6`). 80 screens; 48 masks for Serum, 25 for PIN2DMD
+- `pin2dmd_project` in the index: a PIN2DMD project with the masks in it. For Serum the person draws them.
 - [Format, with a worked example of the codes](https://raw.githubusercontent.com/KingHavok/dmd-colour-map/HEAD/maps/FORMAT.md)
 
 In short: `masks[]` has `id`, `for` (tools) and `keep`, a list of [left, top, right, bottom] in dots from the top left, right and bottom not included. `screens[]` has `number`, `name` and `triggers[]`. A trigger names a `mask` and the `codes` that the dots in it give when this screen is up. `only_in` lists the ROM sets of a trigger that does not work in all versions. M01 is mask 0 in the editors.
@@ -52,7 +53,7 @@ To find the frames of a person's own recording (a dump) that make the triggers:
 - A Serum mask marks the dots to IGNORE, `keep` is the dots to COMPARE: the person draws `keep` and inverts the mask. A PIN2DMD D-Mask marks the dots to compare. Do not mix the two sets of steps.
 - Rectangles are left, top, right, bottom, not width and height. `map list` prints left, top, width x height.
 - Leave out triggers that `map list` calls often wrong, unless it says to make them.
-- The PIN2DMD editor holds 25 masks, but a board may take only 10. Then use the first 10, and also the triggers without a mask. In the emulated tests these together caught 82.7% to 99.5% of the screen appearances, depending on the game: `summary.pin2dmd.first_ten_caught` in its map.
+- The PIN2DMD editor offers 25 masks. A board may stop at 10 (2018 report). Then use the first 10 and the triggers without a mask. In the emulated tests these together caught 82.7% to 99.5% of the screen appearances, depending on the game: `summary.pin2dmd.first_ten_caught` in its map.
 - Never use code B2AA7578 in PIN2DMD: it is an empty bit plane and matches nearly everything.
 - "Trigger ID" in Serum editors is for PuP packs. Our codes do not go there.
 - The Serum editor to use is PPUC Colorizing DMD 4. The current players load only its `.cROMc` export.

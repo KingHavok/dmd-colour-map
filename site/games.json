@@ -15,6 +15,7 @@
    "title": "The Addams Family",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/the-addams-family.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#the-addams-family",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/the-addams-family-pin2dmd.zip",
    "versions": [
     {
      "name": "L-1",
@@ -83,6 +84,7 @@
    "title": "Black Rose",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/black-rose.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#black-rose",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/black-rose-pin2dmd.zip",
    "versions": [
     {
      "name": "L-1",
@@ -119,6 +121,7 @@
    "title": "Bram Stoker's Dracula",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/bram-stokers-dracula.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#bram-stokers-dracula",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/bram-stokers-dracula-pin2dmd.zip",
    "versions": [
     {
      "name": "L-1",
@@ -147,6 +150,7 @@
    "title": "Creature from the Black Lagoon",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/creature-from-the-black-lagoon.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#creature-from-the-black-lagoon",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/creature-from-the-black-lagoon-pin2dmd.zip",
    "versions": [
     {
      "name": "L-2",
@@ -183,6 +187,7 @@
    "title": "Doctor Who",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/doctor-who.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#doctor-who",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/doctor-who-pin2dmd.zip",
    "versions": [
     {
      "name": "L-1",
@@ -215,6 +220,7 @@
    "title": "Fish Tales",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/fish-tales.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#fish-tales",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/fish-tales-pin2dmd.zip",
    "versions": [
     {
      "name": "L-3",
@@ -251,6 +257,7 @@
    "title": "The Getaway: High Speed II",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/the-getaway-high-speed-ii.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#the-getaway-high-speed-ii",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/the-getaway-high-speed-ii-pin2dmd.zip",
    "versions": [
     {
      "name": "L-1",
@@ -291,6 +298,7 @@
    "title": "Hurricane",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/hurricane.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#hurricane",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/hurricane-pin2dmd.zip",
    "versions": [
     {
      "name": "L-2",
@@ -319,6 +327,7 @@
    "title": "League Champ",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/league-champ.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#league-champ",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/league-champ-pin2dmd.zip",
    "versions": [
     {
      "name": "1.1",
@@ -347,6 +356,7 @@
    "title": "The Party Zone",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/the-party-zone.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#the-party-zone",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/the-party-zone-pin2dmd.zip",
    "versions": [
     {
      "name": "F-4",
@@ -387,6 +397,7 @@
    "title": "Strike Master Shuffle Alley",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/strike-master.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#strike-master",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/strike-master-pin2dmd.zip",
    "versions": [
     {
      "name": "L-4",
@@ -415,6 +426,7 @@
    "title": "Twilight Zone",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/twilight-zone.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#twilight-zone",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/twilight-zone-pin2dmd.zip",
    "versions": [
     {
      "name": "L-1",
@@ -475,6 +487,7 @@
    "title": "White Water",
    "map": "https://kinghavok.github.io/dmd-colour-map/maps/white-water.json",
    "page": "https://kinghavok.github.io/dmd-colour-map/masks.html#white-water",
+   "pin2dmd_project": "https://kinghavok.github.io/dmd-colour-map/pin2dmd/white-water-pin2dmd.zip",
    "versions": [
     {
      "name": "L-2",

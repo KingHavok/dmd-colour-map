@@ -1283,7 +1283,7 @@ def _four(bits):
     return tuple(bits) + (0, 0) if len(bits) == 2 else bits
 
 
-PIN2DMD_MASKS = 25   # what a project for PIN2DMD hardware can hold
+PIN2DMD_MASKS = 25   # what can be picked in the window of the PIN2DMD editor
 SERUM_MASKS = 64     # what the ColorizingDMD editor can hold
 PAIRED = (120, 400)  # moments of a screen compared in search of a mask for two versions: those it might be made from, and those it should catch
 SHARES = (0.99, 0.98, 0.95) + tuple(k / 20.0 for k in range(18, 0, -1)) + (0.02, 0.01, 0.0)      # tried for it, the last one being any time at all
@@ -1321,7 +1321,7 @@ def choose_bank(shapes, items, covers, ok, views, least=0.04, weight=None, plane
     adds for tools that compare all four levels, and how many of them, from the start, are for PIN2DMD.
 
     ``covers``: from :func:`cover`, each with the part of it that counts :data:`ALONE` more, if any; ``ok``: the ``(mask, item)`` pairs without a clash; ``planes``: the same as ``covers`` for the codes
-    of single bit planes, for those pairs that may be used with one. The first masks are the ``hard`` best for PIN2DMD, which needs such codes and holds no more;
+    of single bit planes, for those pairs that may be used with one. The first masks are the ``hard`` best for PIN2DMD, which needs such codes and lets people pick no more;
     what they add for the four levels counts ``share`` as much, going by the pairs in ``side`` if given, so that what is left out for
     those tools alone makes no difference here. Then masks are added for the levels, until no further one
     would add ``least`` of one screen, or tell as much apart from other screens when that is counted; but a screen that would be left with next to nothing gets its best mask if that catches

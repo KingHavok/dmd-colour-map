@@ -11,15 +11,16 @@
 
 *"Night Ferry" is an invented game, drawn by program. No part of the drawing comes from a real one.*
 
-Before your colours can come up, the software has to know which screen the game is showing. So everyone hunts for the small part that stays the same, by hand, game after game, often for one ROM version only. Here a program has done that search. You draw the boxes, make the triggers and bring the colours.
+Before your colours can come up, the software has to know which screen the game is showing. So everyone hunts for the small part that stays the same, by hand, game after game, often for one ROM version only. Here a program has done that search. You make the triggers and bring the colours.
 
-**Tested on emulated games only.** The codes also agree with [the Serum player and both editors](maps/RESULTS.md#checked-against-the-real-programs), which we checked by program. All 13 lists were also loaded into both editors, from test files that are not public yet, and every mask came through exactly as listed. Nobody has coloured a screen with them by hand yet, or tried them on a PIN2DMD board or a real machine. You could be the first: [try one mask](docs/try-one-mask.md).
+**Tested on emulated games only.** The codes also agree with [the Serum player and both editors](maps/RESULTS.md#checked-against-the-real-programs), which we checked by program. All 13 lists were also loaded into both editors, and every mask came through exactly as listed. Nobody has coloured a screen with them by hand yet, or tried them on a PIN2DMD board or a real machine. You could be the first: [try one mask](docs/try-one-mask.md).
 
 ## Start here
 
 | You | Go to |
 |---|---|
 | make colourisations | **[The masks, game by game](https://kinghavok.github.io/dmd-colour-map/masks.html)**, then the steps for [Serum](docs/use-with-serum.md) or [PIN2DMD](docs/use-with-pin2dmd.md) |
+| use the PIN2DMD editor | [A project for each game, with the masks already in it](docs/use-with-pin2dmd.md#load-the-ready-made-project) |
 | have never done this | [New to this?](https://kinghavok.github.io/dmd-colour-map/start.html) |
 | only play, but know a game by heart | [Check our names for its screens](https://kinghavok.github.io/dmd-colour-map/names.html) |
 | want to draw something new, not colour the old | [Draw something entirely new](https://kinghavok.github.io/dmd-colour-map/start.html#new-art) |
@@ -38,9 +39,11 @@ The Addams Family (11 versions), Black Rose (3), Bram Stoker's Dracula (1), Crea
 
 **You get** the masks in the order to draw them, the screens each one recognises, the codes to expect, and a name for every screen.
 
-**You still** draw the masks in your editor, make the triggers from a recording of your own game, and choose all the colours. There is no file to load into an editor.
+**For PIN2DMD** the masks also come as [a project for each game](docs/use-with-pin2dmd.md#load-the-ready-made-project), so you need not draw them. For Serum there is no such file yet: there you draw the masks yourself.
 
-**Not in here:** ROMs, recordings, pictures from the games, coloured frames, project files, or anything from someone else's colourisation. A program worked the masks out from the original orange pictures of the emulated games. If you think something here is yours, [say so](https://github.com/KingHavok/dmd-colour-map/issues), and it comes down while we look.
+**You still** make the triggers from a recording of your own game, and choose all the colours.
+
+**Not in here:** ROMs, recordings, pictures from the games, coloured frames, or anything from someone else's colourisation. A program worked the masks out from the original orange pictures of the emulated games. If you think something here is yours, [say so](https://github.com/KingHavok/dmd-colour-map/issues), and it comes down while we look.
 
 **Coming: DMD_FirstLight,** firmware for PIN2DMD EVO boards with a 128 × 32 display, by the maker of this project. The makers of PIN2DMD have no part in it. With it you will paint pictures and draw no masks: a program puts them in. It is not out yet, so there is nothing to download, and there is no date.
 

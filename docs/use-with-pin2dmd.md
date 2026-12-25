@@ -1,10 +1,48 @@
 # Use the masks with PIN2DMD
 
-**Not tried by a person or on a display board yet.** These steps follow the source code and handbook of the editor. [A program compared the codes](../maps/RESULTS.md#checked-against-the-real-programs) with the editor's own code, and none was different. An AI assistant also made six keyframes in the window, on a Mac, and they came up on the right screens of another recording, with one miss. It drew only one of the masks, the rest came from a test file of ours, and it did not colour, export or use the menus for loading. Nobody has gone through the steps by hand. If you are the first, [tell us how it went](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml). If a step is wrong or a mask fails, tell us, not the makers of the editor.
+**Not tried by a person or on a display board yet.** These steps follow the source code and handbook of the editor. [A program compared the codes](../maps/RESULTS.md#checked-against-the-real-programs) with the editor's own code, and none was different. An AI assistant also made six keyframes in the window, on a Mac, and they came up on the right screens of another recording, with one miss. It drew only one of the masks, the rest came from our ready-made project, and it did not colour, export or use the menus for loading. Nobody has gone through the steps by hand. If you are the first, [tell us how it went](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml). If a step is wrong or a mask fails, tell us, not the makers of the editor.
 
 The editor and its handbook are at https://pin2dmd.com/editor/ (it needs 64-bit Java), and the firmware for the board is at https://github.com/lucky01/PIN2DMD. The editor calls a trigger a **keyframe** and a mask a **D-Mask**.
 
-**For a display board: how many masks does yours take?** The editor offers 25, and playing the colours in software sets no lower limit. For a 128 × 32 board only 10 are documented. In 2018 a user reported that masks after the tenth did not work for keyframes, and we found no answer to whether that was changed. So before you draw them all, test one keyframe with a mask after the tenth on your board. If it takes only 10, use the first 10 of our list, and also the keyframes that need no mask. In the emulated tests these together caught 82.7% to 99.5% of the screen appearances, depending on the game: the web page gives the figure for each.
+**Two ways to start.** [Load our project](#load-the-ready-made-project), which has the masks already in it, or draw them yourself. The rest is the same.
+
+## Load the ready-made project
+
+There is one for each game. They hold the masks of our PIN2DMD list and nothing else: no keyframes, no colours and no pictures from the game.
+
+<!-- tables: written by tools/build_site.py -->
+| Game | Project | Masks |
+|---|---|---|
+| The Addams Family | [`the-addams-family-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/the-addams-family-pin2dmd.zip) | 25 |
+| Black Rose | [`black-rose-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/black-rose-pin2dmd.zip) | 25 |
+| Bram Stoker's Dracula | [`bram-stokers-dracula-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/bram-stokers-dracula-pin2dmd.zip) | 25 |
+| Creature from the Black Lagoon | [`creature-from-the-black-lagoon-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/creature-from-the-black-lagoon-pin2dmd.zip) | 25 |
+| Doctor Who | [`doctor-who-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/doctor-who-pin2dmd.zip) | 24 |
+| Fish Tales | [`fish-tales-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/fish-tales-pin2dmd.zip) | 25 |
+| The Getaway: High Speed II | [`the-getaway-high-speed-ii-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/the-getaway-high-speed-ii-pin2dmd.zip) | 25 |
+| Hurricane | [`hurricane-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/hurricane-pin2dmd.zip) | 25 |
+| League Champ | [`league-champ-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/league-champ-pin2dmd.zip) | 21 |
+| The Party Zone | [`the-party-zone-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/the-party-zone-pin2dmd.zip) | 25 |
+| Strike Master Shuffle Alley | [`strike-master-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/strike-master-pin2dmd.zip) | 17 |
+| Twilight Zone | [`twilight-zone-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/twilight-zone-pin2dmd.zip) | 25 |
+| White Water | [`white-water-pin2dmd.zip`](https://kinghavok.github.io/dmd-colour-map/pin2dmd/white-water-pin2dmd.zip) | 25 |
+<!-- end of tables -->
+
+1. **Unpack the zip file** and leave the files in one folder. `stand-in.txt.gz` holds two invented pictures. It has to stay there, because the editor of June 2023 cannot open a project without a recording.
+2. **Open the project:** `File > Load Project`, and choose the file that ends in `-pin2dmd.xml`.
+3. **Look at the masks:** tick `D-Mask` and go through the numbers at `Mask:`. They count from 0, so M01 of our list is mask 0. Untick `D-Mask` before you draw anything: with the tick, you change the mask.
+4. **Put your own recording into the same folder,** then load it with `Scene / Recording > Load Recording(s)/Scene(s)`. It has to be a dump [packed as `.txt.gz`](read-your-dump.md#pack-it-for-pin2dmd). When the editor opens a project, it looks for the recordings beside it. One from another folder is missing the next time (`Project file not found`).
+5. **Save it under a name of your own,** in the same folder: `File > Save Project as`. Then go on with [a whole project](#a-whole-project). How to find the frame for a code, and compare the codes, is in steps 4 and 5 of [Try one mask first](#try-one-mask-first).
+
+These projects were opened in the editor of June 2023 on a Mac, and every mask was right: [what we checked](../maps/RESULTS.md#checked-against-the-real-programs). Not tested: loading by the menus (they were opened with the start option `-load`), Windows and Linux, a finished colourisation, a display board.
+
+## How many masks does your board take?
+
+This matters only for a display board. Playing the colours in software sets no limit below 25.
+
+- **The editor:** in its window you can pick 25 masks, 0 to 24. Its files can hold more: a project with 64 opened, and was saved with all of them. Our lists keep to 25, so that you can reach every mask.
+- **A board:** for one of 128 × 32 dots only 10 are documented. In 2018 a user reported that masks after the tenth did not work for keyframes. That need not be so any more: the maker of this project has a board with the firmware ColorPrism 5.09, and in one test on it a video mode they had coloured themselves came up in colour, with keyframes on the first 19 masks. We know of no other case, so before you make them all, test one keyframe with a mask after the tenth on your board.
+- **If yours stops at 10,** use the first 10 of our list, and also the keyframes that need no mask. In the emulated tests these together caught 82.7% to 99.5% of the screen appearances, depending on the game: the web page gives the figure for each.
 
 ## Try one mask first
 
@@ -12,7 +50,7 @@ This tells you, and us, whether the lists fit. [One good mask for each game](try
 
 1. **Make a dump of your game,** a text recording of the display. [How to make one](read-your-dump.md#make-a-dump). The editor loads it only as `.txt.gz`: [how to pack it](read-your-dump.md#pack-it-for-pin2dmd).
 2. **Load it into the editor:** `Scene / Recording > Load Recording(s)/Scene(s)` (the menu `Animations` in older versions).
-3. **Draw the first mask.** Set its number at `Mask:` and tick `D-Mask`. On the [web page](https://kinghavok.github.io/dmd-colour-map/masks.html), choose your game, `PIN2DMD` and your version. M01 is mask 0 in the editor, because it counts from 0. The D-Mask marks the dots to **compare**, and a new one covers the whole display: press `Inv` to clear it, then draw our rectangles with the filled rectangle and the second colour of the palette, from corner to corner. The second colour puts dots into the mask, the first takes them out.
+3. **Draw the first mask.** Set its number at `Mask:` and tick `D-Mask`. If you loaded our project, the mask is already there: do not draw or press `Inv`, but go on with step 4. If not: on the [web page](https://kinghavok.github.io/dmd-colour-map/masks.html), choose your game, `PIN2DMD` and your version. M01 is mask 0 in the editor, because it counts from 0. The D-Mask marks the dots to **compare**, and a new one covers the whole display: press `Inv` to clear it, then draw our rectangles with the filled rectangle and the second colour of the palette, from corner to corner. The second colour puts dots into the mask, the first takes them out.
 4. **Find a frame.** [Our program reads your dump](read-your-dump.md) with `--tool pin2dmd` and gives the number of the frame for each code. For a single screen you can also find one by eye: take one that is fully up, not one of the first few. Look at the frame before you use it: it may show another screen that looks the same under the mask.
 5. **Compare the codes.** With `D-Mask` still ticked, the `KeyFrame` tab shows a code beside each bit plane, the low one first. Is it the one in our list? The box can cut off the last digit, also on later frames: then seven that agree are enough. That alone is worth [a report](https://github.com/KingHavok/dmd-colour-map/issues/new?template=tried.yml), whichever way it turns out.
 
@@ -20,7 +58,7 @@ A bit plane is one of the two on/off pictures that make up the four brightness l
 
 ## A whole project
 
-1. **Draw the masks in the order listed.** The editor holds 25, a board may take only 10 (see above): `first_ten` in the `summary` of a list says how many screens have a trigger with those. Finish a mask before its first keyframe, which locks it (it turns from green to red). Load a recording before you save: the editor of June 2023 cannot open a project again that has none. If you also want frame masks, read [Mind the limit](choose-triggers.md#mind-the-limit) first: in most games our list fills all 25 places, so you have to leave some of these masks out.
+1. **Load [our project](#load-the-ready-made-project), or draw the masks in the order listed.** You can pick 25 in the editor, and [some boards may take fewer](#how-many-masks-does-your-board-take): `first_ten` in the `summary` of a list says how many screens have a trigger with those. Finish a mask before its first keyframe, which locks it (it turns from green to red). Load a recording before you save: the editor of June 2023 cannot open a project again that has none. If you also want frame masks, read [Mind the limit](choose-triggers.md#mind-the-limit) first: in most games our list fills all 25 places, so you have to leave some of these masks out, or draw over them.
 2. **Make the keyframes,** those that came up most often in the tests first. [Which ones to make, and which to leave out](choose-triggers.md).
    - First cut a scene from the frame: `Mark Start`, `Mark End`, `Cut`, and give it a name. Then choose the recording and the frame again, and set the mask number and `D-Mask` again, because the editor resets them. Look at the number of the frame: it can be one too high.
    - Keep `D-Mask` ticked with the right mask number, tick the box of the bit plane, choose the scene at `Scene:` and press `Color Scene`. To switch only the palette, press `Palette`. Both ask for a name: the screen and the mask, such as `Score M02`, make it easy to find again. After `Palette` the tick at the bit plane stays, so check it before the next keyframe.

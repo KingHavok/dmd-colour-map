@@ -48,6 +48,6 @@ For those frames, use the screen's `frame_mask`. It hides only what changes from
 
 ## Mind the limit
 
-Trigger masks and frame masks share one list: 64 in the Serum editors, 25 in PIN2DMD's. Together they are often more, so draw frame masks only for the screens you colour that way.
+Trigger masks and frame masks share one list: 64 in the Serum editors, and 25 that you can pick in PIN2DMD's. Together they are often more, so draw frame masks only for the screens you colour that way.
 
 If the trigger masks alone fill the list, as they do for PIN2DMD in most games, leave out one from its end, with its triggers, for each frame mask you want: the last five add little (those before them can add more), but in The Getaway keep M22, without which 94% of the screen appearances are caught, not 99%. Decide that before you draw them. PIN2DMD has [another way](use-with-pin2dmd.md#frame-by-frame) too.

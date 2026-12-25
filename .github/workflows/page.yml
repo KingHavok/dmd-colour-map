@@ -3,7 +3,7 @@ name: page
 on:
   push:
     branches: [main]
-    paths: ["site/**", "maps/*.json", contributed/tried.json, tools/build_site.py, tools/demo.py, .github/workflows/page.yml]
+    paths: ["site/**", "maps/*.json", contributed/tried.json, tools/build_site.py, tools/demo.py, tools/pin2dmd_files.py, .github/workflows/page.yml]
   workflow_dispatch:
 permissions:
   contents: read

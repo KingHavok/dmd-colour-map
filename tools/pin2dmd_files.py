@@ -100,6 +100,8 @@ LOAD IT
 2. In the editor: File > Load Project, and choose {name}.xml.
 3. Tick D-Mask to see the masks. The box "Mask:" counts from 0: M01 of our list is mask 0,
    {last}.{blank}
+   The maker of PIN2DMD says a display board takes 24 masks, so mask 24, the last place, may not
+   work on a board.
 4. Load your own recording of the game: Scene / Recording > Load Recording(s)/Scene(s).
    It has to be a dump packed as .txt.gz.
 5. Save it with File > Save Project as, in the same folder, and keep your recording there too.
@@ -137,7 +139,7 @@ The licence in plain words: {link}/blob/HEAD/LICENSING.md
 
 def readme(data):
     count = len(masks(data))
-    blank = "" if count == PLACES else " The places after that are free for masks of your own."
+    blank = "" if count == PLACES else " Mask %d is free for one of your own." % count if count == PLACES - 1 else " Masks %d to %d are free for your own." % (count, PLACES - 1)
     return README.format(title=data["title"], project=project.NAME, page=project.PAGE, link=project.LINK, credit=project.CREDIT, game=data["game"], name=name(data["game"]), recording=RECORDING, count=count, blank=blank,
                          last="M%02d is mask %d" % (count, count - 1), versions="the ROM version%s %s" % ("s" * (len(data["versions"]) > 1), ", ".join(v["revision"] for v in data["versions"])))
 

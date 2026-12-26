@@ -381,6 +381,15 @@ What people miss most is a file with the masks already in it. We had made such f
 - "The editor holds 25 masks" was wrong. In its window 25 can be picked, but its files hold more: a project with 64 opened, and was saved with all of them. The lists stay at 25, so that people can reach every mask. The longer Serum lists catch at most 0.4 points more.
 - "A board may take only 10" rested on a report of 2018. In one test on the owner's own board, with ColorPrism 5.09, a video mode came up in colour with keyframes on the first 19 masks of its project. The guide now says both.
 
+## D-041 · PIN2DMD boards take 24 masks, says their maker · 2026-12-26 · owner
+
+Asked if the editor could offer more masks, the owner of the PIN2DMD project [answered](https://github.com/lucky01/PIN2DMD/issues/32#issuecomment-8067719722) that 24 are the limit of the hardware, that this was enough for all the projects published, and that masks should be reused.
+
+- The guide and the pages now give that figure. The warning that a board may stop at 10 stays for old firmware only: version 2.20 of 2016 raised the number to 10, and the report of 2018 says the same.
+- The lists stay at 25 at most. The editor offers the numbers 0 to 24, and the answer may mean just these. If it means one less, M25 is lost, which comes last. In every game and version each screen that has a trigger still has one without it, and a test makes sure of that. In Twilight Zone the main multiball (68) is then caught in 130 of 166 test appearances at most, not in all.
+- Reuse is what the search aims for already. In Twilight Zone, 25 masks serve all 128 screens, and one mask is listed for 14 of them on average.
+- D-040 cites a test on the owner's board, with keyframes on the first 19 masks. The guide no longer needs it.
+
 ## Open questions
 
 - **Q-001** *Answered 2026-12-24 (D-035).* Licences: choose code and data licences after provenance review. PinMAME's licence has not been reviewed for metadata reuse, nor for the few macro lines in `tests/inventory/synthetic_source.py`.

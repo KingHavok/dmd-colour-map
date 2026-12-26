@@ -9,7 +9,7 @@ The averages below look good. These are the main things they hide:
 - **47 of the 980 screens** have only triggers that match another screen too, so your colours cannot tell the two apart. One screen, the test report prompt of Strike Master, has no trigger at all.
 - **The final scores after a game** are the usual weak spot. They were caught in 82 of 133 appearances in Fish Tales, 173 of 246 in White Water, 49 of 66 in Hurricane, and in 78% to 90% in The Addams Family, Twilight Zone, Black Rose and The Party Zone (for PIN2DMD 67% in The Addams Family).
 - **Two other screens are missed most.** The Getaway's millions award on a chequered background (44) was caught in 175 of 266 appearances with PIN2DMD (263 with Serum), and Twilight Zone's final countdown (132) in 23 of 37. A few others were caught in 82% to 90%: `test` in the maps has the figures for each screen.
-- **The figures are for full lists.** With only the first 10 PIN2DMD masks and the triggers that need no mask, between 82.7% (The Getaway) and 99.5% (Strike Master) of the appearances were caught.
+- **The figures are for full lists.** With only the first 10 PIN2DMD masks, for a board with old firmware, and the triggers that need no mask, between 82.7% (The Getaway) and 99.5% (Strike Master) of the appearances were caught.
 - **Many score triggers read the line with the credits.** On machines set up with many credits or a half one, and with other high scores, White Water drops to 81% and Hurricane to 87%.
 - **The worst single version** is White Water L-2.
 - **Some triggers are often wrong.** They are marked on the web page: [leave them out at first](../docs/choose-triggers.md#often-wrong-leave-them-out-at-first), except the few that their screen needs.

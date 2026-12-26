@@ -53,7 +53,7 @@ To find the frames of a person's own recording (a dump) that make the triggers:
 - A Serum mask marks the dots to IGNORE, `keep` is the dots to COMPARE: the person draws `keep` and inverts the mask. A PIN2DMD D-Mask marks the dots to compare. Do not mix the two sets of steps.
 - Rectangles are left, top, right, bottom, not width and height. `map list` prints left, top, width x height.
 - Leave out triggers that `map list` calls often wrong, unless it says to make them.
-- The PIN2DMD editor offers 25 masks. A board may stop at 10 (2018 report). Then use the first 10 and the triggers without a mask. In the emulated tests these together caught 82.7% to 99.5% of the screen appearances, depending on the game: `summary.pin2dmd.first_ten_caught` in its map.
+- The PIN2DMD editor offers 25 masks, 0 to 24. Its maker says a board takes 24: make the triggers of M25 last, its screens have others. Old firmware may stop at 10. Then use the first 10 and the triggers without a mask: `summary.pin2dmd.first_ten_caught` in a map says what they catch.
 - Never use code B2AA7578 in PIN2DMD: it is an empty bit plane and matches nearly everything.
 - "Trigger ID" in Serum editors is for PuP packs. Our codes do not go there.
 - The Serum editor to use is PPUC Colorizing DMD 4. The current players load only its `.cROMc` export.

@@ -3131,6 +3131,16 @@ class PublishedMaps(unittest.TestCase):
                     self.assertNotRegex((s["name"] + ". " + s.get("note", "")).lower(), r"forced only|only (seen )?(when )?forced|never appeared", s["number"])
                 self.assertFalse([s["number"] for s in data["screens"] if s["name"].startswith("Screen ")])
 
+    def test_no_screen_depends_on_the_25th_mask_for_pin2dmd(self):
+        """A display board may take only 24. The pages and the guide say that every screen with a trigger still has one then."""
+        for _, data in build_site.load():
+            masks = [m["id"] for m in data["masks"] if "pin2dmd" in m["for"]]
+            self.assertLessEqual(len(masks), 25, data["game"])
+            for v in data["versions"]:
+                for s in data["screens"]:
+                    used = {t["mask"] for t in s["triggers"] if "pin2dmd" in t["for"] and v["set"] in t.get("only_in", [v["set"]])}
+                    self.assertFalse(used and used <= set(masks[24:]), (data["game"], v["set"], s["number"]))
+
     def test_no_other_files_among_the_maps(self):
         """A map left over from an older format would be published without anyone looking at it."""
         folder = os.path.join(ROOT, "maps")
